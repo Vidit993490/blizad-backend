@@ -17,6 +17,7 @@ const versions = files.length
 
 const buildsDir = mkdtempSync(join(tmpdir(), "wb-demo-"));
 for (const v of versions) await buildVersion({ version: v, buildsDir });
-createPreviewServer({ buildsDir, appOrigin: "http://localhost:3000" }).listen(Number(process.env.PORT ?? 0), function () {
+// APP_ORIGIN: the page allowed to frame these previews (CSP frame-ancestors), e.g. the Blizad dev server.
+createPreviewServer({ buildsDir, appOrigin: process.env.APP_ORIGIN ?? "http://localhost:3000" }).listen(Number(process.env.PORT ?? 0), function () {
   for (const v of versions) console.log(`${v.label}  http://localhost:${this.address().port}/p/${PROJECT}/${v.id}/`);
 });
