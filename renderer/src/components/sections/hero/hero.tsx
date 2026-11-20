@@ -5,6 +5,7 @@ import { Section, Container, Heading, Eyebrow, Button, Media, Emphasis } from "@
 import { Reveal, SplitWords, Marquee, TextCycle, Magnetic, Stagger, StaggerItem } from "@/components/ui/motion";
 import { RotatingBadge, Orb, StatusDot } from "@/components/ui/extras";
 import type { SectionProps, ImageSlot, CTA } from "@/lib/types";
+import { PhotoNavScrim } from "@/components/sections/v2/photo-nav";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
@@ -77,6 +78,7 @@ export function HeroCinematic({ content }: SectionProps<HeroCinematicContent>) {
         </motion.div>
         <motion.div style={{ opacity: dim }} className="absolute inset-0 bg-black" />
         <div className="grain absolute inset-0" />
+      <PhotoNavScrim />
         <div className="relative grid h-full place-items-center">
           <motion.h1
             initial={{ opacity: 0, filter: "blur(28px)", scale: 1.12 }}

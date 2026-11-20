@@ -94,3 +94,10 @@ body::after {
 }
 
 @media (prefers-reduced-motion: reduce) { .v2-press:hover { transform: none; } }
+
+/* ---------- photo behind the nav (components/v2/photo-nav.tsx: HERO-15, v1 HERO-02) ---------- */
+/* The scrim keeps light photos dark under the nav. No z-index: DOM order puts it after the media and before the hero content. */
+.v2-top-scrim { position: absolute; inset-inline: 0; top: 0; height: 30%; pointer-events: none;
+  background: linear-gradient(to bottom, rgb(0 0 0 / 0.45), transparent); }
+/* While a transparent nav sits over that photo, its colour tokens go white (utilities read var(--fg) etc. via @theme inline). */
+header[data-on-photo] { --fg: #fff; --fg-muted: rgb(255 255 255 / 0.8); --line: rgb(255 255 255 / 0.3); --line-strong: rgb(255 255 255 / 0.6); color: #fff; }

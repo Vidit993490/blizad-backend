@@ -208,6 +208,16 @@ const PATCHES = {
       from: '<p className="text-lead">{content.intro}</p>',
       to: '<p className="text-lead"><Emphasis text={content.intro} /></p>',
     },
+    {
+      why: "HERO-02 (cinematic): its photo/video sits behind the fixed nav; v2 PhotoNavScrim adds a top scrim and white nav text over it",
+      from: 'import type { SectionProps, ImageSlot, CTA } from "@/lib/types";',
+      to: 'import type { SectionProps, ImageSlot, CTA } from "@/lib/types";\nimport { PhotoNavScrim } from "@/components/sections/v2/photo-nav";',
+    },
+    {
+      why: "HERO-02: render the scrim over the media (the only hero block with this grain overlay)",
+      from: '<div className="grain absolute inset-0" />',
+      to: '<div className="grain absolute inset-0" />\n      <PhotoNavScrim />',
+    },
   ],
   "nav/nav": [
     {

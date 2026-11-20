@@ -1,5 +1,6 @@
 // design-library-v2 · HERO-11 … HERO-22. Each reuses an existing hero schema ("same as HERO-0x"),
 // so the copywriter (P3) needs no new fields and a site can be re-skinned without a new LLM call.
+import type { CSSProperties } from "react";
 import { motion } from "framer-motion";
 import { Section, Container, Button, Media, Emphasis, Eyebrow } from "@/components/ui/primitives";
 import { Reveal, SplitWords, Marquee, TextCycle } from "@/components/ui/motion";
@@ -7,6 +8,7 @@ import { RotatingBadge } from "@/components/ui/extras";
 import { cn } from "@/lib/cn";
 import type { SectionProps } from "@/lib/types";
 import type { HeroStatementContent, HeroSplitContent, HeroClassicalContent, HeroProductContent, HeroMegaContent } from "@/components/sections/hero/hero";
+import { PhotoNavScrim } from "./photo-nav";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
@@ -122,6 +124,7 @@ export function HeroFullBleed({ content }: SectionProps<HeroSplitContent>) {
         <Media image={content.image} ratio="auto" priority rounded={false} className="size-full! [aspect-ratio:auto]!" />
       </motion.div>
       <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-black/10" />
+      <PhotoNavScrim />
       <Container className="relative z-10 grid gap-8 pb-14 md:grid-cols-12 md:pb-20">
         <div className="md:col-span-8">
           <p className="eyebrow text-white/75">{content.eyebrow}</p>
@@ -163,10 +166,12 @@ export function HeroCollage({ content, surface }: SectionProps<HeroSplitContent>
             <Media image={content.image} ratio="4/5" priority rounded={false} />
             {content.badge_text && <p className="absolute bottom-4 left-4 font-[family-name:var(--font-serif)] text-xl italic">{content.badge_text}</p>}
           </motion.div>
+          {/* Desktop: stickers hang off the frame edge (-10%..-2%). Phones: the frame is as wide as the screen and the section
+              clips overflow, so the same offsets cut stickers off; below md they sit inside the frame at 3%. */}
           {content.ticker?.slice(0, 6).map((t, i) => (
             <motion.span key={i} initial={{ scale: 0 }} animate={{ scale: 1 }} transition={{ delay: 0.6 + i * 0.08, type: "spring", stiffness: 300, damping: 14 }}
-              className={cn("v2-sticker absolute text-sm", tilts[i], i % 2 ? "bg-accent! text-accent-fg!" : "")}
-              style={{ top: `${8 + ((i * 17) % 80)}%`, [i % 2 ? "right" : "left"]: `${-10 + (i % 3) * 4}%` }}>{t}</motion.span>
+              className={cn("v2-sticker absolute text-sm [--sx:3%] md:[--sx:var(--sx-md)]", tilts[i], i % 2 ? "bg-accent! text-accent-fg!" : "")}
+              style={{ top: `${8 + ((i * 17) % 80)}%`, [i % 2 ? "right" : "left"]: "var(--sx)", "--sx-md": `${-10 + (i % 3) * 4}%` } as CSSProperties}>{t}</motion.span>
           ))}
         </div>
       </Container>
