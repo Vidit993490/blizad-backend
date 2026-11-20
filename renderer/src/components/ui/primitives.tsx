@@ -103,7 +103,7 @@ export function Media({
   image, ratio = "16/10", className, priority = false, rounded = true, hoverZoom = false,
 }: { image?: ImageSlot; ratio?: string; className?: string; priority?: boolean; rounded?: boolean; hoverZoom?: boolean }) {
   return (
-    <div className={cn("group/media relative overflow-hidden bg-elev", rounded && "rounded-card", className)} style={{ aspectRatio: ratio }}>
+    <div data-media="" className={cn("group/media relative overflow-hidden bg-elev", rounded && "rounded-card", className)} style={{ aspectRatio: ratio }}>
       {image?.src && image.sample ? <SampleNote /> : null}
       {image?.src ? (
         <img

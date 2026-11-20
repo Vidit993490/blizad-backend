@@ -190,12 +190,14 @@ export function NavUtility({ content }: SectionProps<NavContent>) {
         </div>
       </div>
       <nav className="border-b border-line bg-bg">
-        <div className="container-x flex h-[72px] items-center justify-between gap-6">
-          <Brand content={content} />
+        <div className="container-x flex h-[72px] items-center justify-between gap-3 sm:gap-6">
+          {/* Phones: the always-visible CTA + menu button keep their width, so the brand gives way (truncates) instead of
+              pushing the row past 390px. max-sm: variants win over Brand's base shrink-0 because cn() has no tailwind-merge. */}
+          <Brand content={content} className="min-w-0 max-sm:shrink max-sm:truncate" />
           <ul className="hidden items-center gap-7 lg:flex">
             {content.links.map((l, k7) => <li key={k7}><Link href={l.href} className="text-[15px] font-medium text-fg/80 hover:text-accent">{l.label}</Link></li>)}
           </ul>
-          <div className="flex items-center gap-2">
+          <div className="flex shrink-0 items-center gap-2">
             <Button href={content.cta.href} size="md" className="v2-btn max-sm:h-10 max-sm:px-4">{content.cta.label}</Button>
             <MenuButton onClick={() => setOpen(true)} className="lg:hidden" />
           </div>

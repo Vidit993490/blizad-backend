@@ -5,6 +5,7 @@ import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, write
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { RenderError } from "./errors.js";
+import { fontsForTypePair } from "./fonts-v2.js";
 import { fontsFor, indexHtml } from "./layout.js";
 import { buildEntry } from "./page.js";
 import { STOCK_DIR } from "./stock.js";
@@ -66,7 +67,8 @@ export async function buildVersion({ version, buildsDir, signal, stockDir = STOC
   if (version.build_hash === hash && existsSync(join(target, "index.html"))) return { buildHash: hash, templateVersion: template, skipped: true };
 
   const plan = version.plan;
-  const fonts = fontsFor(plan?.archetype, plan?.theme?.font_pair);
+  // v2 plans carry a Style DNA with its own type pair; v1 plans keep the archetype's font pairs.
+  const fonts = plan?.style?.type ? fontsForTypePair(plan.style.type) : fontsFor(plan?.archetype, plan?.theme?.font_pair);
   // wb_versions.tokens is { tokens: {css custom properties}, theme, seed, notes } (api/app/jobs/runner.py version_payload).
   // Only the inner map is CSS; theme/seed/notes are metadata and must never reach the stylesheet.
   if (!version.tokens || typeof version.tokens.tokens !== "object") throw new RenderError('tokens: expected { tokens: {...} } as written by the pipeline');

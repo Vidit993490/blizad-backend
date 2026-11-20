@@ -1,4 +1,4 @@
-// Usage: node tools/smoke_all.mjs <url> [outDir]. Loads the smoke page, fails if any of the 53 components
+// Usage: node tools/smoke_all.mjs <url> [outDir]. Loads the smoke page, fails if any supported component (v1 + v2)
 // throws, logs a console error, or the page overflows horizontally. Checks 1440 and 390 wide.
 import { createRequire } from "node:module";
 import { resolve } from "node:path";

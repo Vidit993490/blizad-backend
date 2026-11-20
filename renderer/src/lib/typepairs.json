@@ -1,0 +1,1403 @@
+{
+ "fraunces-instrument": {
+  "voices": [
+   "soft-serif"
+  ],
+  "display": {
+   "family": "Fraunces",
+   "pkg": "@fontsource-variable/fraunces",
+   "weights": []
+  },
+  "body": {
+   "family": "Instrument Sans",
+   "pkg": "@fontsource-variable/instrument-sans"
+  },
+  "mono": {
+   "family": "DM Mono",
+   "pkg": "@fontsource/dm-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "600",
+   "tracking-display": "-0.02em",
+   "leading-display": "1.02",
+   "display-case": "none"
+  }
+ },
+ "playfair-hanken": {
+  "voices": [
+   "didone"
+  ],
+  "display": {
+   "family": "Playfair Display",
+   "pkg": "@fontsource-variable/playfair-display",
+   "weights": []
+  },
+  "body": {
+   "family": "Hanken Grotesk",
+   "pkg": "@fontsource-variable/hanken-grotesk"
+  },
+  "mono": {
+   "family": "IBM Plex Mono",
+   "pkg": "@fontsource/ibm-plex-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "600",
+   "tracking-display": "-0.015em",
+   "leading-display": "1.04",
+   "display-case": "none"
+  }
+ },
+ "bodoni-figtree": {
+  "voices": [
+   "didone"
+  ],
+  "display": {
+   "family": "Bodoni Moda",
+   "pkg": "@fontsource-variable/bodoni-moda",
+   "weights": []
+  },
+  "body": {
+   "family": "Figtree",
+   "pkg": "@fontsource-variable/figtree"
+  },
+  "mono": {
+   "family": "DM Mono",
+   "pkg": "@fontsource/dm-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "500",
+   "tracking-display": "-0.02em",
+   "leading-display": "1.0",
+   "display-case": "none"
+  }
+ },
+ "dmserif-onest": {
+  "voices": [
+   "soft-serif",
+   "didone"
+  ],
+  "display": {
+   "family": "DM Serif Display",
+   "pkg": "@fontsource/dm-serif-display",
+   "weights": [
+    "400"
+   ]
+  },
+  "body": {
+   "family": "Onest",
+   "pkg": "@fontsource-variable/onest"
+  },
+  "mono": {
+   "family": "DM Mono",
+   "pkg": "@fontsource/dm-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "400",
+   "tracking-display": "-0.01em",
+   "leading-display": "1.04",
+   "display-case": "none"
+  }
+ },
+ "gloock-schibsted": {
+  "voices": [
+   "book-serif",
+   "soft-serif"
+  ],
+  "display": {
+   "family": "Gloock",
+   "pkg": "@fontsource/gloock",
+   "weights": [
+    "400"
+   ]
+  },
+  "body": {
+   "family": "Schibsted Grotesk",
+   "pkg": "@fontsource-variable/schibsted-grotesk"
+  },
+  "mono": {
+   "family": "IBM Plex Mono",
+   "pkg": "@fontsource/ibm-plex-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "400",
+   "tracking-display": "-0.015em",
+   "leading-display": "1.04",
+   "display-case": "none"
+  }
+ },
+ "youngserif-albert": {
+  "voices": [
+   "soft-serif",
+   "book-serif"
+  ],
+  "display": {
+   "family": "Young Serif",
+   "pkg": "@fontsource/young-serif",
+   "weights": [
+    "400"
+   ]
+  },
+  "body": {
+   "family": "Albert Sans",
+   "pkg": "@fontsource-variable/albert-sans"
+  },
+  "mono": {
+   "family": "DM Mono",
+   "pkg": "@fontsource/dm-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "400",
+   "tracking-display": "-0.01em",
+   "leading-display": "1.08",
+   "display-case": "none"
+  }
+ },
+ "newsreader-publicsans": {
+  "voices": [
+   "book-serif"
+  ],
+  "display": {
+   "family": "Newsreader",
+   "pkg": "@fontsource-variable/newsreader",
+   "weights": []
+  },
+  "body": {
+   "family": "Public Sans",
+   "pkg": "@fontsource-variable/public-sans"
+  },
+  "mono": {
+   "family": "IBM Plex Mono",
+   "pkg": "@fontsource/ibm-plex-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "500",
+   "tracking-display": "-0.015em",
+   "leading-display": "1.06",
+   "display-case": "none"
+  }
+ },
+ "cormorant-chivo": {
+  "voices": [
+   "didone",
+   "soft-serif"
+  ],
+  "display": {
+   "family": "Cormorant",
+   "pkg": "@fontsource-variable/cormorant",
+   "weights": []
+  },
+  "body": {
+   "family": "Chivo",
+   "pkg": "@fontsource-variable/chivo"
+  },
+  "mono": {
+   "family": "DM Mono",
+   "pkg": "@fontsource/dm-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "500",
+   "tracking-display": "-0.01em",
+   "leading-display": "0.98",
+   "display-case": "none"
+  }
+ },
+ "instrumentserif-geist": {
+  "voices": [
+   "soft-serif",
+   "didone"
+  ],
+  "display": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif",
+   "weights": [
+    "400"
+   ]
+  },
+  "body": {
+   "family": "Geist",
+   "pkg": "@fontsource-variable/geist"
+  },
+  "mono": {
+   "family": "Geist Mono",
+   "pkg": "@fontsource-variable/geist-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "400",
+   "tracking-display": "-0.02em",
+   "leading-display": "0.98",
+   "display-case": "none"
+  }
+ },
+ "italiana-tenor": {
+  "voices": [
+   "didone"
+  ],
+  "display": {
+   "family": "Italiana",
+   "pkg": "@fontsource/italiana",
+   "weights": [
+    "400"
+   ]
+  },
+  "body": {
+   "family": "Tenor Sans",
+   "pkg": "@fontsource/tenor-sans"
+  },
+  "mono": {
+   "family": "DM Mono",
+   "pkg": "@fontsource/dm-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "400",
+   "tracking-display": "0.06em",
+   "leading-display": "1.1",
+   "display-case": "uppercase"
+  }
+ },
+ "cinzel-spectral": {
+  "voices": [
+   "book-serif"
+  ],
+  "display": {
+   "family": "Cinzel",
+   "pkg": "@fontsource-variable/cinzel",
+   "weights": []
+  },
+  "body": {
+   "family": "Spectral",
+   "pkg": "@fontsource/spectral"
+  },
+  "mono": {
+   "family": "DM Mono",
+   "pkg": "@fontsource/dm-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "600",
+   "tracking-display": "0.05em",
+   "leading-display": "1.12",
+   "display-case": "uppercase"
+  }
+ },
+ "abril-hanken": {
+  "voices": [
+   "didone"
+  ],
+  "display": {
+   "family": "Abril Fatface",
+   "pkg": "@fontsource/abril-fatface",
+   "weights": [
+    "400"
+   ]
+  },
+  "body": {
+   "family": "Hanken Grotesk",
+   "pkg": "@fontsource-variable/hanken-grotesk"
+  },
+  "mono": {
+   "family": "DM Mono",
+   "pkg": "@fontsource/dm-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "400",
+   "tracking-display": "-0.01em",
+   "leading-display": "1.0",
+   "display-case": "none"
+  }
+ },
+ "cormorantgaramond-manrope": {
+  "voices": [
+   "didone",
+   "soft-serif"
+  ],
+  "display": {
+   "family": "Cormorant Garamond",
+   "pkg": "@fontsource-variable/cormorant-garamond",
+   "weights": []
+  },
+  "body": {
+   "family": "Manrope",
+   "pkg": "@fontsource-variable/manrope"
+  },
+  "mono": {
+   "family": "DM Mono",
+   "pkg": "@fontsource/dm-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "500",
+   "tracking-display": "-0.01em",
+   "leading-display": "0.98",
+   "display-case": "none"
+  }
+ },
+ "bricolage-hanken": {
+  "voices": [
+   "quirky",
+   "grotesk"
+  ],
+  "display": {
+   "family": "Bricolage Grotesque",
+   "pkg": "@fontsource-variable/bricolage-grotesque",
+   "weights": []
+  },
+  "body": {
+   "family": "Hanken Grotesk",
+   "pkg": "@fontsource-variable/hanken-grotesk"
+  },
+  "mono": {
+   "family": "Martian Mono",
+   "pkg": "@fontsource-variable/martian-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "700",
+   "tracking-display": "-0.03em",
+   "leading-display": "0.96",
+   "display-case": "none"
+  }
+ },
+ "familjen-instrument": {
+  "voices": [
+   "quirky",
+   "grotesk"
+  ],
+  "display": {
+   "family": "Familjen Grotesk",
+   "pkg": "@fontsource-variable/familjen-grotesk",
+   "weights": []
+  },
+  "body": {
+   "family": "Instrument Sans",
+   "pkg": "@fontsource-variable/instrument-sans"
+  },
+  "mono": {
+   "family": "IBM Plex Mono",
+   "pkg": "@fontsource/ibm-plex-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "600",
+   "tracking-display": "-0.025em",
+   "leading-display": "1.0",
+   "display-case": "none"
+  }
+ },
+ "darker-instrument": {
+  "voices": [
+   "quirky",
+   "grotesk"
+  ],
+  "display": {
+   "family": "Darker Grotesque",
+   "pkg": "@fontsource-variable/darker-grotesque",
+   "weights": []
+  },
+  "body": {
+   "family": "Instrument Sans",
+   "pkg": "@fontsource-variable/instrument-sans"
+  },
+  "mono": {
+   "family": "DM Mono",
+   "pkg": "@fontsource/dm-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "800",
+   "tracking-display": "-0.03em",
+   "leading-display": "0.92",
+   "display-case": "none"
+  }
+ },
+ "schibsted-onest": {
+  "voices": [
+   "neo-grotesk",
+   "grotesk"
+  ],
+  "display": {
+   "family": "Schibsted Grotesk",
+   "pkg": "@fontsource-variable/schibsted-grotesk",
+   "weights": []
+  },
+  "body": {
+   "family": "Onest",
+   "pkg": "@fontsource-variable/onest"
+  },
+  "mono": {
+   "family": "Geist Mono",
+   "pkg": "@fontsource-variable/geist-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "800",
+   "tracking-display": "-0.035em",
+   "leading-display": "1.0",
+   "display-case": "none"
+  }
+ },
+ "geist-geist": {
+  "voices": [
+   "neo-grotesk"
+  ],
+  "display": {
+   "family": "Geist",
+   "pkg": "@fontsource-variable/geist",
+   "weights": []
+  },
+  "body": {
+   "family": "Geist",
+   "pkg": "@fontsource-variable/geist"
+  },
+  "mono": {
+   "family": "Geist Mono",
+   "pkg": "@fontsource-variable/geist-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "600",
+   "tracking-display": "-0.04em",
+   "leading-display": "0.98",
+   "display-case": "none"
+  }
+ },
+ "intertight-inter": {
+  "voices": [
+   "neo-grotesk"
+  ],
+  "display": {
+   "family": "Inter Tight",
+   "pkg": "@fontsource-variable/inter-tight",
+   "weights": []
+  },
+  "body": {
+   "family": "Inter",
+   "pkg": "@fontsource-variable/inter"
+  },
+  "mono": {
+   "family": "JetBrains Mono",
+   "pkg": "@fontsource-variable/jetbrains-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "500",
+   "tracking-display": "-0.045em",
+   "leading-display": "0.95",
+   "display-case": "none"
+  }
+ },
+ "spacegrotesk-inter": {
+  "voices": [
+   "grotesk"
+  ],
+  "display": {
+   "family": "Space Grotesk",
+   "pkg": "@fontsource-variable/space-grotesk",
+   "weights": []
+  },
+  "body": {
+   "family": "Inter",
+   "pkg": "@fontsource-variable/inter"
+  },
+  "mono": {
+   "family": "JetBrains Mono",
+   "pkg": "@fontsource-variable/jetbrains-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "600",
+   "tracking-display": "-0.04em",
+   "leading-display": "0.96",
+   "display-case": "none"
+  }
+ },
+ "archivoblack-inter": {
+  "voices": [
+   "grotesk",
+   "wide"
+  ],
+  "display": {
+   "family": "Archivo Black",
+   "pkg": "@fontsource/archivo-black",
+   "weights": [
+    "400"
+   ]
+  },
+  "body": {
+   "family": "Inter",
+   "pkg": "@fontsource-variable/inter"
+  },
+  "mono": {
+   "family": "JetBrains Mono",
+   "pkg": "@fontsource-variable/jetbrains-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "400",
+   "tracking-display": "-0.03em",
+   "leading-display": "0.92",
+   "display-case": "none"
+  }
+ },
+ "redhat-inter": {
+  "voices": [
+   "geometric",
+   "neo-grotesk"
+  ],
+  "display": {
+   "family": "Red Hat Display",
+   "pkg": "@fontsource-variable/red-hat-display",
+   "weights": []
+  },
+  "body": {
+   "family": "Inter",
+   "pkg": "@fontsource-variable/inter"
+  },
+  "mono": {
+   "family": "JetBrains Mono",
+   "pkg": "@fontsource-variable/jetbrains-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "800",
+   "tracking-display": "-0.025em",
+   "leading-display": "1.02",
+   "display-case": "none"
+  }
+ },
+ "jakarta-figtree": {
+  "voices": [
+   "geometric",
+   "humanist"
+  ],
+  "display": {
+   "family": "Plus Jakarta Sans",
+   "pkg": "@fontsource-variable/plus-jakarta-sans",
+   "weights": []
+  },
+  "body": {
+   "family": "Figtree",
+   "pkg": "@fontsource-variable/figtree"
+  },
+  "mono": {
+   "family": "Geist Mono",
+   "pkg": "@fontsource-variable/geist-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "800",
+   "tracking-display": "-0.035em",
+   "leading-display": "1.02",
+   "display-case": "none"
+  }
+ },
+ "outfit-dmsans": {
+  "voices": [
+   "geometric"
+  ],
+  "display": {
+   "family": "Outfit",
+   "pkg": "@fontsource-variable/outfit",
+   "weights": []
+  },
+  "body": {
+   "family": "DM Sans",
+   "pkg": "@fontsource-variable/dm-sans"
+  },
+  "mono": {
+   "family": "JetBrains Mono",
+   "pkg": "@fontsource-variable/jetbrains-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "700",
+   "tracking-display": "-0.03em",
+   "leading-display": "1.0",
+   "display-case": "none"
+  }
+ },
+ "sora-inter": {
+  "voices": [
+   "geometric"
+  ],
+  "display": {
+   "family": "Sora",
+   "pkg": "@fontsource-variable/sora",
+   "weights": []
+  },
+  "body": {
+   "family": "Inter",
+   "pkg": "@fontsource-variable/inter"
+  },
+  "mono": {
+   "family": "Geist Mono",
+   "pkg": "@fontsource-variable/geist-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "600",
+   "tracking-display": "-0.035em",
+   "leading-display": "1.0",
+   "display-case": "none"
+  }
+ },
+ "figtree-literata": {
+  "voices": [
+   "humanist"
+  ],
+  "display": {
+   "family": "Figtree",
+   "pkg": "@fontsource-variable/figtree",
+   "weights": []
+  },
+  "body": {
+   "family": "Literata",
+   "pkg": "@fontsource-variable/literata"
+  },
+  "mono": {
+   "family": "DM Mono",
+   "pkg": "@fontsource/dm-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "700",
+   "tracking-display": "-0.03em",
+   "leading-display": "1.04",
+   "display-case": "none"
+  }
+ },
+ "fredoka-nunito": {
+  "voices": [
+   "rounded"
+  ],
+  "display": {
+   "family": "Fredoka",
+   "pkg": "@fontsource-variable/fredoka",
+   "weights": []
+  },
+  "body": {
+   "family": "Nunito",
+   "pkg": "@fontsource-variable/nunito"
+  },
+  "mono": {
+   "family": "DM Mono",
+   "pkg": "@fontsource/dm-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "600",
+   "tracking-display": "-0.02em",
+   "leading-display": "1.02",
+   "display-case": "none"
+  }
+ },
+ "baloo-figtree": {
+  "voices": [
+   "rounded",
+   "humanist"
+  ],
+  "display": {
+   "family": "Baloo 2",
+   "pkg": "@fontsource-variable/baloo-2",
+   "weights": []
+  },
+  "body": {
+   "family": "Figtree",
+   "pkg": "@fontsource-variable/figtree"
+  },
+  "mono": {
+   "family": "DM Mono",
+   "pkg": "@fontsource/dm-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "700",
+   "tracking-display": "-0.02em",
+   "leading-display": "1.0",
+   "display-case": "none"
+  }
+ },
+ "quicksand-dmsans": {
+  "voices": [
+   "rounded"
+  ],
+  "display": {
+   "family": "Quicksand",
+   "pkg": "@fontsource-variable/quicksand",
+   "weights": []
+  },
+  "body": {
+   "family": "DM Sans",
+   "pkg": "@fontsource-variable/dm-sans"
+  },
+  "mono": {
+   "family": "DM Mono",
+   "pkg": "@fontsource/dm-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "700",
+   "tracking-display": "-0.02em",
+   "leading-display": "1.04",
+   "display-case": "none"
+  }
+ },
+ "bigshoulders-barlow": {
+  "voices": [
+   "condensed"
+  ],
+  "display": {
+   "family": "Big Shoulders Display",
+   "pkg": "@fontsource-variable/big-shoulders-display",
+   "weights": []
+  },
+  "body": {
+   "family": "Barlow Condensed",
+   "pkg": "@fontsource/barlow-condensed"
+  },
+  "mono": {
+   "family": "JetBrains Mono",
+   "pkg": "@fontsource-variable/jetbrains-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "800",
+   "tracking-display": "0.0em",
+   "leading-display": "0.88",
+   "display-case": "uppercase"
+  }
+ },
+ "bebas-worksans": {
+  "voices": [
+   "condensed"
+  ],
+  "display": {
+   "family": "Bebas Neue",
+   "pkg": "@fontsource/bebas-neue",
+   "weights": [
+    "400"
+   ]
+  },
+  "body": {
+   "family": "Work Sans",
+   "pkg": "@fontsource-variable/work-sans"
+  },
+  "mono": {
+   "family": "Space Mono",
+   "pkg": "@fontsource/space-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "400",
+   "tracking-display": "0.01em",
+   "leading-display": "0.9",
+   "display-case": "uppercase"
+  }
+ },
+ "oswald-hanken": {
+  "voices": [
+   "condensed"
+  ],
+  "display": {
+   "family": "Oswald",
+   "pkg": "@fontsource-variable/oswald",
+   "weights": []
+  },
+  "body": {
+   "family": "Hanken Grotesk",
+   "pkg": "@fontsource-variable/hanken-grotesk"
+  },
+  "mono": {
+   "family": "IBM Plex Mono",
+   "pkg": "@fontsource/ibm-plex-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "600",
+   "tracking-display": "0.0em",
+   "leading-display": "0.98",
+   "display-case": "uppercase"
+  }
+ },
+ "anton-inter": {
+  "voices": [
+   "condensed"
+  ],
+  "display": {
+   "family": "Anton",
+   "pkg": "@fontsource/anton",
+   "weights": [
+    "400"
+   ]
+  },
+  "body": {
+   "family": "Inter",
+   "pkg": "@fontsource-variable/inter"
+  },
+  "mono": {
+   "family": "JetBrains Mono",
+   "pkg": "@fontsource-variable/jetbrains-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "400",
+   "tracking-display": "0.0em",
+   "leading-display": "0.9",
+   "display-case": "uppercase"
+  }
+ },
+ "fjalla-archivonarrow": {
+  "voices": [
+   "condensed"
+  ],
+  "display": {
+   "family": "Fjalla One",
+   "pkg": "@fontsource/fjalla-one",
+   "weights": [
+    "400"
+   ]
+  },
+  "body": {
+   "family": "Archivo Narrow",
+   "pkg": "@fontsource-variable/archivo-narrow"
+  },
+  "mono": {
+   "family": "IBM Plex Mono",
+   "pkg": "@fontsource/ibm-plex-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "400",
+   "tracking-display": "0.01em",
+   "leading-display": "0.98",
+   "display-case": "uppercase"
+  }
+ },
+ "antonio-dmsans": {
+  "voices": [
+   "condensed"
+  ],
+  "display": {
+   "family": "Antonio",
+   "pkg": "@fontsource-variable/antonio",
+   "weights": []
+  },
+  "body": {
+   "family": "DM Sans",
+   "pkg": "@fontsource-variable/dm-sans"
+  },
+  "mono": {
+   "family": "DM Mono",
+   "pkg": "@fontsource/dm-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "700",
+   "tracking-display": "-0.01em",
+   "leading-display": "0.9",
+   "display-case": "uppercase"
+  }
+ },
+ "unbounded-onest": {
+  "voices": [
+   "wide"
+  ],
+  "display": {
+   "family": "Unbounded",
+   "pkg": "@fontsource-variable/unbounded",
+   "weights": []
+  },
+  "body": {
+   "family": "Onest",
+   "pkg": "@fontsource-variable/onest"
+  },
+  "mono": {
+   "family": "Martian Mono",
+   "pkg": "@fontsource-variable/martian-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "600",
+   "tracking-display": "-0.03em",
+   "leading-display": "1.0",
+   "display-case": "none"
+  }
+ },
+ "syne-dmsans": {
+  "voices": [
+   "wide",
+   "quirky"
+  ],
+  "display": {
+   "family": "Syne",
+   "pkg": "@fontsource-variable/syne",
+   "weights": []
+  },
+  "body": {
+   "family": "DM Sans",
+   "pkg": "@fontsource-variable/dm-sans"
+  },
+  "mono": {
+   "family": "Space Mono",
+   "pkg": "@fontsource/space-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "700",
+   "tracking-display": "-0.02em",
+   "leading-display": "1.0",
+   "display-case": "none"
+  }
+ },
+ "dela-hanken": {
+  "voices": [
+   "quirky",
+   "wide"
+  ],
+  "display": {
+   "family": "Dela Gothic One",
+   "pkg": "@fontsource/dela-gothic-one",
+   "weights": [
+    "400"
+   ]
+  },
+  "body": {
+   "family": "Hanken Grotesk",
+   "pkg": "@fontsource-variable/hanken-grotesk"
+  },
+  "mono": {
+   "family": "DM Mono",
+   "pkg": "@fontsource/dm-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "400",
+   "tracking-display": "-0.01em",
+   "leading-display": "1.04",
+   "display-case": "none"
+  }
+ },
+ "bungee-worksans": {
+  "voices": [
+   "quirky",
+   "wide"
+  ],
+  "display": {
+   "family": "Bungee",
+   "pkg": "@fontsource/bungee",
+   "weights": [
+    "400"
+   ]
+  },
+  "body": {
+   "family": "Work Sans",
+   "pkg": "@fontsource-variable/work-sans"
+  },
+  "mono": {
+   "family": "Space Mono",
+   "pkg": "@fontsource/space-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "400",
+   "tracking-display": "0.0em",
+   "leading-display": "1.0",
+   "display-case": "uppercase"
+  }
+ },
+ "shrikhand-nunito": {
+  "voices": [
+   "quirky",
+   "rounded"
+  ],
+  "display": {
+   "family": "Shrikhand",
+   "pkg": "@fontsource/shrikhand",
+   "weights": [
+    "400"
+   ]
+  },
+  "body": {
+   "family": "Nunito",
+   "pkg": "@fontsource-variable/nunito"
+  },
+  "mono": {
+   "family": "DM Mono",
+   "pkg": "@fontsource/dm-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "400",
+   "tracking-display": "-0.01em",
+   "leading-display": "1.08",
+   "display-case": "none"
+  }
+ },
+ "climate-spacegrotesk": {
+  "voices": [
+   "quirky"
+  ],
+  "display": {
+   "family": "Climate Crisis",
+   "pkg": "@fontsource-variable/climate-crisis",
+   "weights": []
+  },
+  "body": {
+   "family": "Space Grotesk",
+   "pkg": "@fontsource-variable/space-grotesk"
+  },
+  "mono": {
+   "family": "Space Mono",
+   "pkg": "@fontsource/space-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "400",
+   "tracking-display": "0.0em",
+   "leading-display": "0.95",
+   "display-case": "uppercase"
+  }
+ },
+ "spacemono-plex": {
+  "voices": [
+   "mono"
+  ],
+  "display": {
+   "family": "Space Mono",
+   "pkg": "@fontsource/space-mono",
+   "weights": [
+    "700"
+   ]
+  },
+  "body": {
+   "family": "IBM Plex Sans",
+   "pkg": "@fontsource-variable/ibm-plex-sans"
+  },
+  "mono": {
+   "family": "IBM Plex Mono",
+   "pkg": "@fontsource/ibm-plex-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "700",
+   "tracking-display": "-0.02em",
+   "leading-display": "1.08",
+   "display-case": "none"
+  }
+ },
+ "martian-plexsans": {
+  "voices": [
+   "mono",
+   "wide"
+  ],
+  "display": {
+   "family": "Martian Mono",
+   "pkg": "@fontsource-variable/martian-mono",
+   "weights": []
+  },
+  "body": {
+   "family": "IBM Plex Sans",
+   "pkg": "@fontsource-variable/ibm-plex-sans"
+  },
+  "mono": {
+   "family": "Martian Mono",
+   "pkg": "@fontsource-variable/martian-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "600",
+   "tracking-display": "-0.03em",
+   "leading-display": "1.08",
+   "display-case": "none"
+  }
+ },
+ "vt323-plex": {
+  "voices": [
+   "pixel",
+   "mono"
+  ],
+  "display": {
+   "family": "VT323",
+   "pkg": "@fontsource/vt323",
+   "weights": [
+    "400"
+   ]
+  },
+  "body": {
+   "family": "IBM Plex Mono",
+   "pkg": "@fontsource/ibm-plex-mono"
+  },
+  "mono": {
+   "family": "IBM Plex Mono",
+   "pkg": "@fontsource/ibm-plex-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "400",
+   "tracking-display": "0.0em",
+   "leading-display": "0.95",
+   "display-case": "none"
+  }
+ },
+ "silkscreen-space": {
+  "voices": [
+   "pixel"
+  ],
+  "display": {
+   "family": "Silkscreen",
+   "pkg": "@fontsource/silkscreen",
+   "weights": [
+    "400"
+   ]
+  },
+  "body": {
+   "family": "Space Grotesk",
+   "pkg": "@fontsource-variable/space-grotesk"
+  },
+  "mono": {
+   "family": "Space Mono",
+   "pkg": "@fontsource/space-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "400",
+   "tracking-display": "0.02em",
+   "leading-display": "1.15",
+   "display-case": "uppercase"
+  }
+ },
+ "zilla-epilogue": {
+  "voices": [
+   "slab"
+  ],
+  "display": {
+   "family": "Zilla Slab",
+   "pkg": "@fontsource/zilla-slab",
+   "weights": [
+    "700"
+   ]
+  },
+  "body": {
+   "family": "Epilogue",
+   "pkg": "@fontsource-variable/epilogue"
+  },
+  "mono": {
+   "family": "IBM Plex Mono",
+   "pkg": "@fontsource/ibm-plex-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "700",
+   "tracking-display": "-0.005em",
+   "leading-display": "1.06",
+   "display-case": "none"
+  }
+ },
+ "caveat-literata": {
+  "voices": [
+   "script"
+  ],
+  "display": {
+   "family": "Caveat",
+   "pkg": "@fontsource-variable/caveat",
+   "weights": []
+  },
+  "body": {
+   "family": "Literata",
+   "pkg": "@fontsource-variable/literata"
+  },
+  "mono": {
+   "family": "DM Mono",
+   "pkg": "@fontsource/dm-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "700",
+   "tracking-display": "0.0em",
+   "leading-display": "1.05",
+   "display-case": "none"
+  }
+ },
+ "pirata-lora": {
+  "voices": [
+   "quirky",
+   "script"
+  ],
+  "display": {
+   "family": "Pirata One",
+   "pkg": "@fontsource/pirata-one",
+   "weights": [
+    "400"
+   ]
+  },
+  "body": {
+   "family": "Lora",
+   "pkg": "@fontsource-variable/lora"
+  },
+  "mono": {
+   "family": "DM Mono",
+   "pkg": "@fontsource/dm-mono"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "pkg": "@fontsource/instrument-serif"
+  },
+  "tokens": {
+   "display-weight": "400",
+   "tracking-display": "0.01em",
+   "leading-display": "1.04",
+   "display-case": "none"
+  }
+ }
+}

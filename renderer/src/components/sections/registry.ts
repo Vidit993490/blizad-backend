@@ -3,6 +3,7 @@ import { NavFloatingPill, NavAnnouncementBar, NavCinematic, NavFullscreen, NavMo
 import { HeroStatement, HeroCinematic, HeroMega, HeroOrb, HeroSplit, HeroCardFan, HeroTerminal, HeroMarquee, HeroClassical, HeroProduct } from "./hero/hero";
 import { LogosMarquee, LogosTiles, StatsRow, StatsSplit, Manifesto, AboutSplit, ServicesAccordion, ServicesBento, ServicesHover, ServicesStack, FeatureTabs, WorkGrid, WorkHorizontal, WorkRows, ProcessSticky, ProcessTimeline, TestimonialQuote, TestimonialWall, Pricing, PriceList, Team, Gallery, Blog, Faq, CtaGiant, CtaBanner, CtaMarquee, ContactForm, ContactLocation } from "./body/body";
 import { FooterWordmark, FooterCta, FooterReveal, FooterMinimal, FooterMono } from "./footer/footer";
+import { registryV2 } from "./v2/registry-v2";
 
 export const registry = {
   "NAV-01": NavFloatingPill,
@@ -58,4 +59,5 @@ export const registry = {
   "FOOTER-03": FooterReveal,
   "FOOTER-04": FooterMinimal,
   "FOOTER-05": FooterMono,
+  ...registryV2,
 } as const;
