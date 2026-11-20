@@ -141,6 +141,21 @@ class JobStore:
 
     # ---- worker side ----------------------------------------------------------------------------------------
 
+    async def recent_styles(self, limit: int) -> list[dict[str, Any]]:
+        """The Style DNA of the latest v2 versions, newest first: style_dna's anti-repetition memory. Global on purpose
+        (variety is judged across everyone's sites, guests included); it carries only style ids, never content."""
+        rows = await self.pool.fetch(
+            "select plan->'style' as style from wb_versions where plan ? 'style' and plan->'style' <> 'null'::jsonb "
+            "order by created_at desc limit $1",
+            limit,
+        )
+        out = []
+        for r in rows:
+            style = json.loads(r["style"]) if isinstance(r["style"], str) else r["style"]  # jsonb arrives as text
+            if isinstance(style, dict):
+                out.append(style)
+        return out
+
     async def claim(self) -> ClaimedJob | None:
         row = await self.pool.fetchrow(
             "update wb_jobs set status = 'running', locked_at = now(), attempts = attempts + 1 where id = ("

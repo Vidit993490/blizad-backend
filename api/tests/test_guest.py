@@ -140,7 +140,10 @@ def test_client_ip_trusts_only_as_many_forwarded_hops_as_we_run() -> None:
     assert guest.client_ip(_req({}), 1) == "10.0.0.9"  # header missing: fall back to the socket
 
 
-def test_worker_always_plans_a_single_page() -> None:
+def test_worker_always_plans_a_single_page(monkeypatch: pytest.MonkeyPatch) -> None:
+    from app.core.config import Settings
+
+    monkeypatch.setattr(runner, "get_settings", lambda: Settings(style_engine="v1"))  # v1 plan script; v2: test_style_dna
     lib = load_library()
     b = fake_brief(industry="agency_branding", pages=["home", "services", "contact"], provided_content={"clients": ["Acme"]})
     plan_dict = fake_plan(Brief.model_validate(b), lib, "G_EDITORIAL_LIGHT")

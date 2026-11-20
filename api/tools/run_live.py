@@ -3,13 +3,19 @@ from __future__ import annotations
 
 import json
 import sys
+import uuid
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
+from app.core.config import get_settings  # noqa: E402
 from app.core.llm import from_env  # noqa: E402
+from app.jobs.runner import version_payload  # noqa: E402
+from app.pipeline.library import load_v2  # noqa: E402
 from app.pipeline.llm import LLMUnavailable, StageError  # noqa: E402
 from app.pipeline.orchestrator import generate_site  # noqa: E402
+
+OUT = Path(__file__).resolve().parents[1] / ".live_out"
 
 BRIEFS = [
     "A boutique brand and web studio in Pune for D2C founders. Calm, sharp, premium. Goal: book discovery calls.",
@@ -23,7 +29,21 @@ BRIEFS = [
     "Sharma Eye Care, a clinic in Jaipur whose patients are mostly over 60. Large readable text, calm and trustworthy. Goal: appointments.",
     "Nightshade Records, an indie music label. Our brand colour is #0B0B12. Goal: awareness and demo submissions.",
     "I want a website for my business.",
+    "Aesthetica Shop, an online fashion store for on-trend women's clothing and accessories. Stylish, confident. Goal: sales.",
 ]
+
+
+def recent_from_disk() -> list[dict]:
+    """Stand-in for JobStore.recent_styles: the DNAs of earlier live runs, newest first."""
+    files = sorted(OUT.glob("brief*.json"), key=lambda p: p.stat().st_mtime, reverse=True)
+    styles = []
+    for f in files:
+        if f.stem.endswith("_failed"):
+            continue
+        style = (json.loads(f.read_text()).get("plan") or {}).get("style")
+        if style:
+            styles.append(style)
+    return styles[:40]
 
 
 def main() -> int:
@@ -39,28 +59,32 @@ def main() -> int:
 
     llm.complete_json = recording  # type: ignore[method-assign]
     stages: list[str] = []
+    OUT.mkdir(exist_ok=True)
+    # Same path as the worker: settings.style_engine, one page, a fresh salt, and memory of earlier looks.
+    v2 = load_v2() if get_settings().style_engine == "v2" else None
     try:
-        site = generate_site(llm, BRIEFS[idx], on_stage=stages.append)
+        site = generate_site(llm, BRIEFS[idx], on_stage=stages.append, single_page=True,
+                             v2=v2, salt=str(uuid.uuid4()), recent=recent_from_disk())
     except (StageError, LLMUnavailable) as e:
-        out = Path(__file__).resolve().parents[1] / ".live_out"
-        out.mkdir(exist_ok=True)
-        (out / f"brief{idx}_failed.json").write_text(json.dumps(log, indent=2))
+        (OUT / f"brief{idx}_failed.json").write_text(json.dumps(log, indent=2))
         print("FAILED:", type(e).__name__, getattr(e, "code", ""), getattr(e, "stage", ""))
         for p in getattr(e, "problems", [str(e)])[:15]:
             print("  -", p)
         print("stages:", stages, "| tokens:", llm.total_tokens)
         return 1
     print("stages:", stages)
-    print("industry:", site.brief.industry, "| archetype:", site.plan.archetype)
+    print("industry:", site.brief.industry, "| archetype:", site.plan.archetype, "| engine:", "v2" if v2 else "v1")
+    if site.plan.style:
+        s = site.plan.style
+        print("style:", s["style"], s["mode"], s["palette"], s["type"], s["nav"], s["hero"], s["footer"], f"shape={s['shape']}")
     print("score:", site.score, "| status:", site.review_status, "| regenerations:", site.regenerations)
     for page in site.plan.pages:
         print(" page", page.slug, [s.id for s in page.sections])
     print("remaining issues:", [(i.severity, i.path, i.problem) for i in site.remaining_issues])
     print("dropped patches:", list(site.dropped_patches))
     print("tokens used:", llm.total_tokens, "|", [(u.stage, round(u.seconds, 1)) for u in llm.usage])
-    out = Path(__file__).resolve().parents[1] / ".live_out"
-    out.mkdir(exist_ok=True)
-    (out / f"brief{idx}.json").write_text(json.dumps({"plan": site.plan.model_dump(mode="json"), "content": site.content}, indent=2))
+    # The exact wb_versions payload, so renderer/tools/serve_demo.mjs can render it through the production build path.
+    (OUT / f"brief{idx}.json").write_text(json.dumps(version_payload(site), indent=2))
     print("saved .live_out/brief%d.json" % idx)
     return 0
 

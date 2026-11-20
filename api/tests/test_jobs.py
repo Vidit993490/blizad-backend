@@ -43,6 +43,9 @@ class FakeStore:
     async def set_stage(self, _job_id: str, stage: str) -> None:
         self.stages.append(stage)
 
+    async def recent_styles(self, _limit: int) -> list[dict[str, Any]]:
+        return []
+
     async def heartbeat(self, _job_id: str) -> bool:
         self.heartbeats += 1
         return self.heartbeat_ok
@@ -87,7 +90,7 @@ def run(store: FakeStore, generate: Any, **kw: Any) -> str:
 def test_successful_job_hands_off_with_a_full_version() -> None:
     store = FakeStore()
     result = asyncio.run(
-        runner.run_job(store, None, JOB, good_llm, lambda llm, req, on_stage: generate_site(llm, req, lib=LIB, on_stage=on_stage))  # type: ignore[arg-type]
+        runner.run_job(store, None, JOB, good_llm, lambda llm, req, on_stage, **_: generate_site(llm, req, lib=LIB, on_stage=on_stage))  # type: ignore[arg-type]
     )
     assert result == "handed_off"
     version, name = store.completed[0]
@@ -137,7 +140,7 @@ def test_heartbeats_while_generating() -> None:
 def test_job_reaped_mid_run_reports_lost_and_does_not_fail_it() -> None:
     store = FakeStore(complete_ok=False)
     result = asyncio.run(
-        runner.run_job(store, None, JOB, good_llm, lambda llm, req, on_stage: generate_site(llm, req, lib=LIB, on_stage=on_stage))  # type: ignore[arg-type]
+        runner.run_job(store, None, JOB, good_llm, lambda llm, req, on_stage, **_: generate_site(llm, req, lib=LIB, on_stage=on_stage))  # type: ignore[arg-type]
     )
     assert result == "lost" and store.failures == []
 
@@ -157,7 +160,7 @@ class CountingLLM:
         return "{}"
 
 
-def looping_generate(llm: Any, _request: str, on_stage: Any) -> Any:
+def looping_generate(llm: Any, _request: str, **_kw: Any) -> Any:
     """Calls the model forever, like a runaway pipeline; only a refusal from the LLM wrapper ends it."""
     while True:
         llm.complete_json(stage="copy", system="", user="", temperature=0.5)

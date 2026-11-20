@@ -9,7 +9,7 @@ from __future__ import annotations
 import copy
 from typing import Any
 
-PROTECTED_PREFIXES = ("/tokens", "/plan/theme", "/plan/archetype")
+PROTECTED_PREFIXES = ("/tokens", "/plan/theme", "/plan/archetype", "/plan/style")
 
 
 class PatchRejected(ValueError):

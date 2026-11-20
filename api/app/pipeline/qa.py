@@ -7,13 +7,14 @@ results and reviewer patches share one addressing scheme and patching.apply_patc
 from __future__ import annotations
 
 import re
-from collections.abc import Iterator
+from collections.abc import Callable, Iterator
 from typing import Any, Literal
 
 from pydantic import BaseModel
 
 from app.pipeline.color import contrast
-from app.pipeline.library import Library
+from app.pipeline.director_v2 import validate_plan_v2
+from app.pipeline.library import Library, load_v2
 from app.pipeline.plan_rules import validate_plan
 from app.pipeline.schemas import Brief, Plan
 
@@ -75,11 +76,19 @@ def check_tokens(tokens: dict[str, str]) -> list[Issue]:
 
 
 def check_plan(plan: Plan, lib: Library, brief: Brief) -> list[Issue]:
-    out = [Issue(severity="high", path="/plan", problem=v) for v in validate_plan(plan, lib, single_page=len(brief.pages) == 1)]
+    schema_of: Callable[[str], str]
+    if plan.style:  # v2: archetype allow-lists do not apply; v2 layouts are checked by their shared content schema
+        v2 = load_v2()
+        violations = validate_plan_v2(plan, v2)
+        schema_of = v2.schema_of
+    else:
+        violations = validate_plan(plan, lib, single_page=len(brief.pages) == 1)
+        schema_of = lambda entry_id: entry_id
+    out = [Issue(severity="high", path="/plan", problem=v) for v in violations]
     clients = brief.provided_content.clients
     for pi, page in enumerate(plan.pages):
         for si, s in enumerate(page.sections):
-            if s.id in CLIENT_FAMILY_IDS and not clients:
+            if s.id in lib.catalog and schema_of(s.id) in CLIENT_FAMILY_IDS and not clients:
                 out.append(Issue(severity="high", path=pointer("plan", "pages", pi, "sections", si, "id"),
                                  problem=f"{s.id} names client logos but the brief gave no real clients (invented logos)"))
     return out

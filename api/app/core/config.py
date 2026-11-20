@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 from functools import lru_cache
+from typing import Literal
 
 from pydantic import SecretStr
 from pydantic_settings import BaseSettings, SettingsConfigDict
@@ -16,6 +17,8 @@ class Settings(BaseSettings):
     database_url: SecretStr = SecretStr("")
     openrouter_api_key: SecretStr = SecretStr("")
     openrouter_model: str = "openai/gpt-4.1"
+    # "v2": Style DNA (code picks the look, the LLM plans the story). "v1": the archetype director, kept as a fallback.
+    style_engine: Literal["v1", "v2"] = "v2"
     allowed_origins: str = ""  # comma-separated browser origins for CORS; empty = none
     daily_generation_quota: int = 5
     worker_concurrency: int = 2

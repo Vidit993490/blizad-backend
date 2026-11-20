@@ -1,0 +1,248 @@
+{
+  "_doc": "Style DNA axes that are pure CSS tokens. style_dna.resolve_tokens_v2 merges one preset per axis into tokens.css. Values must pass renderer/render/tokens.js VALUE regex.",
+  "shape": {
+    "hairline": {
+      "r-sm": "0px",
+      "r-md": "0px",
+      "r-lg": "0px",
+      "r-btn": "0px",
+      "border-w": "1px",
+      "shadow-card": "none",
+      "shadow-btn": "none",
+      "img-radius": "0px",
+      "img-border": "0px",
+      "img-pad": "0px"
+    },
+    "crisp": {
+      "r-sm": "4px",
+      "r-md": "6px",
+      "r-lg": "10px",
+      "r-btn": "6px",
+      "border-w": "1px",
+      "shadow-card": "0 1px 0 0 rgb(0 0 0 / .04)",
+      "shadow-btn": "none",
+      "img-radius": "8px",
+      "img-border": "0px",
+      "img-pad": "0px"
+    },
+    "soft": {
+      "r-sm": "10px",
+      "r-md": "16px",
+      "r-lg": "24px",
+      "r-btn": "999px",
+      "border-w": "1px",
+      "shadow-card": "0 24px 60px -32px rgb(0 0 0 / .35)",
+      "shadow-btn": "none",
+      "img-radius": "24px",
+      "img-border": "0px",
+      "img-pad": "0px"
+    },
+    "round": {
+      "r-sm": "16px",
+      "r-md": "24px",
+      "r-lg": "36px",
+      "r-btn": "999px",
+      "border-w": "0px",
+      "shadow-card": "0 30px 60px -36px rgb(0 0 0 / .28)",
+      "shadow-btn": "none",
+      "img-radius": "36px",
+      "img-border": "0px",
+      "img-pad": "0px"
+    },
+    "brutal": {
+      "r-sm": "0px",
+      "r-md": "6px",
+      "r-lg": "8px",
+      "r-btn": "6px",
+      "border-w": "2px",
+      "shadow-card": "6px 6px 0 0 var(--fg)",
+      "shadow-btn": "4px 4px 0 0 var(--fg)",
+      "img-radius": "6px",
+      "img-border": "2px",
+      "img-pad": "0px"
+    },
+    "arch": {
+      "r-sm": "6px",
+      "r-md": "12px",
+      "r-lg": "18px",
+      "r-btn": "999px",
+      "border-w": "1px",
+      "shadow-card": "none",
+      "shadow-btn": "none",
+      "img-radius": "999px 999px 18px 18px",
+      "img-border": "0px",
+      "img-pad": "0px"
+    },
+    "corner": {
+      "r-sm": "0px",
+      "r-md": "0px",
+      "r-lg": "0px",
+      "r-btn": "0px",
+      "border-w": "1px",
+      "shadow-card": "none",
+      "shadow-btn": "none",
+      "img-radius": "0 0 0 28px",
+      "img-border": "0px",
+      "img-pad": "0px"
+    },
+    "framed": {
+      "r-sm": "2px",
+      "r-md": "2px",
+      "r-lg": "2px",
+      "r-btn": "2px",
+      "border-w": "1px",
+      "shadow-card": "0 30px 60px -40px rgb(0 0 0 / .4)",
+      "shadow-btn": "none",
+      "img-radius": "0px",
+      "img-border": "1px",
+      "img-pad": "10px"
+    }
+  },
+  "texture": {
+    "none": {
+      "tex-grain": "0",
+      "tex-grid": "0",
+      "tex-dots": "0",
+      "tex-scan": "0",
+      "tex-paper": "0"
+    },
+    "grain": {
+      "tex-grain": "0.10",
+      "tex-grid": "0",
+      "tex-dots": "0",
+      "tex-scan": "0",
+      "tex-paper": "0"
+    },
+    "paper": {
+      "tex-grain": "0",
+      "tex-grid": "0",
+      "tex-dots": "0",
+      "tex-scan": "0",
+      "tex-paper": "0.22"
+    },
+    "grid": {
+      "tex-grain": "0",
+      "tex-grid": "0.06",
+      "tex-dots": "0",
+      "tex-scan": "0",
+      "tex-paper": "0",
+      "grid-size": "72px"
+    },
+    "fine-grid": {
+      "tex-grain": "0",
+      "tex-grid": "0.05",
+      "tex-dots": "0",
+      "tex-scan": "0",
+      "tex-paper": "0",
+      "grid-size": "24px"
+    },
+    "dots": {
+      "tex-grain": "0",
+      "tex-grid": "0",
+      "tex-dots": "0.18",
+      "tex-scan": "0",
+      "tex-paper": "0"
+    },
+    "scan": {
+      "tex-grain": "0.06",
+      "tex-grid": "0",
+      "tex-dots": "0",
+      "tex-scan": "0.05",
+      "tex-paper": "0"
+    }
+  },
+  "imagery": {
+    "natural": {
+      "img-filter": "none",
+      "img-tint-o": "0"
+    },
+    "warm": {
+      "img-filter": "sepia(.2) saturate(1.12) contrast(1.02)",
+      "img-tint-o": "0"
+    },
+    "faded": {
+      "img-filter": "saturate(.72) brightness(1.05) contrast(.94)",
+      "img-tint-o": "0"
+    },
+    "mono": {
+      "img-filter": "grayscale(1) contrast(1.08)",
+      "img-tint-o": "0"
+    },
+    "punchy": {
+      "img-filter": "saturate(1.3) contrast(1.12)",
+      "img-tint-o": "0"
+    },
+    "duotone": {
+      "img-filter": "grayscale(1) contrast(1.15)",
+      "img-tint-o": "0.42"
+    },
+    "noir": {
+      "img-filter": "grayscale(.6) contrast(1.25) brightness(.88)",
+      "img-tint-o": "0.12"
+    }
+  },
+  "em": {
+    "accent": {
+      "em-color": "var(--accent)",
+      "em-font": "inherit",
+      "em-style": "normal",
+      "em-bg": "transparent",
+      "em-deco": "none",
+      "em-pad": "0"
+    },
+    "serif-italic": {
+      "em-color": "inherit",
+      "em-font": "var(--font-serif)",
+      "em-style": "italic",
+      "em-bg": "transparent",
+      "em-deco": "none",
+      "em-pad": "0"
+    },
+    "accent-italic": {
+      "em-color": "var(--accent)",
+      "em-font": "var(--font-serif)",
+      "em-style": "italic",
+      "em-bg": "transparent",
+      "em-deco": "none",
+      "em-pad": "0"
+    },
+    "marker": {
+      "em-color": "inherit",
+      "em-font": "inherit",
+      "em-style": "normal",
+      "em-bg": "color-mix(in oklab, var(--accent) 55%, transparent)",
+      "em-deco": "none",
+      "em-pad": "0.06em"
+    },
+    "underline": {
+      "em-color": "inherit",
+      "em-font": "inherit",
+      "em-style": "normal",
+      "em-bg": "transparent",
+      "em-deco": "underline 0.07em",
+      "em-pad": "0"
+    },
+    "wavy": {
+      "em-color": "inherit",
+      "em-font": "inherit",
+      "em-style": "normal",
+      "em-bg": "transparent",
+      "em-deco": "underline wavy 0.05em",
+      "em-pad": "0"
+    }
+  },
+  "density": {
+    "airy": {
+      "section-y": "clamp(112px, 14vw, 208px)",
+      "container": "1240px"
+    },
+    "standard": {
+      "section-y": "clamp(88px, 11vw, 168px)",
+      "container": "1320px"
+    },
+    "compact": {
+      "section-y": "clamp(64px, 8vw, 120px)",
+      "container": "1440px"
+    }
+  }
+}

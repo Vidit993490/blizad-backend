@@ -5,6 +5,7 @@ The model only ever sees the slice it needs (01-orchestrator: never inject the w
 from __future__ import annotations
 
 import json
+import re
 from collections.abc import Sequence
 
 from app.pipeline.library import Library
@@ -56,11 +57,25 @@ def page_recipe(lib: Library, industry: str) -> str:
     return "\n\n".join(blocks)
 
 
+_SAME_AS = re.compile(r"same as ([A-Z]+-\d+)")
+
+
+def resolved_props(lib: Library, entry_id: str) -> str:
+    """The props spec P3 must fill. Layouts that share a schema say only "same as X" (all 52 v2 layouts, and v1 WORK-04);
+    follow the reference like props.parse_props does, or the copywriter is left guessing the fields."""
+    props: str = lib.catalog[entry_id]["props"]
+    seen = {entry_id}
+    while (ref := _SAME_AS.fullmatch(props.strip())) and ref.group(1) in lib.catalog and ref.group(1) not in seen:
+        seen.add(ref.group(1))
+        props = lib.catalog[ref.group(1)]["props"]
+    return props
+
+
 def section_schemas(lib: Library, plan: Plan) -> str:
     lines = []
     for key, entry_id in plan.section_ids().items():
         entry = lib.catalog[entry_id]
-        lines.append(f"- {key} ({entry_id}, {entry['component']}): {entry['props']}")
+        lines.append(f"- {key} ({entry_id}, {entry['component']}): {resolved_props(lib, entry_id)}")
     return "\n".join(lines)
 
 

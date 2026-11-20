@@ -126,6 +126,8 @@ class Plan(BaseModel):
     nav: NavChoice
     footer: FooterChoice
     pages: list[PlanPage] = Field(min_length=1)
+    # Style DNA (style_dna.DNA.to_json()) on v2 plans; None on v1 plans. Set by code, never by the LLM or a review patch.
+    style: dict[str, Any] | None = None
 
     def section_ids(self) -> dict[str, str]:
         """key -> catalog id for every piece of content P3 must write (nav and footer included)."""

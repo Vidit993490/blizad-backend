@@ -59,8 +59,10 @@ export function FooterBlocks({ content }: SectionProps<FooterContent>) {
   return (
     <footer className="px-3 pb-3 pt-16">
       <div className={cn("mx-auto grid max-w-[1400px] md:grid-cols-4", b)}>
-        <div className="border-fg p-8 md:col-span-2 md:border-r-[length:max(2px,var(--border-w))]">
-          <p className="display text-5xl uppercase">{content.brand}</p>
+        {/* min-w-0 + fluid size: an uppercase wide-display brand ("AESTHETICA SHOP") was wider than a 390px phone, and a
+            grid cell never shrinks below its content, so the whole page scrolled sideways. anywhere = last resort for one huge word. */}
+        <div className="min-w-0 border-fg p-8 md:col-span-2 md:border-r-[length:max(2px,var(--border-w))]">
+          <p className="display text-[clamp(1.75rem,8vw,3rem)] uppercase leading-none [overflow-wrap:anywhere]">{content.brand}</p>
           {content.tagline && <p className="mt-4 max-w-sm text-lg">{content.tagline}</p>}
         </div>
         {content.cta ? (

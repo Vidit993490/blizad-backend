@@ -4,24 +4,40 @@ from __future__ import annotations
 import asyncio
 import logging
 import threading
-from collections.abc import Callable
+from collections.abc import Callable, Mapping, Sequence
 from typing import Any
 
+from app.core.config import get_settings
 from app.core.llm_log import record_usage
 from app.jobs.store import ClaimedJob, JobStore
+from app.pipeline.library import load_v2
 from app.pipeline.llm import LLMUnavailable, StageError
 from app.pipeline.orchestrator import GeneratedSite, generate_site
 
 log = logging.getLogger("wb.worker")
 HEARTBEAT_SECONDS = 30
 JOB_TIMEOUT_SECONDS = 600
+RECENT_STYLES = 40  # how many past looks the Style DNA sampler steers away from
 
 type Generate = Callable[..., GeneratedSite]
 
 
-def generate_single_page(llm: Any, request: str, on_stage: Callable[[str], None]) -> GeneratedSite:
-    """The renderer builds one-page sites only, so the worker never plans more than one page."""
-    return generate_site(llm, request, on_stage=on_stage, single_page=True)
+def generate_single_page(
+    llm: Any, request: str, on_stage: Callable[[str], None], *, salt: str = "", recent: Sequence[Mapping[str, Any]] = (),
+) -> GeneratedSite:
+    """The renderer builds one-page sites only, so the worker never plans more than one page.
+    settings.style_engine picks the director: v2 (Style DNA, varied by `salt` + `recent`) or v1."""
+    v2 = load_v2() if get_settings().style_engine == "v2" else None
+    return generate_site(llm, request, on_stage=on_stage, single_page=True, v2=v2, salt=salt, recent=recent)
+
+
+async def _recent_styles(store: JobStore) -> list[dict[str, Any]]:
+    """Anti-repetition memory. Best effort: a failed read only costs variety, so it must never fail the build."""
+    try:
+        return await store.recent_styles(RECENT_STYLES)
+    except Exception:
+        log.exception("could not load recent styles; generating without memory")
+        return []
 
 
 def version_payload(site: GeneratedSite) -> dict[str, Any]:
@@ -103,12 +119,15 @@ async def run_job(
     work: asyncio.Future[GeneratedSite] | None = None
     try:
         llm = make_llm()
+        recent = await _recent_styles(store)
         work = asyncio.ensure_future(
             asyncio.to_thread(
                 generate,
                 _StoppableLLM(llm, stop),
                 job.request_text,
                 on_stage=lambda s: loop.call_soon_threadsafe(queue.put_nowait, s),
+                salt=job.id,  # unique per generation, so two identical briefs still get different looks
+                recent=recent,
             )
         )
         lost_wait = asyncio.ensure_future(lost.wait())
