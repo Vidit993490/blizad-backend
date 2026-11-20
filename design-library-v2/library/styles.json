@@ -1,0 +1,2035 @@
+{
+ "_doc": "Aesthetic families. The sampler picks ONE style per site, then samples every axis inside these ranges. Pools are ids from catalog.json + catalog-v2.json.",
+ "styles": {
+  "quiet-luxe": {
+   "name": "Quiet Luxe",
+   "look": "sand page, light serif display, tracked caps, no radius, big photography",
+   "refs": "Aman, Parachute",
+   "modes": [
+    "light",
+    "dark"
+   ],
+   "palette_tags": [
+    "sand",
+    "stone",
+    "linen",
+    "oxblood",
+    "navy-gold"
+   ],
+   "type_voices": [
+    "didone",
+    "soft-serif",
+    "book-serif"
+   ],
+   "shape": [
+    "hairline",
+    "corner"
+   ],
+   "texture": [
+    "none",
+    "paper"
+   ],
+   "imagery": [
+    "warm",
+    "faded",
+    "natural"
+   ],
+   "em": [
+    "serif-italic",
+    "accent-italic"
+   ],
+   "density": [
+    "airy"
+   ],
+   "motion": [
+    1,
+    2
+   ],
+   "nav": [
+    "NAV-09",
+    "NAV-07",
+    "NAV-03"
+   ],
+   "hero": [
+    "HERO-20",
+    "HERO-15",
+    "HERO-09",
+    "HERO-17"
+   ],
+   "footer": [
+    "FOOTER-11",
+    "FOOTER-04",
+    "FOOTER-03"
+   ],
+   "body_prefer": [
+    "STATS-04",
+    "ABOUT-04",
+    "SERVICES-09",
+    "TESTI-04",
+    "CTA-04",
+    "GALLERY-03"
+   ],
+   "body_avoid": [],
+   "legacy_archetype": "E_LUXE_SERIF",
+   "profile": {
+    "energy": 2,
+    "luxury": 5,
+    "playfulness": 1,
+    "tech": 1,
+    "trust": 4
+   },
+   "industries": [
+    "luxury_fashion",
+    "hotel_travel",
+    "real_estate_architecture",
+    "wellness_beauty",
+    "ecommerce_dtc"
+   ]
+  },
+  "editorial-journal": {
+   "name": "Editorial Journal",
+   "look": "stone/sage paper, book serif, drop caps, double rules, italic decks",
+   "refs": "Kinfolk, Cabinet Magazine",
+   "modes": [
+    "light"
+   ],
+   "palette_tags": [
+    "stone",
+    "sage",
+    "newsprint",
+    "linen"
+   ],
+   "type_voices": [
+    "book-serif",
+    "soft-serif"
+   ],
+   "shape": [
+    "hairline"
+   ],
+   "texture": [
+    "paper",
+    "none"
+   ],
+   "imagery": [
+    "warm",
+    "faded"
+   ],
+   "em": [
+    "serif-italic",
+    "underline"
+   ],
+   "density": [
+    "airy",
+    "standard"
+   ],
+   "motion": [
+    1,
+    2
+   ],
+   "nav": [
+    "NAV-11",
+    "NAV-09",
+    "NAV-06"
+   ],
+   "hero": [
+    "HERO-11",
+    "HERO-20",
+    "HERO-17"
+   ],
+   "footer": [
+    "FOOTER-06",
+    "FOOTER-04"
+   ],
+   "body_prefer": [
+    "ABOUT-03",
+    "FAQ-02",
+    "TESTI-04",
+    "SERVICES-05",
+    "LOGOS-03",
+    "TEAM-02"
+   ],
+   "body_avoid": [],
+   "legacy_archetype": "G_EDITORIAL_LIGHT",
+   "profile": {
+    "energy": 2,
+    "luxury": 4,
+    "playfulness": 2,
+    "tech": 1,
+    "trust": 4
+   },
+   "industries": [
+    "agency_branding",
+    "legal_consulting",
+    "creator_personal_brand",
+    "nonprofit",
+    "education_course",
+    "photo_film"
+   ]
+  },
+  "swiss-grid": {
+   "name": "Swiss Grid",
+   "look": "white, neo-grotesk, strict grid, hairlines, one signal colour",
+   "refs": "Pentagram, Zed",
+   "modes": [
+    "light",
+    "dark"
+   ],
+   "palette_tags": [
+    "mono",
+    "cobalt",
+    "signal-red",
+    "clinical"
+   ],
+   "type_voices": [
+    "neo-grotesk",
+    "grotesk"
+   ],
+   "shape": [
+    "hairline",
+    "crisp"
+   ],
+   "texture": [
+    "none",
+    "fine-grid"
+   ],
+   "imagery": [
+    "natural",
+    "mono"
+   ],
+   "em": [
+    "accent",
+    "underline"
+   ],
+   "density": [
+    "standard",
+    "compact"
+   ],
+   "motion": [
+    1,
+    2
+   ],
+   "nav": [
+    "NAV-16",
+    "NAV-02",
+    "NAV-06"
+   ],
+   "hero": [
+    "HERO-11",
+    "HERO-01",
+    "HERO-05",
+    "HERO-19"
+   ],
+   "footer": [
+    "FOOTER-04",
+    "FOOTER-06",
+    "FOOTER-05"
+   ],
+   "body_prefer": [
+    "SERVICES-05",
+    "WORK-05",
+    "LOGOS-03",
+    "TEAM-02",
+    "FAQ-02",
+    "PROCESS-03"
+   ],
+   "body_avoid": [],
+   "legacy_archetype": "H_SWISS_PREMIUM",
+   "profile": {
+    "energy": 2,
+    "luxury": 3,
+    "playfulness": 1,
+    "tech": 3,
+    "trust": 4
+   },
+   "industries": [
+    "agency_branding",
+    "studio_dev_web",
+    "saas_b2b",
+    "real_estate_architecture",
+    "legal_consulting",
+    "fintech_finance"
+   ]
+  },
+  "neo-brutal": {
+   "name": "Neo Brutal",
+   "look": "cream page, black outlines, hard offset shadows, candy fills, chunky grotesk",
+   "refs": "Gumroad",
+   "modes": [
+    "light"
+   ],
+   "palette_tags": [
+    "candy",
+    "butter",
+    "acid-light"
+   ],
+   "type_voices": [
+    "quirky",
+    "wide",
+    "grotesk"
+   ],
+   "shape": [
+    "brutal"
+   ],
+   "texture": [
+    "none",
+    "dots"
+   ],
+   "imagery": [
+    "punchy",
+    "natural"
+   ],
+   "em": [
+    "marker"
+   ],
+   "density": [
+    "compact",
+    "standard"
+   ],
+   "motion": [
+    2,
+    3
+   ],
+   "nav": [
+    "NAV-10"
+   ],
+   "hero": [
+    "HERO-12",
+    "HERO-16",
+    "HERO-18"
+   ],
+   "footer": [
+    "FOOTER-07",
+    "FOOTER-09"
+   ],
+   "body_prefer": [
+    "SERVICES-06",
+    "STATS-03",
+    "TESTI-03",
+    "CTA-05",
+    "PROCESS-04"
+   ],
+   "body_avoid": [
+    "ABOUT-04"
+   ],
+   "legacy_archetype": "C_RAW_WIRE",
+   "profile": {
+    "energy": 4,
+    "luxury": 1,
+    "playfulness": 5,
+    "tech": 3,
+    "trust": 2
+   },
+   "industries": [
+    "creator_personal_brand",
+    "ecommerce_dtc",
+    "gaming_web3",
+    "agency_marketing",
+    "event_music_nightlife"
+   ]
+  },
+  "retro-pop": {
+   "name": "Retro Pop",
+   "look": "cream + butter + sky, friendly serif, outlined buttons, colour bookends",
+   "refs": "Fishwife, Graza",
+   "modes": [
+    "light"
+   ],
+   "palette_tags": [
+    "butter",
+    "sky",
+    "citrus",
+    "terracotta"
+   ],
+   "type_voices": [
+    "soft-serif",
+    "condensed",
+    "rounded"
+   ],
+   "shape": [
+    "crisp",
+    "soft",
+    "brutal"
+   ],
+   "texture": [
+    "grain",
+    "none"
+   ],
+   "imagery": [
+    "warm",
+    "punchy"
+   ],
+   "em": [
+    "marker",
+    "wavy",
+    "serif-italic"
+   ],
+   "density": [
+    "standard"
+   ],
+   "motion": [
+    2,
+    3
+   ],
+   "nav": [
+    "NAV-13",
+    "NAV-09",
+    "NAV-01"
+   ],
+   "hero": [
+    "HERO-16",
+    "HERO-18",
+    "HERO-14"
+   ],
+   "footer": [
+    "FOOTER-09",
+    "FOOTER-02"
+   ],
+   "body_prefer": [
+    "SERVICES-08",
+    "PRICELIST-02",
+    "TESTI-03",
+    "PROCESS-04",
+    "WORK-06"
+   ],
+   "body_avoid": [],
+   "legacy_archetype": "D_MEGA_TYPE",
+   "profile": {
+    "energy": 4,
+    "luxury": 2,
+    "playfulness": 5,
+    "tech": 1,
+    "trust": 3
+   },
+   "industries": [
+    "restaurant_bar_cafe",
+    "ecommerce_dtc",
+    "creator_personal_brand",
+    "event_music_nightlife"
+   ]
+  },
+  "color-block": {
+   "name": "Colour Block",
+   "look": "flat saturated blocks, giant uppercase, dashed links, one colour per section",
+   "refs": "Oatly, Graza",
+   "modes": [
+    "light",
+    "dark"
+   ],
+   "palette_tags": [
+    "candy",
+    "citrus",
+    "acid-light",
+    "signal-red"
+   ],
+   "type_voices": [
+    "condensed",
+    "rounded",
+    "quirky"
+   ],
+   "shape": [
+    "hairline",
+    "brutal"
+   ],
+   "texture": [
+    "none"
+   ],
+   "imagery": [
+    "punchy"
+   ],
+   "em": [
+    "marker",
+    "accent"
+   ],
+   "density": [
+    "standard",
+    "compact"
+   ],
+   "motion": [
+    2,
+    3
+   ],
+   "nav": [
+    "NAV-13",
+    "NAV-04",
+    "NAV-10"
+   ],
+   "hero": [
+    "HERO-18",
+    "HERO-12",
+    "HERO-22",
+    "HERO-03"
+   ],
+   "footer": [
+    "FOOTER-09",
+    "FOOTER-07",
+    "FOOTER-01"
+   ],
+   "body_prefer": [
+    "SERVICES-08",
+    "STATS-03",
+    "CTA-05",
+    "TESTI-03"
+   ],
+   "body_avoid": [
+    "ABOUT-04"
+   ],
+   "legacy_archetype": "D_MEGA_TYPE",
+   "profile": {
+    "energy": 5,
+    "luxury": 1,
+    "playfulness": 5,
+    "tech": 2,
+    "trust": 2
+   },
+   "industries": [
+    "ecommerce_dtc",
+    "fitness_sports",
+    "event_music_nightlife",
+    "restaurant_bar_cafe",
+    "agency_marketing"
+   ]
+  },
+  "warm-clinical": {
+   "name": "Warm Clinical",
+   "look": "warm off-white, sage + brick, serif headlines, pill buttons, explicit prices",
+   "refs": "Parsley Health, One Medical",
+   "modes": [
+    "light"
+   ],
+   "palette_tags": [
+    "sage",
+    "clinical",
+    "sand",
+    "ocean"
+   ],
+   "type_voices": [
+    "soft-serif",
+    "geometric",
+    "humanist"
+   ],
+   "shape": [
+    "soft",
+    "round"
+   ],
+   "texture": [
+    "none"
+   ],
+   "imagery": [
+    "natural",
+    "warm"
+   ],
+   "em": [
+    "serif-italic",
+    "accent"
+   ],
+   "density": [
+    "standard",
+    "airy"
+   ],
+   "motion": [
+    0,
+    1
+   ],
+   "nav": [
+    "NAV-15",
+    "NAV-14",
+    "NAV-07"
+   ],
+   "hero": [
+    "HERO-13",
+    "HERO-14",
+    "HERO-05",
+    "HERO-01"
+   ],
+   "footer": [
+    "FOOTER-08",
+    "FOOTER-10",
+    "FOOTER-04"
+   ],
+   "body_prefer": [
+    "SERVICES-07",
+    "FAQ-02",
+    "PROCESS-03",
+    "CONTACT-03",
+    "TESTI-03"
+   ],
+   "body_avoid": [],
+   "legacy_archetype": "H_SWISS_PREMIUM",
+   "profile": {
+    "energy": 2,
+    "luxury": 2,
+    "playfulness": 2,
+    "tech": 2,
+    "trust": 5
+   },
+   "industries": [
+    "healthcare_clinic",
+    "wellness_beauty",
+    "legal_consulting",
+    "fintech_finance",
+    "education_course",
+    "local_trades"
+   ]
+  },
+  "friendly-blob": {
+   "name": "Friendly Blob",
+   "look": "pastel warm surfaces, 32px radius everywhere, blobs, one bright CTA colour",
+   "refs": "Headspace, Calm",
+   "modes": [
+    "light",
+    "dark"
+   ],
+   "palette_tags": [
+    "pastel",
+    "blush",
+    "sky",
+    "midnight"
+   ],
+   "type_voices": [
+    "rounded",
+    "geometric",
+    "humanist"
+   ],
+   "shape": [
+    "round"
+   ],
+   "texture": [
+    "none"
+   ],
+   "imagery": [
+    "natural",
+    "faded"
+   ],
+   "em": [
+    "accent",
+    "marker"
+   ],
+   "density": [
+    "airy",
+    "standard"
+   ],
+   "motion": [
+    1,
+    2
+   ],
+   "nav": [
+    "NAV-14",
+    "NAV-01",
+    "NAV-07"
+   ],
+   "hero": [
+    "HERO-13",
+    "HERO-19",
+    "HERO-05"
+   ],
+   "footer": [
+    "FOOTER-10",
+    "FOOTER-02"
+   ],
+   "body_prefer": [
+    "SERVICES-07",
+    "SERVICES-08",
+    "TESTI-03",
+    "PROCESS-03",
+    "FAQ-02"
+   ],
+   "body_avoid": [],
+   "legacy_archetype": "F_SPATIAL_GLOW",
+   "profile": {
+    "energy": 3,
+    "luxury": 2,
+    "playfulness": 4,
+    "tech": 2,
+    "trust": 4
+   },
+   "industries": [
+    "wellness_beauty",
+    "education_course",
+    "healthcare_clinic",
+    "ai_product",
+    "nonprofit"
+   ]
+  },
+  "playful-bauhaus": {
+   "name": "Playful Bauhaus",
+   "look": "near-black or cream with candy yellow/pink/blue geometry, outline rings",
+   "refs": "Brilliant",
+   "modes": [
+    "dark",
+    "light"
+   ],
+   "palette_tags": [
+    "candy",
+    "bauhaus",
+    "midnight"
+   ],
+   "type_voices": [
+    "geometric",
+    "wide",
+    "rounded"
+   ],
+   "shape": [
+    "soft",
+    "crisp"
+   ],
+   "texture": [
+    "dots",
+    "none"
+   ],
+   "imagery": [
+    "punchy",
+    "natural"
+   ],
+   "em": [
+    "marker",
+    "accent"
+   ],
+   "density": [
+    "standard"
+   ],
+   "motion": [
+    2,
+    3
+   ],
+   "nav": [
+    "NAV-14",
+    "NAV-01",
+    "NAV-13"
+   ],
+   "hero": [
+    "HERO-19",
+    "HERO-13",
+    "HERO-21",
+    "HERO-22"
+   ],
+   "footer": [
+    "FOOTER-10",
+    "FOOTER-01"
+   ],
+   "body_prefer": [
+    "SERVICES-08",
+    "STATS-03",
+    "PROCESS-03",
+    "TESTI-03"
+   ],
+   "body_avoid": [],
+   "legacy_archetype": "F_SPATIAL_GLOW",
+   "profile": {
+    "energy": 4,
+    "luxury": 1,
+    "playfulness": 4,
+    "tech": 4,
+    "trust": 3
+   },
+   "industries": [
+    "education_course",
+    "ai_product",
+    "saas_b2b",
+    "gaming_web3",
+    "creator_personal_brand"
+   ]
+  },
+  "documentary": {
+   "name": "Documentary",
+   "look": "warm grey page, full-bleed real photography, condensed caps, live counters, one yellow",
+   "refs": "charity: water, Serpentine",
+   "modes": [
+    "light"
+   ],
+   "palette_tags": [
+    "newsprint",
+    "butter",
+    "stone",
+    "signal-red"
+   ],
+   "type_voices": [
+    "condensed",
+    "grotesk",
+    "book-serif"
+   ],
+   "shape": [
+    "hairline",
+    "corner"
+   ],
+   "texture": [
+    "none",
+    "grain"
+   ],
+   "imagery": [
+    "natural",
+    "mono"
+   ],
+   "em": [
+    "underline",
+    "accent"
+   ],
+   "density": [
+    "standard"
+   ],
+   "motion": [
+    1,
+    2
+   ],
+   "nav": [
+    "NAV-15",
+    "NAV-02",
+    "NAV-07"
+   ],
+   "hero": [
+    "HERO-15",
+    "HERO-05",
+    "HERO-11"
+   ],
+   "footer": [
+    "FOOTER-08",
+    "FOOTER-06",
+    "FOOTER-02"
+   ],
+   "body_prefer": [
+    "STATS-03",
+    "GALLERY-03",
+    "TESTI-04",
+    "ABOUT-05",
+    "LOGOS-03"
+   ],
+   "body_avoid": [],
+   "legacy_archetype": "B_CINEMATIC",
+   "profile": {
+    "energy": 3,
+    "luxury": 2,
+    "playfulness": 1,
+    "tech": 1,
+    "trust": 5
+   },
+   "industries": [
+    "nonprofit",
+    "education_course",
+    "construction_industrial",
+    "local_trades",
+    "hotel_travel",
+    "photo_film"
+   ]
+  },
+  "dark-glass": {
+   "name": "Dark Glass",
+   "look": "near-black layers, 1px inset highlights, radial glow, product window, key chips",
+   "refs": "Raycast, Linear",
+   "modes": [
+    "dark"
+   ],
+   "palette_tags": [
+    "midnight",
+    "neon",
+    "acid"
+   ],
+   "type_voices": [
+    "neo-grotesk",
+    "geometric",
+    "grotesk"
+   ],
+   "shape": [
+    "soft",
+    "crisp"
+   ],
+   "texture": [
+    "none",
+    "grid"
+   ],
+   "imagery": [
+    "natural"
+   ],
+   "em": [
+    "accent",
+    "serif-italic"
+   ],
+   "density": [
+    "standard"
+   ],
+   "motion": [
+    2,
+    3
+   ],
+   "nav": [
+    "NAV-01",
+    "NAV-08",
+    "NAV-14"
+   ],
+   "hero": [
+    "HERO-21",
+    "HERO-10",
+    "HERO-19",
+    "HERO-04"
+   ],
+   "footer": [
+    "FOOTER-01",
+    "FOOTER-10"
+   ],
+   "body_prefer": [
+    "SERVICES-02",
+    "FEATURES-01",
+    "PROCESS-03",
+    "FAQ-02"
+   ],
+   "body_avoid": [],
+   "legacy_archetype": "F_SPATIAL_GLOW",
+   "profile": {
+    "energy": 3,
+    "luxury": 3,
+    "playfulness": 2,
+    "tech": 5,
+    "trust": 3
+   },
+   "industries": [
+    "saas_b2b",
+    "ai_product",
+    "studio_dev_web",
+    "fintech_finance",
+    "gaming_web3"
+   ]
+  },
+  "terminal": {
+   "name": "Terminal Schematic",
+   "look": "teal-black, mono labels, Fig. captions, dot leaders, green signal",
+   "refs": "Oxide Computer",
+   "modes": [
+    "dark"
+   ],
+   "palette_tags": [
+    "acid",
+    "midnight",
+    "forest"
+   ],
+   "type_voices": [
+    "mono",
+    "grotesk"
+   ],
+   "shape": [
+    "hairline",
+    "crisp"
+   ],
+   "texture": [
+    "fine-grid",
+    "scan"
+   ],
+   "imagery": [
+    "mono",
+    "noir"
+   ],
+   "em": [
+    "accent",
+    "underline"
+   ],
+   "density": [
+    "compact"
+   ],
+   "motion": [
+    1,
+    2
+   ],
+   "nav": [
+    "NAV-16",
+    "NAV-05"
+   ],
+   "hero": [
+    "HERO-07",
+    "HERO-21",
+    "HERO-11"
+   ],
+   "footer": [
+    "FOOTER-05",
+    "FOOTER-06"
+   ],
+   "body_prefer": [
+    "SERVICES-05",
+    "PROCESS-04",
+    "FAQ-02",
+    "LOGOS-03"
+   ],
+   "body_avoid": [],
+   "legacy_archetype": "C_RAW_WIRE",
+   "profile": {
+    "energy": 2,
+    "luxury": 2,
+    "playfulness": 2,
+    "tech": 5,
+    "trust": 3
+   },
+   "industries": [
+    "studio_dev_web",
+    "saas_b2b",
+    "ai_product",
+    "gaming_web3",
+    "construction_industrial"
+   ]
+  },
+  "black-editorial": {
+   "name": "Black Editorial",
+   "look": "pure black, big serif display, mono details, one mint/amber accent",
+   "refs": "Resend",
+   "modes": [
+    "dark"
+   ],
+   "palette_tags": [
+    "mono",
+    "acid",
+    "oxblood",
+    "navy-gold"
+   ],
+   "type_voices": [
+    "didone",
+    "soft-serif"
+   ],
+   "shape": [
+    "crisp",
+    "hairline"
+   ],
+   "texture": [
+    "grain",
+    "none"
+   ],
+   "imagery": [
+    "mono",
+    "noir"
+   ],
+   "em": [
+    "serif-italic",
+    "accent-italic"
+   ],
+   "density": [
+    "airy",
+    "standard"
+   ],
+   "motion": [
+    1,
+    2
+   ],
+   "nav": [
+    "NAV-16",
+    "NAV-01",
+    "NAV-11"
+   ],
+   "hero": [
+    "HERO-11",
+    "HERO-21",
+    "HERO-01",
+    "HERO-20"
+   ],
+   "footer": [
+    "FOOTER-06",
+    "FOOTER-04",
+    "FOOTER-01"
+   ],
+   "body_prefer": [
+    "TESTI-04",
+    "ABOUT-03",
+    "SERVICES-05",
+    "STATS-04"
+   ],
+   "body_avoid": [],
+   "legacy_archetype": "A_NEON_NOIR",
+   "profile": {
+    "energy": 2,
+    "luxury": 4,
+    "playfulness": 1,
+    "tech": 4,
+    "trust": 4
+   },
+   "industries": [
+    "saas_b2b",
+    "ai_product",
+    "agency_branding",
+    "legal_consulting",
+    "fintech_finance",
+    "luxury_fashion"
+   ]
+  },
+  "dot-matrix": {
+   "name": "Dot Matrix",
+   "look": "strict black/white, pixel display numerals, one red dot, pill buttons",
+   "refs": "Nothing",
+   "modes": [
+    "light",
+    "dark"
+   ],
+   "palette_tags": [
+    "mono",
+    "signal-red"
+   ],
+   "type_voices": [
+    "pixel",
+    "mono",
+    "neo-grotesk"
+   ],
+   "shape": [
+    "round",
+    "crisp"
+   ],
+   "texture": [
+    "dots"
+   ],
+   "imagery": [
+    "mono",
+    "natural"
+   ],
+   "em": [
+    "accent"
+   ],
+   "density": [
+    "standard"
+   ],
+   "motion": [
+    1,
+    2
+   ],
+   "nav": [
+    "NAV-16",
+    "NAV-13",
+    "NAV-01"
+   ],
+   "hero": [
+    "HERO-22",
+    "HERO-10",
+    "HERO-21",
+    "HERO-15"
+   ],
+   "footer": [
+    "FOOTER-05",
+    "FOOTER-04"
+   ],
+   "body_prefer": [
+    "STATS-03",
+    "LOGOS-03",
+    "SERVICES-05"
+   ],
+   "body_avoid": [],
+   "legacy_archetype": "C_RAW_WIRE",
+   "profile": {
+    "energy": 3,
+    "luxury": 3,
+    "playfulness": 3,
+    "tech": 5,
+    "trust": 3
+   },
+   "industries": [
+    "ecommerce_dtc",
+    "gaming_web3",
+    "ai_product",
+    "event_music_nightlife",
+    "studio_dev_web"
+   ]
+  },
+  "retro-os": {
+   "name": "Retro OS",
+   "look": "warm paper, beveled buttons, window frames, mascot energy, tangerine",
+   "refs": "PostHog",
+   "modes": [
+    "light"
+   ],
+   "palette_tags": [
+    "kraft",
+    "citrus",
+    "butter",
+    "sky"
+   ],
+   "type_voices": [
+    "rounded",
+    "quirky",
+    "mono"
+   ],
+   "shape": [
+    "crisp",
+    "brutal"
+   ],
+   "texture": [
+    "none",
+    "dots"
+   ],
+   "imagery": [
+    "natural",
+    "punchy"
+   ],
+   "em": [
+    "marker",
+    "wavy"
+   ],
+   "density": [
+    "standard",
+    "compact"
+   ],
+   "motion": [
+    1,
+    2
+   ],
+   "nav": [
+    "NAV-14",
+    "NAV-02",
+    "NAV-10"
+   ],
+   "hero": [
+    "HERO-21",
+    "HERO-19",
+    "HERO-12"
+   ],
+   "footer": [
+    "FOOTER-10",
+    "FOOTER-07"
+   ],
+   "body_prefer": [
+    "SERVICES-06",
+    "PROCESS-04",
+    "FAQ-02",
+    "TESTI-03"
+   ],
+   "body_avoid": [],
+   "legacy_archetype": "H_SWISS_PREMIUM",
+   "profile": {
+    "energy": 3,
+    "luxury": 1,
+    "playfulness": 5,
+    "tech": 4,
+    "trust": 3
+   },
+   "industries": [
+    "saas_b2b",
+    "studio_dev_web",
+    "education_course",
+    "creator_personal_brand",
+    "gaming_web3"
+   ]
+  },
+  "club-zine": {
+   "name": "Club Zine",
+   "look": "black, condensed uppercase rows, ruled lists, neon accent, scanlines",
+   "refs": "NTS Radio, Dazed",
+   "modes": [
+    "dark",
+    "light"
+   ],
+   "palette_tags": [
+    "neon",
+    "acid",
+    "signal-red",
+    "acid-light"
+   ],
+   "type_voices": [
+    "condensed",
+    "wide"
+   ],
+   "shape": [
+    "hairline"
+   ],
+   "texture": [
+    "scan",
+    "grain"
+   ],
+   "imagery": [
+    "noir",
+    "punchy",
+    "duotone"
+   ],
+   "em": [
+    "marker",
+    "accent"
+   ],
+   "density": [
+    "compact",
+    "standard"
+   ],
+   "motion": [
+    2,
+    3
+   ],
+   "nav": [
+    "NAV-13",
+    "NAV-05",
+    "NAV-04"
+   ],
+   "hero": [
+    "HERO-22",
+    "HERO-03",
+    "HERO-08",
+    "HERO-15"
+   ],
+   "footer": [
+    "FOOTER-09",
+    "FOOTER-05",
+    "FOOTER-01"
+   ],
+   "body_prefer": [
+    "SERVICES-05",
+    "GALLERY-02",
+    "LOGOS-03",
+    "STATS-03"
+   ],
+   "body_avoid": [
+    "ABOUT-04",
+    "CTA-04"
+   ],
+   "legacy_archetype": "D_MEGA_TYPE",
+   "profile": {
+    "energy": 5,
+    "luxury": 2,
+    "playfulness": 4,
+    "tech": 3,
+    "trust": 2
+   },
+   "industries": [
+    "event_music_nightlife",
+    "fitness_sports",
+    "creator_personal_brand",
+    "agency_marketing",
+    "photo_film"
+   ]
+  },
+  "cinematic": {
+   "name": "Cinematic",
+   "look": "near-black, full-bleed motion imagery, wordmark, grain, white type",
+   "refs": "AJ Marketing, film studios",
+   "modes": [
+    "dark"
+   ],
+   "palette_tags": [
+    "midnight",
+    "mono",
+    "navy-gold",
+    "oxblood"
+   ],
+   "type_voices": [
+    "grotesk",
+    "condensed",
+    "didone"
+   ],
+   "shape": [
+    "hairline",
+    "soft"
+   ],
+   "texture": [
+    "grain"
+   ],
+   "imagery": [
+    "noir",
+    "natural"
+   ],
+   "em": [
+    "accent",
+    "serif-italic"
+   ],
+   "density": [
+    "airy"
+   ],
+   "motion": [
+    2,
+    3
+   ],
+   "nav": [
+    "NAV-03",
+    "NAV-06",
+    "NAV-08"
+   ],
+   "hero": [
+    "HERO-02",
+    "HERO-15",
+    "HERO-05"
+   ],
+   "footer": [
+    "FOOTER-03",
+    "FOOTER-02"
+   ],
+   "body_prefer": [
+    "GALLERY-02",
+    "WORK-05",
+    "SERVICES-03",
+    "TESTI-04"
+   ],
+   "body_avoid": [],
+   "legacy_archetype": "B_CINEMATIC",
+   "profile": {
+    "energy": 4,
+    "luxury": 4,
+    "playfulness": 2,
+    "tech": 2,
+    "trust": 3
+   },
+   "industries": [
+    "photo_film",
+    "agency_marketing",
+    "hotel_travel",
+    "restaurant_bar_cafe",
+    "event_music_nightlife",
+    "creator_personal_brand"
+   ]
+  },
+  "white-cube": {
+   "name": "White Cube",
+   "look": "pure white, framed work, one asymmetric radius, per-section colour",
+   "refs": "Serpentine Galleries",
+   "modes": [
+    "light"
+   ],
+   "palette_tags": [
+    "mono",
+    "bauhaus",
+    "clinical"
+   ],
+   "type_voices": [
+    "geometric",
+    "book-serif",
+    "neo-grotesk"
+   ],
+   "shape": [
+    "corner",
+    "hairline",
+    "framed"
+   ],
+   "texture": [
+    "none"
+   ],
+   "imagery": [
+    "natural"
+   ],
+   "em": [
+    "accent",
+    "underline"
+   ],
+   "density": [
+    "airy"
+   ],
+   "motion": [
+    1,
+    2
+   ],
+   "nav": [
+    "NAV-12",
+    "NAV-16",
+    "NAV-06"
+   ],
+   "hero": [
+    "HERO-17",
+    "HERO-15",
+    "HERO-11"
+   ],
+   "footer": [
+    "FOOTER-04",
+    "FOOTER-03"
+   ],
+   "body_prefer": [
+    "GALLERY-03",
+    "WORK-05",
+    "LOGOS-03",
+    "TEAM-02"
+   ],
+   "body_avoid": [],
+   "legacy_archetype": "G_EDITORIAL_LIGHT",
+   "profile": {
+    "energy": 2,
+    "luxury": 4,
+    "playfulness": 2,
+    "tech": 2,
+    "trust": 3
+   },
+   "industries": [
+    "photo_film",
+    "real_estate_architecture",
+    "agency_branding",
+    "creator_personal_brand",
+    "nonprofit"
+   ]
+  },
+  "romance": {
+   "name": "Romance",
+   "look": "ivory/blush, high-contrast serif + italic, arches, polaroids, ornaments, film strips",
+   "refs": "wedding studios, stationery",
+   "modes": [
+    "light",
+    "dark"
+   ],
+   "palette_tags": [
+    "blush",
+    "linen",
+    "sand",
+    "oxblood"
+   ],
+   "type_voices": [
+    "didone",
+    "soft-serif",
+    "script"
+   ],
+   "shape": [
+    "arch",
+    "framed",
+    "corner"
+   ],
+   "texture": [
+    "paper",
+    "grain"
+   ],
+   "imagery": [
+    "warm",
+    "faded"
+   ],
+   "em": [
+    "serif-italic",
+    "accent-italic"
+   ],
+   "density": [
+    "airy"
+   ],
+   "motion": [
+    1,
+    2
+   ],
+   "nav": [
+    "NAV-09",
+    "NAV-07",
+    "NAV-06"
+   ],
+   "hero": [
+    "HERO-17",
+    "HERO-14",
+    "HERO-15",
+    "HERO-09"
+   ],
+   "footer": [
+    "FOOTER-11",
+    "FOOTER-03"
+   ],
+   "body_prefer": [
+    "WORK-06",
+    "ABOUT-04",
+    "CTA-04",
+    "GALLERY-02",
+    "TESTI-04",
+    "STATS-04"
+   ],
+   "body_avoid": [],
+   "legacy_archetype": "E_LUXE_SERIF",
+   "profile": {
+    "energy": 2,
+    "luxury": 4,
+    "playfulness": 2,
+    "tech": 1,
+    "trust": 4
+   },
+   "industries": [
+    "photo_film",
+    "event_music_nightlife",
+    "hotel_travel",
+    "wellness_beauty",
+    "luxury_fashion"
+   ]
+  },
+  "organic": {
+   "name": "Organic Earthy",
+   "look": "kraft/terracotta/olive, soft serif, arches, paper grain, menu boards",
+   "refs": "bakeries, roasters, natural skincare",
+   "modes": [
+    "light",
+    "dark"
+   ],
+   "palette_tags": [
+    "kraft",
+    "terracotta",
+    "sage",
+    "forest"
+   ],
+   "type_voices": [
+    "soft-serif",
+    "humanist",
+    "book-serif",
+    "slab"
+   ],
+   "shape": [
+    "arch",
+    "soft"
+   ],
+   "texture": [
+    "paper",
+    "grain"
+   ],
+   "imagery": [
+    "warm",
+    "natural"
+   ],
+   "em": [
+    "serif-italic",
+    "wavy"
+   ],
+   "density": [
+    "standard",
+    "airy"
+   ],
+   "motion": [
+    1,
+    2
+   ],
+   "nav": [
+    "NAV-09",
+    "NAV-13",
+    "NAV-07"
+   ],
+   "hero": [
+    "HERO-14",
+    "HERO-15",
+    "HERO-16",
+    "HERO-05"
+   ],
+   "footer": [
+    "FOOTER-11",
+    "FOOTER-09",
+    "FOOTER-02"
+   ],
+   "body_prefer": [
+    "PRICELIST-02",
+    "SERVICES-09",
+    "ABOUT-05",
+    "GALLERY-03",
+    "CONTACT-03"
+   ],
+   "body_avoid": [],
+   "legacy_archetype": "G_EDITORIAL_LIGHT",
+   "profile": {
+    "energy": 2,
+    "luxury": 3,
+    "playfulness": 3,
+    "tech": 1,
+    "trust": 3
+   },
+   "industries": [
+    "restaurant_bar_cafe",
+    "wellness_beauty",
+    "ecommerce_dtc",
+    "hotel_travel",
+    "local_trades"
+   ]
+  },
+  "sport": {
+   "name": "Sport Condensed",
+   "look": "high contrast, condensed caps, colour split, big numbers",
+   "refs": "athletic brands",
+   "modes": [
+    "dark",
+    "light"
+   ],
+   "palette_tags": [
+    "signal-red",
+    "acid",
+    "neon",
+    "cobalt"
+   ],
+   "type_voices": [
+    "condensed",
+    "wide"
+   ],
+   "shape": [
+    "hairline",
+    "crisp"
+   ],
+   "texture": [
+    "none",
+    "grain"
+   ],
+   "imagery": [
+    "punchy",
+    "noir"
+   ],
+   "em": [
+    "accent",
+    "marker"
+   ],
+   "density": [
+    "compact"
+   ],
+   "motion": [
+    2,
+    3
+   ],
+   "nav": [
+    "NAV-04",
+    "NAV-13",
+    "NAV-10"
+   ],
+   "hero": [
+    "HERO-18",
+    "HERO-22",
+    "HERO-03",
+    "HERO-15"
+   ],
+   "footer": [
+    "FOOTER-09",
+    "FOOTER-01"
+   ],
+   "body_prefer": [
+    "STATS-03",
+    "CTA-05",
+    "SERVICES-05",
+    "GALLERY-03"
+   ],
+   "body_avoid": [
+    "ABOUT-04"
+   ],
+   "legacy_archetype": "D_MEGA_TYPE",
+   "profile": {
+    "energy": 5,
+    "luxury": 2,
+    "playfulness": 3,
+    "tech": 2,
+    "trust": 3
+   },
+   "industries": [
+    "fitness_sports",
+    "event_music_nightlife",
+    "construction_industrial",
+    "ecommerce_dtc"
+   ]
+  },
+  "architectural": {
+   "name": "Architectural Mono",
+   "look": "concrete greys, wide neo-grotesk, side rail, fine grid, monochrome photography",
+   "refs": "architecture studios",
+   "modes": [
+    "light",
+    "dark"
+   ],
+   "palette_tags": [
+    "stone",
+    "mono",
+    "clinical"
+   ],
+   "type_voices": [
+    "neo-grotesk",
+    "wide",
+    "grotesk"
+   ],
+   "shape": [
+    "hairline",
+    "corner"
+   ],
+   "texture": [
+    "fine-grid",
+    "none"
+   ],
+   "imagery": [
+    "mono",
+    "faded"
+   ],
+   "em": [
+    "underline",
+    "accent"
+   ],
+   "density": [
+    "airy"
+   ],
+   "motion": [
+    1,
+    2
+   ],
+   "nav": [
+    "NAV-12",
+    "NAV-16",
+    "NAV-06"
+   ],
+   "hero": [
+    "HERO-20",
+    "HERO-17",
+    "HERO-11",
+    "HERO-15"
+   ],
+   "footer": [
+    "FOOTER-04",
+    "FOOTER-06"
+   ],
+   "body_prefer": [
+    "WORK-05",
+    "SERVICES-05",
+    "TEAM-02",
+    "GALLERY-03"
+   ],
+   "body_avoid": [],
+   "legacy_archetype": "H_SWISS_PREMIUM",
+   "profile": {
+    "energy": 2,
+    "luxury": 4,
+    "playfulness": 1,
+    "tech": 3,
+    "trust": 4
+   },
+   "industries": [
+    "real_estate_architecture",
+    "construction_industrial",
+    "agency_branding",
+    "photo_film",
+    "legal_consulting"
+   ]
+  },
+  "neon-noir": {
+   "name": "Neon Noir",
+   "look": "near-black, acid accent, grid lines, statement hero, bento",
+   "refs": "v1 A_NEON_NOIR",
+   "modes": [
+    "dark",
+    "light"
+   ],
+   "palette_tags": [
+    "neon",
+    "acid",
+    "midnight"
+   ],
+   "type_voices": [
+    "grotesk",
+    "neo-grotesk"
+   ],
+   "shape": [
+    "soft"
+   ],
+   "texture": [
+    "grid",
+    "none"
+   ],
+   "imagery": [
+    "natural"
+   ],
+   "em": [
+    "accent"
+   ],
+   "density": [
+    "standard"
+   ],
+   "motion": [
+    2,
+    3
+   ],
+   "nav": [
+    "NAV-01",
+    "NAV-02",
+    "NAV-04"
+   ],
+   "hero": [
+    "HERO-01",
+    "HERO-06",
+    "HERO-04",
+    "HERO-10",
+    "HERO-19"
+   ],
+   "footer": [
+    "FOOTER-01",
+    "FOOTER-02"
+   ],
+   "body_prefer": [
+    "SERVICES-02",
+    "WORK-01",
+    "STATS-01",
+    "PROCESS-03"
+   ],
+   "body_avoid": [],
+   "legacy_archetype": "A_NEON_NOIR",
+   "profile": {
+    "energy": 4,
+    "luxury": 2,
+    "playfulness": 2,
+    "tech": 4,
+    "trust": 3
+   },
+   "industries": [
+    "agency_marketing",
+    "saas_b2b",
+    "studio_dev_web",
+    "ai_product",
+    "other"
+   ]
+  },
+  "mega-type": {
+   "name": "Mega Type",
+   "look": "warm black, enormous display type, cycling words, outline lines",
+   "refs": "v1 D_MEGA_TYPE",
+   "modes": [
+    "dark",
+    "light"
+   ],
+   "palette_tags": [
+    "signal-red",
+    "butter",
+    "acid",
+    "mono"
+   ],
+   "type_voices": [
+    "condensed",
+    "wide",
+    "grotesk"
+   ],
+   "shape": [
+    "hairline",
+    "crisp"
+   ],
+   "texture": [
+    "grain",
+    "none"
+   ],
+   "imagery": [
+    "punchy",
+    "noir"
+   ],
+   "em": [
+    "accent",
+    "marker"
+   ],
+   "density": [
+    "standard"
+   ],
+   "motion": [
+    2,
+    3
+   ],
+   "nav": [
+    "NAV-04",
+    "NAV-05",
+    "NAV-01",
+    "NAV-13"
+   ],
+   "hero": [
+    "HERO-03",
+    "HERO-22",
+    "HERO-08",
+    "HERO-12"
+   ],
+   "footer": [
+    "FOOTER-01",
+    "FOOTER-09"
+   ],
+   "body_prefer": [
+    "SERVICES-03",
+    "WORK-02",
+    "CTA-01",
+    "CTA-06"
+   ],
+   "body_avoid": [],
+   "legacy_archetype": "D_MEGA_TYPE",
+   "profile": {
+    "energy": 5,
+    "luxury": 2,
+    "playfulness": 4,
+    "tech": 2,
+    "trust": 2
+   },
+   "industries": [
+    "agency_branding",
+    "agency_marketing",
+    "creator_personal_brand",
+    "fitness_sports",
+    "event_music_nightlife"
+   ]
+  }
+ },
+ "restricted_layouts": {
+  "SERVICES-06": [
+   "neo-brutal",
+   "retro-os",
+   "color-block",
+   "playful-bauhaus"
+  ],
+  "SERVICES-08": [
+   "retro-pop",
+   "color-block",
+   "friendly-blob",
+   "playful-bauhaus",
+   "neo-brutal"
+  ],
+  "PROCESS-04": [
+   "retro-pop",
+   "neo-brutal",
+   "retro-os",
+   "terminal",
+   "organic"
+  ],
+  "WORK-06": [
+   "romance",
+   "retro-pop",
+   "organic",
+   "friendly-blob"
+  ],
+  "ABOUT-04": [
+   "quiet-luxe",
+   "romance",
+   "organic",
+   "editorial-journal",
+   "cinematic"
+  ],
+  "STATS-03": [
+   "neo-brutal",
+   "color-block",
+   "documentary",
+   "sport",
+   "club-zine",
+   "dot-matrix",
+   "playful-bauhaus"
+  ],
+  "TESTI-03": [
+   "retro-pop",
+   "neo-brutal",
+   "friendly-blob",
+   "warm-clinical",
+   "color-block",
+   "retro-os",
+   "playful-bauhaus",
+   "organic"
+  ],
+  "CTA-04": [
+   "quiet-luxe",
+   "romance",
+   "organic",
+   "editorial-journal"
+  ],
+  "CTA-05": [
+   "color-block",
+   "neo-brutal",
+   "sport",
+   "club-zine",
+   "retro-pop",
+   "mega-type"
+  ],
+  "GALLERY-02": [
+   "romance",
+   "cinematic",
+   "club-zine",
+   "white-cube",
+   "documentary"
+  ],
+  "PRICELIST-02": [
+   "organic",
+   "retro-pop",
+   "quiet-luxe",
+   "editorial-journal",
+   "romance",
+   "cinematic"
+  ],
+  "HERO-12": [
+   "neo-brutal",
+   "color-block",
+   "retro-os",
+   "mega-type"
+  ],
+  "HERO-16": [
+   "retro-pop",
+   "neo-brutal",
+   "organic"
+  ],
+  "HERO-07": [
+   "terminal"
+  ],
+  "NAV-10": [
+   "neo-brutal",
+   "retro-os",
+   "color-block",
+   "sport"
+  ],
+  "FOOTER-07": [
+   "neo-brutal",
+   "retro-os",
+   "color-block"
+  ],
+  "FOOTER-11": [
+   "quiet-luxe",
+   "romance",
+   "organic"
+  ]
+ }
+}

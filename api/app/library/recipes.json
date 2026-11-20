@@ -1,0 +1,1208 @@
+{
+  "recipes": {
+    "R1": {
+      "title": "Agency / Studio (marketing, branding, dev)",
+      "slots": [
+        {
+          "slot": "nav",
+          "options": [
+            "NAV-02",
+            "NAV-01",
+            "NAV-04",
+            "NAV-05"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "hero",
+          "options": [
+            "HERO-01",
+            "HERO-06",
+            "HERO-02",
+            "HERO-03",
+            "HERO-07",
+            "HERO-08"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "proof",
+          "options": [
+            "LOGOS-02",
+            "LOGOS-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "statement",
+          "options": [
+            "ABOUT-01"
+          ],
+          "optional": true,
+          "surface": null
+        },
+        {
+          "slot": "services",
+          "options": [
+            "SERVICES-02",
+            "SERVICES-01",
+            "SERVICES-03"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "work",
+          "options": [
+            "WORK-04",
+            "WORK-01",
+            "WORK-02"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "results",
+          "options": [
+            "STATS-01"
+          ],
+          "optional": false,
+          "surface": "inverse"
+        },
+        {
+          "slot": "process",
+          "options": [
+            "PROCESS-01",
+            "PROCESS-02"
+          ],
+          "optional": true,
+          "surface": null
+        },
+        {
+          "slot": "trust",
+          "options": [
+            "TESTI-02",
+            "TESTI-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "cta",
+          "options": [
+            "CTA-01",
+            "CTA-03"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "footer",
+          "options": [
+            "FOOTER-01",
+            "FOOTER-02",
+            "FOOTER-05"
+          ],
+          "optional": false,
+          "surface": null
+        }
+      ]
+    },
+    "R2": {
+      "title": "SaaS / AI product",
+      "slots": [
+        {
+          "slot": "nav",
+          "options": [
+            "NAV-01",
+            "NAV-02"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "hero",
+          "options": [
+            "HERO-10",
+            "HERO-04",
+            "HERO-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "proof",
+          "options": [
+            "LOGOS-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "features",
+          "options": [
+            "FEATURES-01",
+            "SERVICES-04"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "deep-dive",
+          "options": [
+            "SERVICES-04",
+            "SERVICES-02"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "results",
+          "options": [
+            "STATS-02"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "trust",
+          "options": [
+            "TESTI-02",
+            "TESTI-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "pricing",
+          "options": [
+            "PRICING-01"
+          ],
+          "optional": true,
+          "surface": null
+        },
+        {
+          "slot": "faq",
+          "options": [
+            "FAQ-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "cta",
+          "options": [
+            "CTA-02",
+            "CTA-01"
+          ],
+          "optional": false,
+          "surface": "accent"
+        },
+        {
+          "slot": "footer",
+          "options": [
+            "FOOTER-01",
+            "FOOTER-03"
+          ],
+          "optional": false,
+          "surface": null
+        }
+      ]
+    },
+    "R3": {
+      "title": "Local service (clinic, dental, salon, trades, gym)",
+      "slots": [
+        {
+          "slot": "nav",
+          "options": [
+            "NAV-02",
+            "NAV-07",
+            "NAV-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "hero",
+          "options": [
+            "HERO-05",
+            "HERO-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "services",
+          "options": [
+            "SERVICES-02",
+            "SERVICES-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "about",
+          "options": [
+            "ABOUT-02"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "prices",
+          "options": [
+            "PRICELIST-01"
+          ],
+          "optional": true,
+          "surface": null
+        },
+        {
+          "slot": "results",
+          "options": [
+            "STATS-01"
+          ],
+          "optional": true,
+          "surface": null
+        },
+        {
+          "slot": "trust",
+          "options": [
+            "TESTI-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "faq",
+          "options": [
+            "FAQ-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "visit",
+          "options": [
+            "CONTACT-02"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "cta",
+          "options": [
+            "CTA-02"
+          ],
+          "optional": false,
+          "surface": "accent"
+        },
+        {
+          "slot": "footer",
+          "options": [
+            "FOOTER-04",
+            "FOOTER-02"
+          ],
+          "optional": false,
+          "surface": null
+        }
+      ]
+    },
+    "R4": {
+      "title": "Restaurant / Bar / Café",
+      "slots": [
+        {
+          "slot": "nav",
+          "options": [
+            "NAV-07",
+            "NAV-03"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "hero",
+          "options": [
+            "HERO-02",
+            "HERO-09",
+            "HERO-05"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "story",
+          "options": [
+            "ABOUT-01",
+            "ABOUT-02"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "menu",
+          "options": [
+            "PRICELIST-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "gallery",
+          "options": [
+            "GALLERY-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "signature",
+          "options": [
+            "WORK-03"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "trust",
+          "options": [
+            "TESTI-01"
+          ],
+          "optional": true,
+          "surface": null
+        },
+        {
+          "slot": "reserve",
+          "options": [
+            "CTA-02",
+            "CTA-03"
+          ],
+          "optional": false,
+          "surface": "accent"
+        },
+        {
+          "slot": "visit",
+          "options": [
+            "CONTACT-02"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "footer",
+          "options": [
+            "FOOTER-02",
+            "FOOTER-03"
+          ],
+          "optional": false,
+          "surface": null
+        }
+      ]
+    },
+    "R5": {
+      "title": "Hotel / Travel",
+      "slots": [
+        {
+          "slot": "nav",
+          "options": [
+            "NAV-07",
+            "NAV-03",
+            "NAV-04"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "hero",
+          "options": [
+            "HERO-02",
+            "HERO-09"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "manifesto",
+          "options": [
+            "ABOUT-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "rooms",
+          "options": [
+            "WORK-03",
+            "WORK-02"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "gallery",
+          "options": [
+            "GALLERY-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "amenities",
+          "options": [
+            "SERVICES-02"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "trust",
+          "options": [
+            "TESTI-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "location",
+          "options": [
+            "CONTACT-02"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "cta",
+          "options": [
+            "CTA-02"
+          ],
+          "optional": false,
+          "surface": "accent"
+        },
+        {
+          "slot": "footer",
+          "options": [
+            "FOOTER-02",
+            "FOOTER-03"
+          ],
+          "optional": false,
+          "surface": null
+        }
+      ]
+    },
+    "R6": {
+      "title": "Personal brand / Creator / Coach",
+      "slots": [
+        {
+          "slot": "nav",
+          "options": [
+            "NAV-08",
+            "NAV-04",
+            "NAV-03"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "hero",
+          "options": [
+            "HERO-02",
+            "HERO-05",
+            "HERO-03"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "proof",
+          "options": [
+            "LOGOS-01"
+          ],
+          "optional": true,
+          "surface": null
+        },
+        {
+          "slot": "about",
+          "options": [
+            "ABOUT-02"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "offers",
+          "options": [
+            "SERVICES-04",
+            "SERVICES-02"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "results",
+          "options": [
+            "STATS-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "content",
+          "options": [
+            "BLOG-01",
+            "WORK-02"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "trust",
+          "options": [
+            "TESTI-02"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "cta",
+          "options": [
+            "CTA-03",
+            "CTA-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "footer",
+          "options": [
+            "FOOTER-01",
+            "FOOTER-02"
+          ],
+          "optional": false,
+          "surface": null
+        }
+      ]
+    },
+    "R7": {
+      "title": "Consultant / Legal / Finance",
+      "slots": [
+        {
+          "slot": "nav",
+          "options": [
+            "NAV-02",
+            "NAV-07"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "hero",
+          "options": [
+            "HERO-01",
+            "HERO-05",
+            "HERO-09"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "proof",
+          "options": [
+            "LOGOS-02",
+            "LOGOS-01"
+          ],
+          "optional": true,
+          "surface": null
+        },
+        {
+          "slot": "statement",
+          "options": [
+            "ABOUT-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "practice",
+          "options": [
+            "SERVICES-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "results",
+          "options": [
+            "STATS-02"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "process",
+          "options": [
+            "PROCESS-02"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "team",
+          "options": [
+            "TEAM-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "trust",
+          "options": [
+            "TESTI-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "faq",
+          "options": [
+            "FAQ-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "cta",
+          "options": [
+            "CTA-02"
+          ],
+          "optional": false,
+          "surface": "accent"
+        },
+        {
+          "slot": "footer",
+          "options": [
+            "FOOTER-04",
+            "FOOTER-02"
+          ],
+          "optional": false,
+          "surface": null
+        }
+      ]
+    },
+    "R8": {
+      "title": "E-commerce / DTC brand landing",
+      "slots": [
+        {
+          "slot": "nav",
+          "options": [
+            "NAV-01",
+            "NAV-06"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "hero",
+          "options": [
+            "HERO-08",
+            "HERO-03",
+            "HERO-05"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "products",
+          "options": [
+            "WORK-02",
+            "WORK-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "story",
+          "options": [
+            "ABOUT-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "benefits",
+          "options": [
+            "SERVICES-02"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "gallery",
+          "options": [
+            "GALLERY-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "trust",
+          "options": [
+            "TESTI-02",
+            "TESTI-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "faq",
+          "options": [
+            "FAQ-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "cta",
+          "options": [
+            "CTA-03",
+            "CTA-02"
+          ],
+          "optional": false,
+          "surface": "accent"
+        },
+        {
+          "slot": "footer",
+          "options": [
+            "FOOTER-01",
+            "FOOTER-03"
+          ],
+          "optional": false,
+          "surface": null
+        }
+      ]
+    },
+    "R9": {
+      "title": "Event / Conference / Music",
+      "slots": [
+        {
+          "slot": "nav",
+          "options": [
+            "NAV-04",
+            "NAV-05"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "hero",
+          "options": [
+            "HERO-03",
+            "HERO-04",
+            "HERO-02"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "about",
+          "options": [
+            "ABOUT-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "lineup",
+          "options": [
+            "TEAM-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "schedule",
+          "options": [
+            "PROCESS-02",
+            "PRICELIST-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "tickets",
+          "options": [
+            "PRICING-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "venue",
+          "options": [
+            "CONTACT-02"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "partners",
+          "options": [
+            "LOGOS-01"
+          ],
+          "optional": true,
+          "surface": null
+        },
+        {
+          "slot": "cta",
+          "options": [
+            "CTA-03",
+            "CTA-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "footer",
+          "options": [
+            "FOOTER-01",
+            "FOOTER-05"
+          ],
+          "optional": false,
+          "surface": null
+        }
+      ]
+    },
+    "R10": {
+      "title": "Portfolio (photographer, architect, designer)",
+      "slots": [
+        {
+          "slot": "nav",
+          "options": [
+            "NAV-06",
+            "NAV-04"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "hero",
+          "options": [
+            "HERO-08",
+            "HERO-05",
+            "HERO-02"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "work",
+          "options": [
+            "SERVICES-03",
+            "WORK-01",
+            "WORK-02",
+            "SERVICES-03"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "gallery",
+          "options": [
+            "GALLERY-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "about",
+          "options": [
+            "ABOUT-02"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "clients",
+          "options": [
+            "LOGOS-01"
+          ],
+          "optional": true,
+          "surface": null
+        },
+        {
+          "slot": "cta",
+          "options": [
+            "CTA-01",
+            "CTA-03"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "footer",
+          "options": [
+            "FOOTER-03",
+            "FOOTER-01"
+          ],
+          "optional": false,
+          "surface": null
+        }
+      ]
+    },
+    "R11": {
+      "title": "Education / Course",
+      "slots": [
+        {
+          "slot": "nav",
+          "options": [
+            "NAV-02",
+            "NAV-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "hero",
+          "options": [
+            "HERO-01",
+            "HERO-10"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "proof",
+          "options": [
+            "STATS-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "curriculum",
+          "options": [
+            "SERVICES-01",
+            "PROCESS-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "instructor",
+          "options": [
+            "ABOUT-02"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "outcomes",
+          "options": [
+            "WORK-03"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "trust",
+          "options": [
+            "TESTI-02",
+            "TESTI-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "pricing",
+          "options": [
+            "PRICING-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "faq",
+          "options": [
+            "FAQ-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "cta",
+          "options": [
+            "CTA-02"
+          ],
+          "optional": false,
+          "surface": "accent"
+        },
+        {
+          "slot": "footer",
+          "options": [
+            "FOOTER-02",
+            "FOOTER-04"
+          ],
+          "optional": false,
+          "surface": null
+        }
+      ]
+    },
+    "R12": {
+      "title": "Nonprofit",
+      "slots": [
+        {
+          "slot": "nav",
+          "options": [
+            "NAV-02",
+            "NAV-07"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "hero",
+          "options": [
+            "HERO-05",
+            "HERO-02"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "mission",
+          "options": [
+            "ABOUT-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "impact",
+          "options": [
+            "STATS-02"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "programs",
+          "options": [
+            "WORK-03",
+            "SERVICES-02"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "stories",
+          "options": [
+            "TESTI-01"
+          ],
+          "optional": false,
+          "surface": null
+        },
+        {
+          "slot": "partners",
+          "options": [
+            "LOGOS-01"
+          ],
+          "optional": true,
+          "surface": null
+        },
+        {
+          "slot": "donate",
+          "options": [
+            "CTA-02"
+          ],
+          "optional": false,
+          "surface": "accent"
+        },
+        {
+          "slot": "footer",
+          "options": [
+            "FOOTER-02",
+            "FOOTER-04"
+          ],
+          "optional": false,
+          "surface": null
+        }
+      ]
+    }
+  },
+  "industry_to_recipe": {
+    "agency_marketing": [
+      "R1"
+    ],
+    "agency_branding": [
+      "R1"
+    ],
+    "studio_dev_web": [
+      "R1"
+    ],
+    "saas_b2b": [
+      "R2"
+    ],
+    "ai_product": [
+      "R2"
+    ],
+    "fintech_finance": [
+      "R2",
+      "R7"
+    ],
+    "healthcare_clinic": [
+      "R3"
+    ],
+    "wellness_beauty": [
+      "R3"
+    ],
+    "local_trades": [
+      "R3"
+    ],
+    "fitness_sports": [
+      "R3"
+    ],
+    "restaurant_bar_cafe": [
+      "R4"
+    ],
+    "hotel_travel": [
+      "R5"
+    ],
+    "creator_personal_brand": [
+      "R6"
+    ],
+    "legal_consulting": [
+      "R7"
+    ],
+    "construction_industrial": [
+      "R7"
+    ],
+    "ecommerce_dtc": [
+      "R8"
+    ],
+    "luxury_fashion": [
+      "R8"
+    ],
+    "event_music_nightlife": [
+      "R9"
+    ],
+    "gaming_web3": [
+      "R9"
+    ],
+    "photo_film": [
+      "R10"
+    ],
+    "real_estate_architecture": [
+      "R10"
+    ],
+    "education_course": [
+      "R11"
+    ],
+    "nonprofit": [
+      "R12"
+    ],
+    "other": [
+      "R1"
+    ]
+  }
+}

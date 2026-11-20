@@ -1,0 +1,216 @@
+{
+  "top3_by_industry": {
+    "agency_marketing": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "D_MEGA_TYPE"
+    ],
+    "agency_branding": [
+      "G_EDITORIAL_LIGHT",
+      "D_MEGA_TYPE",
+      "A_NEON_NOIR"
+    ],
+    "studio_dev_web": [
+      "C_RAW_WIRE",
+      "F_SPATIAL_GLOW",
+      "A_NEON_NOIR"
+    ],
+    "saas_b2b": [
+      "A_NEON_NOIR",
+      "H_SWISS_PREMIUM",
+      "F_SPATIAL_GLOW"
+    ],
+    "ai_product": [
+      "F_SPATIAL_GLOW",
+      "A_NEON_NOIR",
+      "H_SWISS_PREMIUM"
+    ],
+    "fintech_finance": [
+      "H_SWISS_PREMIUM",
+      "F_SPATIAL_GLOW",
+      "E_LUXE_SERIF"
+    ],
+    "legal_consulting": [
+      "H_SWISS_PREMIUM",
+      "E_LUXE_SERIF",
+      "G_EDITORIAL_LIGHT"
+    ],
+    "luxury_fashion": [
+      "E_LUXE_SERIF",
+      "G_EDITORIAL_LIGHT",
+      "B_CINEMATIC"
+    ],
+    "real_estate_architecture": [
+      "G_EDITORIAL_LIGHT",
+      "E_LUXE_SERIF",
+      "H_SWISS_PREMIUM"
+    ],
+    "restaurant_bar_cafe": [
+      "B_CINEMATIC",
+      "E_LUXE_SERIF",
+      "G_EDITORIAL_LIGHT"
+    ],
+    "hotel_travel": [
+      "B_CINEMATIC",
+      "E_LUXE_SERIF",
+      "G_EDITORIAL_LIGHT"
+    ],
+    "fitness_sports": [
+      "D_MEGA_TYPE",
+      "B_CINEMATIC",
+      "A_NEON_NOIR"
+    ],
+    "wellness_beauty": [
+      "G_EDITORIAL_LIGHT",
+      "E_LUXE_SERIF",
+      "H_SWISS_PREMIUM"
+    ],
+    "healthcare_clinic": [
+      "H_SWISS_PREMIUM",
+      "G_EDITORIAL_LIGHT",
+      "F_SPATIAL_GLOW"
+    ],
+    "education_course": [
+      "H_SWISS_PREMIUM",
+      "A_NEON_NOIR",
+      "G_EDITORIAL_LIGHT"
+    ],
+    "creator_personal_brand": [
+      "B_CINEMATIC",
+      "D_MEGA_TYPE",
+      "A_NEON_NOIR"
+    ],
+    "photo_film": [
+      "B_CINEMATIC",
+      "G_EDITORIAL_LIGHT",
+      "C_RAW_WIRE"
+    ],
+    "ecommerce_dtc": [
+      "G_EDITORIAL_LIGHT",
+      "D_MEGA_TYPE",
+      "A_NEON_NOIR"
+    ],
+    "event_music_nightlife": [
+      "D_MEGA_TYPE",
+      "B_CINEMATIC",
+      "F_SPATIAL_GLOW"
+    ],
+    "nonprofit": [
+      "H_SWISS_PREMIUM",
+      "G_EDITORIAL_LIGHT",
+      "B_CINEMATIC"
+    ],
+    "local_trades": [
+      "H_SWISS_PREMIUM",
+      "A_NEON_NOIR",
+      "D_MEGA_TYPE"
+    ],
+    "construction_industrial": [
+      "D_MEGA_TYPE",
+      "H_SWISS_PREMIUM",
+      "C_RAW_WIRE"
+    ],
+    "gaming_web3": [
+      "C_RAW_WIRE",
+      "F_SPATIAL_GLOW",
+      "D_MEGA_TYPE"
+    ],
+    "other": [
+      "A_NEON_NOIR",
+      "G_EDITORIAL_LIGHT",
+      "H_SWISS_PREMIUM"
+    ]
+  },
+  "personality_profiles": {
+    "A_NEON_NOIR": {
+      "energy": 4,
+      "luxury": 3,
+      "playfulness": 3,
+      "tech": 4,
+      "trust": 3
+    },
+    "B_CINEMATIC": {
+      "energy": 4,
+      "luxury": 4,
+      "playfulness": 2,
+      "tech": 2,
+      "trust": 3
+    },
+    "C_RAW_WIRE": {
+      "energy": 5,
+      "luxury": 2,
+      "playfulness": 5,
+      "tech": 5,
+      "trust": 1
+    },
+    "D_MEGA_TYPE": {
+      "energy": 5,
+      "luxury": 2,
+      "playfulness": 4,
+      "tech": 2,
+      "trust": 2
+    },
+    "E_LUXE_SERIF": {
+      "energy": 2,
+      "luxury": 5,
+      "playfulness": 1,
+      "tech": 1,
+      "trust": 4
+    },
+    "F_SPATIAL_GLOW": {
+      "energy": 3,
+      "luxury": 4,
+      "playfulness": 1,
+      "tech": 5,
+      "trust": 3
+    },
+    "G_EDITORIAL_LIGHT": {
+      "energy": 3,
+      "luxury": 4,
+      "playfulness": 3,
+      "tech": 2,
+      "trust": 3
+    },
+    "H_SWISS_PREMIUM": {
+      "energy": 2,
+      "luxury": 3,
+      "playfulness": 1,
+      "tech": 3,
+      "trust": 5
+    }
+  },
+  "looks": {
+    "A_NEON_NOIR": {
+      "name": "Neon Noir",
+      "look": "Near-black, one electric accent (lime), bold geometric sans, pill CTAs, card fans, logo tiles"
+    },
+    "B_CINEMATIC": {
+      "name": "Cinematic",
+      "look": "Full-bleed video, blur-in wordmark, uppercase tracked nav, giant white type, rotating badge, colour-highlighted keywords"
+    },
+    "C_RAW_WIRE": {
+      "name": "Raw Wireframe",
+      "look": "Pure black, grid lines, mono labels in [brackets], wireframe/dither imagery, status dots, irreverent copy"
+    },
+    "D_MEGA_TYPE": {
+      "name": "Mega Type",
+      "look": "Warm black, viewport-wide condensed uppercase words, signal-red accent, hard edges, word cycling"
+    },
+    "E_LUXE_SERIF": {
+      "name": "Luxe Serif",
+      "look": "Black + parchment, large serif display with italics, burnt-orange/gold accents, classical imagery, slow fades"
+    },
+    "F_SPATIAL_GLOW": {
+      "name": "Spatial Glow",
+      "look": "Blue-black space, glowing orb/light object, glass pills, centred minimal type, starfield"
+    },
+    "G_EDITORIAL_LIGHT": {
+      "name": "Editorial Light",
+      "look": "Warm paper white, huge tight sans mixed with serif italics, cursor follower, hover-reveal lists, black rounded footer"
+    },
+    "H_SWISS_PREMIUM": {
+      "name": "Swiss Premium",
+      "look": "White (or dark variant), strict 12-col grid, work-first, small labels, numbered sections, restraint"
+    }
+  }
+}

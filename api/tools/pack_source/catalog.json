@@ -1,0 +1,874 @@
+{
+  "NAV-01": {
+    "name": "Floating Pill",
+    "component": "NavFloatingPill",
+    "family": "nav",
+    "density": "-",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "D_MEGA_TYPE",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "Halo Lab, modern SaaS",
+    "best_for": "SaaS, AI, agencies, startups",
+    "props": "{ brand, logoSrc?, links: {label, href, children?: {label, href, desc?}[]}[3-6], cta: {label, href}, announcement?: {text, linkLabel, href}, meta?: {location?, status?, email?} }"
+  },
+  "NAV-02": {
+    "name": "Announcement + Dropdown Bar",
+    "component": "NavAnnouncementBar",
+    "family": "nav",
+    "density": "-",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "UnFoldMart",
+    "best_for": "5+ page sites, agencies with many services, B2B, clinics",
+    "props": "{ brand, logoSrc?, links: {label, href, children?: {label, href, desc?}[]}[3-6], cta: {label, href}, announcement?: {text, linkLabel, href}, meta?: {location?, status?, email?} }"
+  },
+  "NAV-03": {
+    "name": "Transparent Uppercase (Cinematic)",
+    "component": "NavCinematic",
+    "family": "nav",
+    "density": "-",
+    "archetypes": [
+      "B_CINEMATIC",
+      "E_LUXE_SERIF"
+    ],
+    "inspired_by": "AJ Marketing",
+    "best_for": "hospitality, creators, media, fashion",
+    "props": "{ brand, logoSrc?, links: {label, href, children?: {label, href, desc?}[]}[3-6], cta: {label, href}, announcement?: {text, linkLabel, href}, meta?: {location?, status?, email?} }"
+  },
+  "NAV-04": {
+    "name": "Minimal + Fullscreen Menu",
+    "component": "NavFullscreen",
+    "family": "nav",
+    "density": "-",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE",
+      "E_LUXE_SERIF",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT"
+    ],
+    "inspired_by": "Dogstudio, Locomotive, BulletProof",
+    "best_for": "portfolio-led brands, studios, events",
+    "props": "{ brand, logoSrc?, links: {label, href, children?: {label, href, desc?}[]}[3-6], cta: {label, href}, announcement?: {text, linkLabel, href}, meta?: {location?, status?, email?} }"
+  },
+  "NAV-05": {
+    "name": "Mono Tech Bar",
+    "component": "NavMonoBar",
+    "family": "nav",
+    "density": "-",
+    "archetypes": [
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE"
+    ],
+    "inspired_by": "basement.studio",
+    "best_for": "dev studios, gaming, web3, streetwear",
+    "props": "{ brand, logoSrc?, links: {label, href, children?: {label, href, desc?}[]}[3-6], cta: {label, href}, announcement?: {text, linkLabel, href}, meta?: {location?, status?, email?} }"
+  },
+  "NAV-06": {
+    "name": "Corner Nav",
+    "component": "NavCorners",
+    "family": "nav",
+    "density": "-",
+    "archetypes": [
+      "B_CINEMATIC",
+      "C_RAW_WIRE",
+      "G_EDITORIAL_LIGHT"
+    ],
+    "inspired_by": "Unseen, Obys",
+    "best_for": "design studios, photographers, architects, fashion",
+    "props": "{ brand, logoSrc?, links: {label, href, children?: {label, href, desc?}[]}[3-6], cta: {label, href}, announcement?: {text, linkLabel, href}, meta?: {location?, status?, email?} }"
+  },
+  "NAV-07": {
+    "name": "Centred Logo Split",
+    "component": "NavCentered",
+    "family": "nav",
+    "density": "-",
+    "archetypes": [
+      "E_LUXE_SERIF",
+      "G_EDITORIAL_LIGHT",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "luxury & hospitality houses",
+    "best_for": "luxury, restaurants, hotels, jewellery, real estate",
+    "props": "{ brand, logoSrc?, links: {label, href, children?: {label, href, desc?}[]}[3-6], cta: {label, href}, announcement?: {text, linkLabel, href}, meta?: {location?, status?, email?} }"
+  },
+  "NAV-08": {
+    "name": "Bottom Dock",
+    "component": "NavDock",
+    "family": "nav",
+    "density": "-",
+    "archetypes": [
+      "B_CINEMATIC",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT"
+    ],
+    "inspired_by": "app-like creator portfolios",
+    "best_for": "creators, personal brands, one-page sites",
+    "props": "{ brand, logoSrc?, links: {label, href, children?: {label, href, desc?}[]}[3-6], cta: {label, href}, announcement?: {text, linkLabel, href}, meta?: {location?, status?, email?} }"
+  },
+  "HERO-01": {
+    "name": "Statement Center",
+    "component": "HeroStatement",
+    "family": "hero",
+    "density": "airy",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "F_SPATIAL_GLOW",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "UnFoldMart",
+    "best_for": "agencies, SaaS, B2B, education",
+    "props": "{ eyebrow, headline(<=9 words, *em*), lead(<=28 words), primary: CTA, secondary?: CTA, proof?: {rating?, label, avatars?: ImageSlot[]} }"
+  },
+  "HERO-02": {
+    "name": "Cinematic Video + Statement",
+    "component": "HeroCinematic",
+    "family": "hero",
+    "density": "airy",
+    "archetypes": [
+      "B_CINEMATIC",
+      "D_MEGA_TYPE",
+      "E_LUXE_SERIF"
+    ],
+    "inspired_by": "AJ Marketing, Dogstudio",
+    "best_for": "creators, hospitality, visual agencies, events",
+    "props": "{ video_src?(user-provided only), poster: ImageSlot{src?, alt, image_prompt}, wordmark, statement: { headline, lead, keywords_intro?, keywords?: string[], badge_text?, cta: CTA } }"
+  },
+  "HERO-03": {
+    "name": "Mega Word Stack",
+    "component": "HeroMega",
+    "family": "hero",
+    "density": "airy",
+    "archetypes": [
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE",
+      "G_EDITORIAL_LIGHT"
+    ],
+    "inspired_by": "BulletProof, Studio Dumbar",
+    "best_for": "branding agencies, fitness, events, bold DTC",
+    "props": "{ lines: string[2-3](<=2 words each), cycle_words: string[3-4], meta_left, meta_right, lead, cta: CTA }"
+  },
+  "HERO-04": {
+    "name": "Glow Orb",
+    "component": "HeroOrb",
+    "family": "hero",
+    "density": "airy",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "F_SPATIAL_GLOW"
+    ],
+    "inspired_by": "Halo Lab, Active Theory",
+    "best_for": "AI, SaaS, fintech, deep tech",
+    "props": "{ eyebrow?, headline, lead, primary: CTA, secondary?: CTA, pillars: {title, text}[3] }"
+  },
+  "HERO-05": {
+    "name": "Split Editorial + Badge",
+    "component": "HeroSplit",
+    "family": "hero",
+    "density": "airy",
+    "archetypes": [
+      "B_CINEMATIC",
+      "E_LUXE_SERIF",
+      "G_EDITORIAL_LIGHT",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "AJ Marketing statement block, editorial studios",
+    "best_for": "clinics, consultants, wellness, real estate, photographers",
+    "props": "{ eyebrow, headline, lead, primary: CTA, secondary?: CTA, image: ImageSlot{src?, alt, image_prompt}(4:5), badge_text?, ticker?: string[4-8] }"
+  },
+  "HERO-06": {
+    "name": "Card Fan",
+    "component": "HeroCardFan",
+    "family": "fan",
+    "density": "airy",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "D_MEGA_TYPE",
+      "F_SPATIAL_GLOW"
+    ],
+    "inspired_by": "UnFoldMart",
+    "best_for": "agencies with results, SaaS customer stories",
+    "props": "{ eyebrow?, headline, lead?, cta?: CTA, cards: {client, metric, label, image?: ImageSlot{src?, alt, image_prompt}}[5-9] }"
+  },
+  "HERO-07": {
+    "name": "Wireframe Terminal",
+    "component": "HeroTerminal",
+    "family": "hero",
+    "density": "airy",
+    "archetypes": [
+      "C_RAW_WIRE"
+    ],
+    "inspired_by": "basement.studio",
+    "best_for": "dev studios, gaming, web3, hackathons",
+    "props": "{ label, headline, lines: string[3-5], image: ImageSlot{src?, alt, image_prompt}, cta: CTA, tags: string[3-5] }"
+  },
+  "HERO-08": {
+    "name": "Marquee Headline",
+    "component": "HeroMarquee",
+    "family": "hero",
+    "density": "airy",
+    "archetypes": [
+      "B_CINEMATIC",
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE",
+      "G_EDITORIAL_LIGHT"
+    ],
+    "inspired_by": "Locomotive, Cuberto",
+    "best_for": "design studios, DTC, creators, architecture",
+    "props": "{ intro, marquee_text, cta: CTA, image: ImageSlot{src?, alt, image_prompt}, meta: string[2-3] }"
+  },
+  "HERO-09": {
+    "name": "Classical Serif",
+    "component": "HeroClassical",
+    "family": "hero",
+    "density": "airy",
+    "archetypes": [
+      "E_LUXE_SERIF"
+    ],
+    "inspired_by": "The Creed",
+    "best_for": "luxury, jewellery, fine dining, law, premium real estate",
+    "props": "{ image: ImageSlot{src?, alt, image_prompt}, kicker, headline, sub, cta: CTA }"
+  },
+  "HERO-10": {
+    "name": "Product Showcase",
+    "component": "HeroProduct",
+    "family": "hero",
+    "density": "airy",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "F_SPATIAL_GLOW",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "premium SaaS launches",
+    "best_for": "SaaS, AI tools, apps, fintech",
+    "props": "{ badge?: {label, href}, headline, lead, primary: CTA, secondary?: CTA, screenshot: ImageSlot{src?, alt, image_prompt}(16:10), note? }"
+  },
+  "LOGOS-01": {
+    "name": "Logo Marquee",
+    "component": "LogosMarquee",
+    "family": "marquee",
+    "density": "dense",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE",
+      "E_LUXE_SERIF",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "UnFoldMart, Halo Lab",
+    "best_for": "any business with REAL client names",
+    "props": "{ caption, logos: {name, src?}[6-14] }"
+  },
+  "LOGOS-02": {
+    "name": "Logo Tiles + Rating",
+    "component": "LogosTiles",
+    "family": "grid",
+    "density": "dense",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "UnFoldMart",
+    "best_for": "agencies, B2B with real clients and ratings",
+    "props": "{ headline, rating?: {score, label}, logos: {name, src?}[8|12], featured_in?: string[] }"
+  },
+  "STATS-01": {
+    "name": "Big Numbers Row",
+    "component": "StatsRow",
+    "family": "stats",
+    "density": "airy",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE",
+      "E_LUXE_SERIF",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "agency results bands",
+    "best_for": "any business with real numbers",
+    "props": "{ eyebrow?, items: {value:number, prefix?, suffix?, decimals?, label, sample?}[3-4] }"
+  },
+  "STATS-02": {
+    "name": "Statement + Numbers",
+    "component": "StatsSplit",
+    "family": "stats",
+    "density": "dense",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE",
+      "E_LUXE_SERIF",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "consultancy impact sections",
+    "best_for": "consulting, nonprofits, SaaS",
+    "props": "{ eyebrow, headline, text, items: {value:number, prefix?, suffix?, decimals?, label, sample?}[4] }"
+  },
+  "ABOUT-01": {
+    "name": "Scroll-lit Manifesto",
+    "component": "Manifesto",
+    "family": "statement",
+    "density": "airy",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE",
+      "E_LUXE_SERIF",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "award-site reading sections",
+    "best_for": "brand story, mission, philosophy",
+    "props": "{ eyebrow, text(35-70 words, *em* allowed), cta?: CTA }"
+  },
+  "ABOUT-02": {
+    "name": "Split Story + Image",
+    "component": "AboutSplit",
+    "family": "split",
+    "density": "dense",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE",
+      "E_LUXE_SERIF",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "editorial about sections",
+    "best_for": "founders, clinics, local businesses",
+    "props": "{ eyebrow, headline, paragraphs: string[2-3], image: ImageSlot{src?, alt, image_prompt}, facts?: {label, value}[2-4], reverse?: boolean }"
+  },
+  "SERVICES-01": {
+    "name": "Numbered Accordion",
+    "component": "ServicesAccordion",
+    "family": "list",
+    "density": "dense",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE",
+      "E_LUXE_SERIF",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "Sine, Instrument",
+    "best_for": "agencies, consultancies, law, education",
+    "props": "{ eyebrow, headline, lead?, items: {title, description, tags: string[3-5]}[4-7] }"
+  },
+  "SERVICES-02": {
+    "name": "Bento Grid",
+    "component": "ServicesBento",
+    "family": "grid",
+    "density": "dense",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE",
+      "E_LUXE_SERIF",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "modern product sites",
+    "best_for": "SaaS, clinics, agencies, any 4-6 offerings",
+    "props": "{ eyebrow, headline, lead?, items: {title, text, icon(allowed lucide name), image?: ImageSlot{src?, alt, image_prompt}}[4-6] }"
+  },
+  "SERVICES-03": {
+    "name": "Hover-reveal List",
+    "component": "ServicesHover",
+    "family": "list",
+    "density": "airy",
+    "archetypes": [
+      "B_CINEMATIC",
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE",
+      "E_LUXE_SERIF",
+      "G_EDITORIAL_LIGHT"
+    ],
+    "inspired_by": "Obys, Cuberto",
+    "best_for": "studios, portfolios, architecture",
+    "props": "{ eyebrow, headline, items: {title, meta, href?, image: ImageSlot{src?, alt, image_prompt}}[4-7] }"
+  },
+  "SERVICES-04": {
+    "name": "Sticky Stacking Cards",
+    "component": "ServicesStack",
+    "family": "stack",
+    "density": "dense",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE",
+      "E_LUXE_SERIF",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "premium product storytelling",
+    "best_for": "SaaS features, signature offers, programs",
+    "props": "{ eyebrow, headline, items: {title, text, bullets: string[3-4], image: ImageSlot{src?, alt, image_prompt}}[3-5] }"
+  },
+  "FEATURES-01": {
+    "name": "Tabs + Screenshot",
+    "component": "FeatureTabs",
+    "family": "tabs",
+    "density": "dense",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "F_SPATIAL_GLOW",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "SaaS product tours",
+    "best_for": "SaaS, AI, apps",
+    "props": "{ eyebrow, headline, tabs: {label, title, text, image: ImageSlot{src?, alt, image_prompt}}[3-5] }"
+  },
+  "WORK-01": {
+    "name": "Case Study Grid",
+    "component": "WorkGrid",
+    "family": "grid",
+    "density": "dense",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE",
+      "E_LUXE_SERIF",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "agency work indexes",
+    "best_for": "agencies, studios, portfolios",
+    "props": "{ eyebrow, headline, cta?: CTA, items: {title, client, tags: string[], metric?, image: ImageSlot{src?, alt, image_prompt}, href?}[4|6] }"
+  },
+  "WORK-02": {
+    "name": "Horizontal Pinned Gallery",
+    "component": "WorkHorizontal",
+    "family": "horizontal",
+    "density": "airy",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT"
+    ],
+    "inspired_by": "award portfolios",
+    "best_for": "studios, DTC products, hotels (rooms)",
+    "props": "{ eyebrow, headline, cta?: CTA, items: {title, client, tags: string[], metric?, image: ImageSlot{src?, alt, image_prompt}, href?}[4-6] }"
+  },
+  "WORK-03": {
+    "name": "Alternating Feature Rows",
+    "component": "WorkRows",
+    "family": "split",
+    "density": "airy",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE",
+      "E_LUXE_SERIF",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "case-study storytelling",
+    "best_for": "collections, signature dishes, rooms, outcomes",
+    "props": "{ eyebrow, headline, items: {title, text, metric?, metric_label?, image: ImageSlot{src?, alt, image_prompt}, cta?: CTA}[2-4] }"
+  },
+  "WORK-04": {
+    "name": "Card Fan (body)",
+    "component": "HeroCardFan",
+    "family": "fan",
+    "density": "airy",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "D_MEGA_TYPE",
+      "F_SPATIAL_GLOW"
+    ],
+    "inspired_by": "UnFoldMart",
+    "best_for": "agencies with results",
+    "props": "same as HERO-06"
+  },
+  "PROCESS-01": {
+    "name": "Sticky Steps",
+    "component": "ProcessSticky",
+    "family": "steps",
+    "density": "dense",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE",
+      "E_LUXE_SERIF",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "studio process pages",
+    "best_for": "agencies, consultants, courses",
+    "props": "{ eyebrow, headline, lead, cta?: CTA, steps: {title, text, duration?}[3-6] }"
+  },
+  "PROCESS-02": {
+    "name": "Horizontal Timeline",
+    "component": "ProcessTimeline",
+    "family": "steps",
+    "density": "airy",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE",
+      "E_LUXE_SERIF",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "onboarding timelines",
+    "best_for": "consulting, events (agenda), services",
+    "props": "{ eyebrow, headline, lead, steps: {title, text, duration?}[3-4] }"
+  },
+  "TESTI-01": {
+    "name": "Big Quote Switcher",
+    "component": "TestimonialQuote",
+    "family": "quote",
+    "density": "airy",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE",
+      "E_LUXE_SERIF",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "editorial testimonials",
+    "best_for": "any business",
+    "props": "{ eyebrow?, items: {quote(<=40 words), name, role, avatar?: ImageSlot{src?, alt, image_prompt}, sample?}[2-5] }"
+  },
+  "TESTI-02": {
+    "name": "Review Marquee Wall",
+    "component": "TestimonialWall",
+    "family": "marquee",
+    "density": "dense",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "D_MEGA_TYPE",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT"
+    ],
+    "inspired_by": "SaaS wall of love",
+    "best_for": "SaaS, creators, DTC, agencies",
+    "props": "{ eyebrow, headline, items: {quote(<=30 words), name, role, avatar?, sample?}[6-12] }"
+  },
+  "PRICING-01": {
+    "name": "Tiers + Billing Toggle",
+    "component": "Pricing",
+    "family": "pricing",
+    "density": "dense",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "SaaS pricing",
+    "best_for": "SaaS, courses, events (tickets), packages",
+    "props": "{ eyebrow, headline, lead?, currency, yearly_discount_label?, plans: {name, price_monthly, price_yearly?, period, description, features: string[4-7], cta: CTA, featured?}[2-4] }"
+  },
+  "PRICELIST-01": {
+    "name": "Menu / Price List",
+    "component": "PriceList",
+    "family": "list",
+    "density": "dense",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE",
+      "E_LUXE_SERIF",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "restaurant menus, salon price lists",
+    "best_for": "restaurants, salons, clinics, gyms, event schedules",
+    "props": "{ eyebrow, headline, note?, categories: {name, items: {name, description?, price}[3-8]}[2-4] }"
+  },
+  "TEAM-01": {
+    "name": "Portrait Grid",
+    "component": "Team",
+    "family": "grid",
+    "density": "dense",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE",
+      "E_LUXE_SERIF",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "studio team pages",
+    "best_for": "firms, clinics, events (speakers)",
+    "props": "{ eyebrow, headline, members: {name, role, image: ImageSlot{src?, alt, image_prompt}}[3-8] }"
+  },
+  "GALLERY-01": {
+    "name": "Parallax Gallery",
+    "component": "Gallery",
+    "family": "gallery",
+    "density": "airy",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE",
+      "E_LUXE_SERIF",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "hospitality & portfolio sites",
+    "best_for": "restaurants, hotels, photographers, DTC",
+    "props": "{ eyebrow?, headline?, images: ImageSlot[6|9] }"
+  },
+  "BLOG-01": {
+    "name": "Latest Posts",
+    "component": "Blog",
+    "family": "grid",
+    "density": "dense",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE",
+      "E_LUXE_SERIF",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "editorial journals",
+    "best_for": "content-led brands, creators, SaaS",
+    "props": "{ eyebrow, headline, cta?: CTA, posts: {title, category, date, image: ImageSlot{src?, alt, image_prompt}, href}[3] }"
+  },
+  "FAQ-01": {
+    "name": "Sticky Title + Accordion",
+    "component": "Faq",
+    "family": "accordion",
+    "density": "dense",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE",
+      "E_LUXE_SERIF",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "SaaS & service FAQs",
+    "best_for": "any business",
+    "props": "{ eyebrow, headline, lead?, cta?: CTA, items: {q, a(<=45 words)}[5-8] }"
+  },
+  "CTA-01": {
+    "name": "Giant Type + Magnetic Button",
+    "component": "CtaGiant",
+    "family": "cta",
+    "density": "airy",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE",
+      "E_LUXE_SERIF",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "studio sign-offs",
+    "best_for": "agencies, studios, creators",
+    "props": "{ eyebrow?, headline(<=5 words), cta: CTA, email? }"
+  },
+  "CTA-02": {
+    "name": "Accent Banner",
+    "component": "CtaBanner",
+    "family": "cta",
+    "density": "airy",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE",
+      "E_LUXE_SERIF",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "conversion banners",
+    "best_for": "any business (use surface=accent)",
+    "props": "{ headline, text?, cta: CTA, secondary?: CTA }"
+  },
+  "CTA-03": {
+    "name": "Marquee CTA",
+    "component": "CtaMarquee",
+    "family": "marquee",
+    "density": "airy",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE",
+      "G_EDITORIAL_LIGHT"
+    ],
+    "inspired_by": "Locomotive, studio footers",
+    "best_for": "studios, DTC, events",
+    "props": "{ marquee_text, cta: CTA }"
+  },
+  "CONTACT-01": {
+    "name": "Form + Details",
+    "component": "ContactForm",
+    "family": "form",
+    "density": "dense",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE",
+      "E_LUXE_SERIF",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "agency contact pages",
+    "best_for": "lead-gen businesses",
+    "props": "{ eyebrow, headline, lead, budget_options?: string[], details: {email?, phone?, address?}, submit_label, success_message }"
+  },
+  "CONTACT-02": {
+    "name": "Location + Hours",
+    "component": "ContactLocation",
+    "family": "split",
+    "density": "dense",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE",
+      "E_LUXE_SERIF",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "local business pages",
+    "best_for": "clinics, restaurants, salons, gyms, venues",
+    "props": "{ eyebrow, headline, address, map_query, hours: {day, time}[], phone?, cta: CTA }"
+  },
+  "FOOTER-01": {
+    "name": "Giant Wordmark",
+    "component": "FooterWordmark",
+    "family": "footer",
+    "density": "-",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT"
+    ],
+    "inspired_by": "UnFoldMart, basement",
+    "best_for": "agencies, SaaS, studios",
+    "props": "{ brand, tagline?, cta?: {label, href}, email?, phone?, address?, columns: {title, links: {label, href}[]}[2-4], socials: {label, href}[], legal, legal_links?: {label, href}[], status?, location? }"
+  },
+  "FOOTER-02": {
+    "name": "CTA-merged Footer",
+    "component": "FooterCta",
+    "family": "footer",
+    "density": "-",
+    "archetypes": [
+      "A_NEON_NOIR",
+      "B_CINEMATIC",
+      "D_MEGA_TYPE",
+      "E_LUXE_SERIF",
+      "G_EDITORIAL_LIGHT",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "AJ Marketing, Dogstudio",
+    "best_for": "lead-gen businesses",
+    "props": "{ brand, tagline?, cta?: {label, href}, email?, phone?, address?, columns: {title, links: {label, href}[]}[2-4], socials: {label, href}[], legal, legal_links?: {label, href}[], status?, location? }"
+  },
+  "FOOTER-03": {
+    "name": "Rounded Card Reveal",
+    "component": "FooterReveal",
+    "family": "footer",
+    "density": "-",
+    "archetypes": [
+      "B_CINEMATIC",
+      "E_LUXE_SERIF",
+      "F_SPATIAL_GLOW",
+      "G_EDITORIAL_LIGHT"
+    ],
+    "inspired_by": "Cuberto, Immersive Garden",
+    "best_for": "studios, hospitality, premium brands",
+    "props": "{ brand, tagline?, cta?: {label, href}, email?, phone?, address?, columns: {title, links: {label, href}[]}[2-4], socials: {label, href}[], legal, legal_links?: {label, href}[], status?, location? }"
+  },
+  "FOOTER-04": {
+    "name": "Minimal Line",
+    "component": "FooterMinimal",
+    "family": "footer",
+    "density": "-",
+    "archetypes": [
+      "E_LUXE_SERIF",
+      "H_SWISS_PREMIUM"
+    ],
+    "inspired_by": "Swiss corporate",
+    "best_for": "clinics, law, simple sites",
+    "props": "{ brand, tagline?, cta?: {label, href}, email?, phone?, address?, columns: {title, links: {label, href}[]}[2-4], socials: {label, href}[], legal, legal_links?: {label, href}[], status?, location? }"
+  },
+  "FOOTER-05": {
+    "name": "Mono Grid",
+    "component": "FooterMono",
+    "family": "footer",
+    "density": "-",
+    "archetypes": [
+      "C_RAW_WIRE",
+      "D_MEGA_TYPE"
+    ],
+    "inspired_by": "basement.studio",
+    "best_for": "dev studios, gaming, web3",
+    "props": "{ brand, tagline?, cta?: {label, href}, email?, phone?, address?, columns: {title, links: {label, href}[]}[2-4], socials: {label, href}[], legal, legal_links?: {label, href}[], status?, location? }"
+  }
+}

@@ -1,0 +1,7 @@
+﻿node_modules
+dist
+.work
+builds
+
+.env.local
+.builds-local

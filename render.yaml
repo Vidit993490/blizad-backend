@@ -1,0 +1,34 @@
+# Render blueprint. Secrets are declared with sync: false and are entered in the Render dashboard, never committed.
+services:
+  - type: web
+    name: wb-api
+    runtime: python
+    rootDir: api
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - { key: PYTHON_VERSION, value: "3.12.8" }
+      - { key: SUPABASE_URL, sync: false }
+      - { key: SUPABASE_ANON_KEY, sync: false }
+      - { key: SUPABASE_SERVICE_ROLE_KEY, sync: false }
+      - { key: DATABASE_URL, sync: false }
+      - { key: OPENROUTER_API_KEY, sync: false }
+      - { key: OPENROUTER_MODEL, value: openai/gpt-4.1 }
+      - { key: ALLOWED_ORIGINS, sync: false }
+
+  - type: worker
+    name: wb-worker
+    runtime: python
+    rootDir: api
+    buildCommand: pip install -r requirements.txt
+    startCommand: python worker.py
+    envVars:
+      - { key: PYTHON_VERSION, value: "3.12.8" }
+      - { key: SUPABASE_URL, sync: false }
+      - { key: SUPABASE_SERVICE_ROLE_KEY, sync: false }
+      - { key: DATABASE_URL, sync: false }
+      - { key: OPENROUTER_API_KEY, sync: false }
+      - { key: OPENROUTER_MODEL, value: openai/gpt-4.1 }
+
+  # The renderer service is added in Step C, when renderer/ exists. Declaring it now would deploy a missing Dockerfile.

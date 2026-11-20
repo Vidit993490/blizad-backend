@@ -1,0 +1,25 @@
+[project]
+name = "website-builder-api"
+version = "0.1.0"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+markers = ["live: calls a real LLM; excluded from CI"]
+addopts = "-m 'not live'"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+extend-exclude = ["tools/pack_source"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+exclude = ["tools/", ".venv/"]
+
+[[tool.mypy.overrides]]
+module = ["asyncpg", "asyncpg.*"]
+ignore_missing_imports = true

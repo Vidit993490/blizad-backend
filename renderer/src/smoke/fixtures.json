@@ -1,0 +1,2545 @@
+{
+ "NAV-01": {
+  "brand": "Brand sample 1",
+  "logoSrc": "Logosrc sample 1",
+  "links": [
+   {
+    "label": "Label sample 1",
+    "href": "#section-1",
+    "children": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-2",
+      "desc": "Desc sample 1"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-3",
+      "desc": "Desc sample 2"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-4",
+      "desc": "Desc sample 3"
+     }
+    ]
+   },
+   {
+    "label": "Label sample 2",
+    "href": "#section-5",
+    "children": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-6",
+      "desc": "Desc sample 1"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-7",
+      "desc": "Desc sample 2"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-8",
+      "desc": "Desc sample 3"
+     }
+    ]
+   },
+   {
+    "label": "Label sample 3",
+    "href": "#section-9",
+    "children": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-10",
+      "desc": "Desc sample 1"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-11",
+      "desc": "Desc sample 2"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-12",
+      "desc": "Desc sample 3"
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "label": "Label sample 1",
+   "href": "#section-13"
+  },
+  "announcement": {
+   "text": "Text sample 1",
+   "linkLabel": "Linklabel sample 1",
+   "href": "#section-14"
+  },
+  "meta": {
+   "location": "Location sample 1",
+   "status": "Status sample 1",
+   "email": "hello@northwind.example"
+  }
+ },
+ "NAV-02": {
+  "brand": "Brand sample 1",
+  "logoSrc": "Logosrc sample 1",
+  "links": [
+   {
+    "label": "Label sample 1",
+    "href": "#section-15",
+    "children": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-16",
+      "desc": "Desc sample 1"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-17",
+      "desc": "Desc sample 2"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-18",
+      "desc": "Desc sample 3"
+     }
+    ]
+   },
+   {
+    "label": "Label sample 2",
+    "href": "#section-19",
+    "children": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-20",
+      "desc": "Desc sample 1"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-21",
+      "desc": "Desc sample 2"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-22",
+      "desc": "Desc sample 3"
+     }
+    ]
+   },
+   {
+    "label": "Label sample 3",
+    "href": "#section-23",
+    "children": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-24",
+      "desc": "Desc sample 1"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-25",
+      "desc": "Desc sample 2"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-26",
+      "desc": "Desc sample 3"
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "label": "Label sample 1",
+   "href": "#section-27"
+  },
+  "announcement": {
+   "text": "Text sample 1",
+   "linkLabel": "Linklabel sample 1",
+   "href": "#section-28"
+  },
+  "meta": {
+   "location": "Location sample 1",
+   "status": "Status sample 1",
+   "email": "hello@northwind.example"
+  }
+ },
+ "NAV-03": {
+  "brand": "Brand sample 1",
+  "logoSrc": "Logosrc sample 1",
+  "links": [
+   {
+    "label": "Label sample 1",
+    "href": "#section-29",
+    "children": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-30",
+      "desc": "Desc sample 1"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-31",
+      "desc": "Desc sample 2"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-32",
+      "desc": "Desc sample 3"
+     }
+    ]
+   },
+   {
+    "label": "Label sample 2",
+    "href": "#section-33",
+    "children": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-34",
+      "desc": "Desc sample 1"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-35",
+      "desc": "Desc sample 2"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-36",
+      "desc": "Desc sample 3"
+     }
+    ]
+   },
+   {
+    "label": "Label sample 3",
+    "href": "#section-37",
+    "children": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-38",
+      "desc": "Desc sample 1"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-39",
+      "desc": "Desc sample 2"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-40",
+      "desc": "Desc sample 3"
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "label": "Label sample 1",
+   "href": "#section-41"
+  },
+  "announcement": {
+   "text": "Text sample 1",
+   "linkLabel": "Linklabel sample 1",
+   "href": "#section-42"
+  },
+  "meta": {
+   "location": "Location sample 1",
+   "status": "Status sample 1",
+   "email": "hello@northwind.example"
+  }
+ },
+ "NAV-04": {
+  "brand": "Brand sample 1",
+  "logoSrc": "Logosrc sample 1",
+  "links": [
+   {
+    "label": "Label sample 1",
+    "href": "#section-43",
+    "children": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-44",
+      "desc": "Desc sample 1"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-45",
+      "desc": "Desc sample 2"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-46",
+      "desc": "Desc sample 3"
+     }
+    ]
+   },
+   {
+    "label": "Label sample 2",
+    "href": "#section-47",
+    "children": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-48",
+      "desc": "Desc sample 1"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-49",
+      "desc": "Desc sample 2"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-50",
+      "desc": "Desc sample 3"
+     }
+    ]
+   },
+   {
+    "label": "Label sample 3",
+    "href": "#section-51",
+    "children": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-52",
+      "desc": "Desc sample 1"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-53",
+      "desc": "Desc sample 2"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-54",
+      "desc": "Desc sample 3"
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "label": "Label sample 1",
+   "href": "#section-55"
+  },
+  "announcement": {
+   "text": "Text sample 1",
+   "linkLabel": "Linklabel sample 1",
+   "href": "#section-56"
+  },
+  "meta": {
+   "location": "Location sample 1",
+   "status": "Status sample 1",
+   "email": "hello@northwind.example"
+  }
+ },
+ "NAV-05": {
+  "brand": "Brand sample 1",
+  "logoSrc": "Logosrc sample 1",
+  "links": [
+   {
+    "label": "Label sample 1",
+    "href": "#section-57",
+    "children": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-58",
+      "desc": "Desc sample 1"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-59",
+      "desc": "Desc sample 2"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-60",
+      "desc": "Desc sample 3"
+     }
+    ]
+   },
+   {
+    "label": "Label sample 2",
+    "href": "#section-61",
+    "children": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-62",
+      "desc": "Desc sample 1"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-63",
+      "desc": "Desc sample 2"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-64",
+      "desc": "Desc sample 3"
+     }
+    ]
+   },
+   {
+    "label": "Label sample 3",
+    "href": "#section-65",
+    "children": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-66",
+      "desc": "Desc sample 1"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-67",
+      "desc": "Desc sample 2"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-68",
+      "desc": "Desc sample 3"
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "label": "Label sample 1",
+   "href": "#section-69"
+  },
+  "announcement": {
+   "text": "Text sample 1",
+   "linkLabel": "Linklabel sample 1",
+   "href": "#section-70"
+  },
+  "meta": {
+   "location": "Location sample 1",
+   "status": "Status sample 1",
+   "email": "hello@northwind.example"
+  }
+ },
+ "NAV-06": {
+  "brand": "Brand sample 1",
+  "logoSrc": "Logosrc sample 1",
+  "links": [
+   {
+    "label": "Label sample 1",
+    "href": "#section-71",
+    "children": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-72",
+      "desc": "Desc sample 1"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-73",
+      "desc": "Desc sample 2"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-74",
+      "desc": "Desc sample 3"
+     }
+    ]
+   },
+   {
+    "label": "Label sample 2",
+    "href": "#section-75",
+    "children": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-76",
+      "desc": "Desc sample 1"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-77",
+      "desc": "Desc sample 2"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-78",
+      "desc": "Desc sample 3"
+     }
+    ]
+   },
+   {
+    "label": "Label sample 3",
+    "href": "#section-79",
+    "children": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-80",
+      "desc": "Desc sample 1"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-81",
+      "desc": "Desc sample 2"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-82",
+      "desc": "Desc sample 3"
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "label": "Label sample 1",
+   "href": "#section-83"
+  },
+  "announcement": {
+   "text": "Text sample 1",
+   "linkLabel": "Linklabel sample 1",
+   "href": "#section-84"
+  },
+  "meta": {
+   "location": "Location sample 1",
+   "status": "Status sample 1",
+   "email": "hello@northwind.example"
+  }
+ },
+ "NAV-07": {
+  "brand": "Brand sample 1",
+  "logoSrc": "Logosrc sample 1",
+  "links": [
+   {
+    "label": "Label sample 1",
+    "href": "#section-85",
+    "children": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-86",
+      "desc": "Desc sample 1"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-87",
+      "desc": "Desc sample 2"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-88",
+      "desc": "Desc sample 3"
+     }
+    ]
+   },
+   {
+    "label": "Label sample 2",
+    "href": "#section-89",
+    "children": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-90",
+      "desc": "Desc sample 1"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-91",
+      "desc": "Desc sample 2"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-92",
+      "desc": "Desc sample 3"
+     }
+    ]
+   },
+   {
+    "label": "Label sample 3",
+    "href": "#section-93",
+    "children": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-94",
+      "desc": "Desc sample 1"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-95",
+      "desc": "Desc sample 2"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-96",
+      "desc": "Desc sample 3"
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "label": "Label sample 1",
+   "href": "#section-97"
+  },
+  "announcement": {
+   "text": "Text sample 1",
+   "linkLabel": "Linklabel sample 1",
+   "href": "#section-98"
+  },
+  "meta": {
+   "location": "Location sample 1",
+   "status": "Status sample 1",
+   "email": "hello@northwind.example"
+  }
+ },
+ "NAV-08": {
+  "brand": "Brand sample 1",
+  "logoSrc": "Logosrc sample 1",
+  "links": [
+   {
+    "label": "Label sample 1",
+    "href": "#section-99",
+    "children": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-100",
+      "desc": "Desc sample 1"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-101",
+      "desc": "Desc sample 2"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-102",
+      "desc": "Desc sample 3"
+     }
+    ]
+   },
+   {
+    "label": "Label sample 2",
+    "href": "#section-103",
+    "children": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-104",
+      "desc": "Desc sample 1"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-105",
+      "desc": "Desc sample 2"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-106",
+      "desc": "Desc sample 3"
+     }
+    ]
+   },
+   {
+    "label": "Label sample 3",
+    "href": "#section-107",
+    "children": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-108",
+      "desc": "Desc sample 1"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-109",
+      "desc": "Desc sample 2"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-110",
+      "desc": "Desc sample 3"
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "label": "Label sample 1",
+   "href": "#section-111"
+  },
+  "announcement": {
+   "text": "Text sample 1",
+   "linkLabel": "Linklabel sample 1",
+   "href": "#section-112"
+  },
+  "meta": {
+   "location": "Location sample 1",
+   "status": "Status sample 1",
+   "email": "hello@northwind.example"
+  }
+ },
+ "HERO-01": {
+  "eyebrow": "Eyebrow sample 1",
+  "headline": "Growth built for *real* teams 1",
+  "lead": "Lead sample 1",
+  "primary": {
+   "label": "Primary action",
+   "href": "#primary-113"
+  },
+  "secondary": {
+   "label": "Secondary action",
+   "href": "#secondary-114"
+  },
+  "proof": {
+   "rating": "4.9",
+   "label": "Label sample 1",
+   "avatars": [
+    {
+     "alt": "avatars image 1",
+     "image_prompt": "abstract avatars visual",
+     "sample": true
+    },
+    {
+     "alt": "avatars image 2",
+     "image_prompt": "abstract avatars visual",
+     "sample": true
+    },
+    {
+     "alt": "avatars image 3",
+     "image_prompt": "abstract avatars visual",
+     "sample": true
+    }
+   ]
+  }
+ },
+ "HERO-02": {
+  "video_src": "Video src sample 1",
+  "poster": {
+   "alt": "poster image 1",
+   "image_prompt": "abstract poster visual",
+   "sample": true
+  },
+  "wordmark": "Wordmark sample 1",
+  "statement": {
+   "headline": "Growth built for *real* teams 1",
+   "lead": "Lead sample 1",
+   "keywords_intro": "Keywords intro sample 1",
+   "keywords": [
+    "Keywords sample 1",
+    "Keywords sample 2",
+    "Keywords sample 3"
+   ],
+   "badge_text": "Badge text sample 1",
+   "cta": {
+    "label": "Cta action",
+    "href": "#cta-115"
+   }
+  }
+ },
+ "HERO-03": {
+  "lines": [
+   "Lines sample 1",
+   "Lines sample 2",
+   "Lines sample 3"
+  ],
+  "cycle_words": [
+   "Cycle words sample 1",
+   "Cycle words sample 2",
+   "Cycle words sample 3"
+  ],
+  "meta_left": "Meta left sample 1",
+  "meta_right": "Meta right sample 1",
+  "lead": "Lead sample 1",
+  "cta": {
+   "label": "Cta action",
+   "href": "#cta-116"
+  }
+ },
+ "HERO-04": {
+  "eyebrow": "Eyebrow sample 1",
+  "headline": "Growth built for *real* teams 1",
+  "lead": "Lead sample 1",
+  "primary": {
+   "label": "Primary action",
+   "href": "#primary-117"
+  },
+  "secondary": {
+   "label": "Secondary action",
+   "href": "#secondary-118"
+  },
+  "pillars": [
+   {
+    "title": "Title sample 1",
+    "text": "Text sample 1"
+   },
+   {
+    "title": "Title sample 2",
+    "text": "Text sample 2"
+   },
+   {
+    "title": "Title sample 3",
+    "text": "Text sample 3"
+   }
+  ]
+ },
+ "HERO-05": {
+  "eyebrow": "Eyebrow sample 1",
+  "headline": "Growth built for *real* teams 1",
+  "lead": "Lead sample 1",
+  "primary": {
+   "label": "Primary action",
+   "href": "#primary-119"
+  },
+  "secondary": {
+   "label": "Secondary action",
+   "href": "#secondary-120"
+  },
+  "image": {
+   "alt": "image image 1",
+   "image_prompt": "abstract image visual",
+   "sample": true
+  },
+  "badge_text": "Badge text sample 1",
+  "ticker": [
+   "Ticker sample 1",
+   "Ticker sample 2",
+   "Ticker sample 3",
+   "Ticker sample 4"
+  ]
+ },
+ "HERO-06": {
+  "eyebrow": "Eyebrow sample 1",
+  "headline": "Growth built for *real* teams 1",
+  "lead": "Lead sample 1",
+  "cta": {
+   "label": "Cta action",
+   "href": "#cta-121"
+  },
+  "cards": [
+   {
+    "client": "Client sample 1",
+    "metric": "Metric sample 1",
+    "label": "Label sample 1",
+    "image": {
+     "alt": "image image 1",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    }
+   },
+   {
+    "client": "Client sample 2",
+    "metric": "Metric sample 2",
+    "label": "Label sample 2",
+    "image": {
+     "alt": "image image 2",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    }
+   },
+   {
+    "client": "Client sample 3",
+    "metric": "Metric sample 3",
+    "label": "Label sample 3",
+    "image": {
+     "alt": "image image 3",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    }
+   },
+   {
+    "client": "Client sample 4",
+    "metric": "Metric sample 4",
+    "label": "Label sample 4",
+    "image": {
+     "alt": "image image 4",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    }
+   },
+   {
+    "client": "Client sample 5",
+    "metric": "Metric sample 5",
+    "label": "Label sample 5",
+    "image": {
+     "alt": "image image 5",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    }
+   }
+  ]
+ },
+ "HERO-07": {
+  "label": "Label sample 1",
+  "headline": "Growth built for *real* teams 1",
+  "lines": [
+   "Lines sample 1",
+   "Lines sample 2",
+   "Lines sample 3"
+  ],
+  "image": {
+   "alt": "image image 1",
+   "image_prompt": "abstract image visual",
+   "sample": true
+  },
+  "cta": {
+   "label": "Cta action",
+   "href": "#cta-122"
+  },
+  "tags": [
+   "Tags sample 1",
+   "Tags sample 2",
+   "Tags sample 3"
+  ]
+ },
+ "HERO-08": {
+  "intro": "Intro sample 1",
+  "marquee_text": "Marquee text sample 1",
+  "cta": {
+   "label": "Cta action",
+   "href": "#cta-123"
+  },
+  "image": {
+   "alt": "image image 1",
+   "image_prompt": "abstract image visual",
+   "sample": true
+  },
+  "meta": [
+   "Meta sample 1",
+   "Meta sample 2",
+   "Meta sample 3"
+  ]
+ },
+ "HERO-09": {
+  "image": {
+   "alt": "image image 1",
+   "image_prompt": "abstract image visual",
+   "sample": true
+  },
+  "kicker": "Kicker sample 1",
+  "headline": "Growth built for *real* teams 1",
+  "sub": "Sub sample 1",
+  "cta": {
+   "label": "Cta action",
+   "href": "#cta-124"
+  }
+ },
+ "HERO-10": {
+  "badge": {
+   "label": "Label sample 1",
+   "href": "#section-125"
+  },
+  "headline": "Growth built for *real* teams 1",
+  "lead": "Lead sample 1",
+  "primary": {
+   "label": "Primary action",
+   "href": "#primary-126"
+  },
+  "secondary": {
+   "label": "Secondary action",
+   "href": "#secondary-127"
+  },
+  "screenshot": {
+   "alt": "screenshot image 1",
+   "image_prompt": "abstract screenshot visual",
+   "sample": true
+  },
+  "note": "Note sample 1"
+ },
+ "LOGOS-01": {
+  "caption": "Caption sample 1",
+  "logos": [
+   {
+    "name": "Name sample 1",
+    "src": "Src sample 1"
+   },
+   {
+    "name": "Name sample 2",
+    "src": "Src sample 2"
+   },
+   {
+    "name": "Name sample 3",
+    "src": "Src sample 3"
+   },
+   {
+    "name": "Name sample 4",
+    "src": "Src sample 4"
+   },
+   {
+    "name": "Name sample 5",
+    "src": "Src sample 5"
+   },
+   {
+    "name": "Name sample 6",
+    "src": "Src sample 6"
+   }
+  ]
+ },
+ "LOGOS-02": {
+  "headline": "Growth built for *real* teams 1",
+  "rating": {
+   "score": "Score sample 1",
+   "label": "Label sample 1"
+  },
+  "logos": [
+   {
+    "name": "Name sample 1",
+    "src": "Src sample 1"
+   },
+   {
+    "name": "Name sample 2",
+    "src": "Src sample 2"
+   },
+   {
+    "name": "Name sample 3",
+    "src": "Src sample 3"
+   },
+   {
+    "name": "Name sample 4",
+    "src": "Src sample 4"
+   },
+   {
+    "name": "Name sample 5",
+    "src": "Src sample 5"
+   },
+   {
+    "name": "Name sample 6",
+    "src": "Src sample 6"
+   },
+   {
+    "name": "Name sample 7",
+    "src": "Src sample 7"
+   },
+   {
+    "name": "Name sample 8",
+    "src": "Src sample 8"
+   }
+  ],
+  "featured_in": [
+   "Featured in sample 1",
+   "Featured in sample 2",
+   "Featured in sample 3"
+  ]
+ },
+ "STATS-01": {
+  "eyebrow": "Eyebrow sample 1",
+  "items": [
+   {
+    "value": 10.0,
+    "prefix": "Prefix sample 1",
+    "suffix": "Suffix sample 1",
+    "decimals": 0.0,
+    "label": "Label sample 1",
+    "sample": false
+   },
+   {
+    "value": 20.0,
+    "prefix": "Prefix sample 2",
+    "suffix": "Suffix sample 2",
+    "decimals": 0.0,
+    "label": "Label sample 2",
+    "sample": false
+   },
+   {
+    "value": 30.0,
+    "prefix": "Prefix sample 3",
+    "suffix": "Suffix sample 3",
+    "decimals": 0.0,
+    "label": "Label sample 3",
+    "sample": false
+   }
+  ]
+ },
+ "STATS-02": {
+  "eyebrow": "Eyebrow sample 1",
+  "headline": "Growth built for *real* teams 1",
+  "text": "Text sample 1",
+  "items": [
+   {
+    "value": 10.0,
+    "prefix": "Prefix sample 1",
+    "suffix": "Suffix sample 1",
+    "decimals": 0.0,
+    "label": "Label sample 1",
+    "sample": false
+   },
+   {
+    "value": 20.0,
+    "prefix": "Prefix sample 2",
+    "suffix": "Suffix sample 2",
+    "decimals": 0.0,
+    "label": "Label sample 2",
+    "sample": false
+   },
+   {
+    "value": 30.0,
+    "prefix": "Prefix sample 3",
+    "suffix": "Suffix sample 3",
+    "decimals": 0.0,
+    "label": "Label sample 3",
+    "sample": false
+   },
+   {
+    "value": 40.0,
+    "prefix": "Prefix sample 4",
+    "suffix": "Suffix sample 4",
+    "decimals": 0.0,
+    "label": "Label sample 4",
+    "sample": false
+   }
+  ]
+ },
+ "ABOUT-01": {
+  "eyebrow": "Eyebrow sample 1",
+  "text": "Text sample 1",
+  "cta": {
+   "label": "Cta action",
+   "href": "#cta-128"
+  }
+ },
+ "ABOUT-02": {
+  "eyebrow": "Eyebrow sample 1",
+  "headline": "Growth built for *real* teams 1",
+  "paragraphs": [
+   "Paragraphs sample 1",
+   "Paragraphs sample 2",
+   "Paragraphs sample 3"
+  ],
+  "image": {
+   "alt": "image image 1",
+   "image_prompt": "abstract image visual",
+   "sample": true
+  },
+  "facts": [
+   {
+    "label": "Label sample 1",
+    "value": "Value sample 1"
+   },
+   {
+    "label": "Label sample 2",
+    "value": "Value sample 2"
+   },
+   {
+    "label": "Label sample 3",
+    "value": "Value sample 3"
+   }
+  ],
+  "reverse": false
+ },
+ "SERVICES-01": {
+  "eyebrow": "Eyebrow sample 1",
+  "headline": "Growth built for *real* teams 1",
+  "lead": "Lead sample 1",
+  "items": [
+   {
+    "title": "Title sample 1",
+    "description": "Description sample 1",
+    "tags": [
+     "Tags sample 1",
+     "Tags sample 2",
+     "Tags sample 3"
+    ]
+   },
+   {
+    "title": "Title sample 2",
+    "description": "Description sample 2",
+    "tags": [
+     "Tags sample 1",
+     "Tags sample 2",
+     "Tags sample 3"
+    ]
+   },
+   {
+    "title": "Title sample 3",
+    "description": "Description sample 3",
+    "tags": [
+     "Tags sample 1",
+     "Tags sample 2",
+     "Tags sample 3"
+    ]
+   },
+   {
+    "title": "Title sample 4",
+    "description": "Description sample 4",
+    "tags": [
+     "Tags sample 1",
+     "Tags sample 2",
+     "Tags sample 3"
+    ]
+   }
+  ]
+ },
+ "SERVICES-02": {
+  "eyebrow": "Eyebrow sample 1",
+  "headline": "Growth built for *real* teams 1",
+  "lead": "Lead sample 1",
+  "items": [
+   {
+    "title": "Title sample 1",
+    "text": "Text sample 1",
+    "icon": "zap",
+    "image": {
+     "alt": "image image 1",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    }
+   },
+   {
+    "title": "Title sample 2",
+    "text": "Text sample 2",
+    "icon": "shield",
+    "image": {
+     "alt": "image image 2",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    }
+   },
+   {
+    "title": "Title sample 3",
+    "text": "Text sample 3",
+    "icon": "chart",
+    "image": {
+     "alt": "image image 3",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    }
+   },
+   {
+    "title": "Title sample 4",
+    "text": "Text sample 4",
+    "icon": "layers",
+    "image": {
+     "alt": "image image 4",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    }
+   }
+  ]
+ },
+ "SERVICES-03": {
+  "eyebrow": "Eyebrow sample 1",
+  "headline": "Growth built for *real* teams 1",
+  "items": [
+   {
+    "title": "Title sample 1",
+    "meta": "Meta sample 1",
+    "href": "#section-129",
+    "image": {
+     "alt": "image image 1",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    }
+   },
+   {
+    "title": "Title sample 2",
+    "meta": "Meta sample 2",
+    "href": "#section-130",
+    "image": {
+     "alt": "image image 2",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    }
+   },
+   {
+    "title": "Title sample 3",
+    "meta": "Meta sample 3",
+    "href": "#section-131",
+    "image": {
+     "alt": "image image 3",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    }
+   },
+   {
+    "title": "Title sample 4",
+    "meta": "Meta sample 4",
+    "href": "#section-132",
+    "image": {
+     "alt": "image image 4",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    }
+   }
+  ]
+ },
+ "SERVICES-04": {
+  "eyebrow": "Eyebrow sample 1",
+  "headline": "Growth built for *real* teams 1",
+  "items": [
+   {
+    "title": "Title sample 1",
+    "text": "Text sample 1",
+    "bullets": [
+     "Bullets sample 1",
+     "Bullets sample 2",
+     "Bullets sample 3"
+    ],
+    "image": {
+     "alt": "image image 1",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    }
+   },
+   {
+    "title": "Title sample 2",
+    "text": "Text sample 2",
+    "bullets": [
+     "Bullets sample 1",
+     "Bullets sample 2",
+     "Bullets sample 3"
+    ],
+    "image": {
+     "alt": "image image 2",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    }
+   },
+   {
+    "title": "Title sample 3",
+    "text": "Text sample 3",
+    "bullets": [
+     "Bullets sample 1",
+     "Bullets sample 2",
+     "Bullets sample 3"
+    ],
+    "image": {
+     "alt": "image image 3",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    }
+   }
+  ]
+ },
+ "FEATURES-01": {
+  "eyebrow": "Eyebrow sample 1",
+  "headline": "Growth built for *real* teams 1",
+  "tabs": [
+   {
+    "label": "Label sample 1",
+    "title": "Title sample 1",
+    "text": "Text sample 1",
+    "image": {
+     "alt": "image image 1",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    }
+   },
+   {
+    "label": "Label sample 2",
+    "title": "Title sample 2",
+    "text": "Text sample 2",
+    "image": {
+     "alt": "image image 2",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    }
+   },
+   {
+    "label": "Label sample 3",
+    "title": "Title sample 3",
+    "text": "Text sample 3",
+    "image": {
+     "alt": "image image 3",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    }
+   }
+  ]
+ },
+ "WORK-01": {
+  "eyebrow": "Eyebrow sample 1",
+  "headline": "Growth built for *real* teams 1",
+  "cta": {
+   "label": "Cta action",
+   "href": "#cta-133"
+  },
+  "items": [
+   {
+    "title": "Title sample 1",
+    "client": "Client sample 1",
+    "tags": [
+     "Tags sample 1",
+     "Tags sample 2",
+     "Tags sample 3"
+    ],
+    "metric": "Metric sample 1",
+    "image": {
+     "alt": "image image 1",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    },
+    "href": "#section-134"
+   },
+   {
+    "title": "Title sample 2",
+    "client": "Client sample 2",
+    "tags": [
+     "Tags sample 1",
+     "Tags sample 2",
+     "Tags sample 3"
+    ],
+    "metric": "Metric sample 2",
+    "image": {
+     "alt": "image image 2",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    },
+    "href": "#section-135"
+   },
+   {
+    "title": "Title sample 3",
+    "client": "Client sample 3",
+    "tags": [
+     "Tags sample 1",
+     "Tags sample 2",
+     "Tags sample 3"
+    ],
+    "metric": "Metric sample 3",
+    "image": {
+     "alt": "image image 3",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    },
+    "href": "#section-136"
+   },
+   {
+    "title": "Title sample 4",
+    "client": "Client sample 4",
+    "tags": [
+     "Tags sample 1",
+     "Tags sample 2",
+     "Tags sample 3"
+    ],
+    "metric": "Metric sample 4",
+    "image": {
+     "alt": "image image 4",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    },
+    "href": "#section-137"
+   }
+  ]
+ },
+ "WORK-02": {
+  "eyebrow": "Eyebrow sample 1",
+  "headline": "Growth built for *real* teams 1",
+  "cta": {
+   "label": "Cta action",
+   "href": "#cta-138"
+  },
+  "items": [
+   {
+    "title": "Title sample 1",
+    "client": "Client sample 1",
+    "tags": [
+     "Tags sample 1",
+     "Tags sample 2",
+     "Tags sample 3"
+    ],
+    "metric": "Metric sample 1",
+    "image": {
+     "alt": "image image 1",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    },
+    "href": "#section-139"
+   },
+   {
+    "title": "Title sample 2",
+    "client": "Client sample 2",
+    "tags": [
+     "Tags sample 1",
+     "Tags sample 2",
+     "Tags sample 3"
+    ],
+    "metric": "Metric sample 2",
+    "image": {
+     "alt": "image image 2",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    },
+    "href": "#section-140"
+   },
+   {
+    "title": "Title sample 3",
+    "client": "Client sample 3",
+    "tags": [
+     "Tags sample 1",
+     "Tags sample 2",
+     "Tags sample 3"
+    ],
+    "metric": "Metric sample 3",
+    "image": {
+     "alt": "image image 3",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    },
+    "href": "#section-141"
+   },
+   {
+    "title": "Title sample 4",
+    "client": "Client sample 4",
+    "tags": [
+     "Tags sample 1",
+     "Tags sample 2",
+     "Tags sample 3"
+    ],
+    "metric": "Metric sample 4",
+    "image": {
+     "alt": "image image 4",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    },
+    "href": "#section-142"
+   }
+  ]
+ },
+ "WORK-03": {
+  "eyebrow": "Eyebrow sample 1",
+  "headline": "Growth built for *real* teams 1",
+  "items": [
+   {
+    "title": "Title sample 1",
+    "text": "Text sample 1",
+    "metric": "Metric sample 1",
+    "metric_label": "Metric label sample 1",
+    "image": {
+     "alt": "image image 1",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    },
+    "cta": {
+     "label": "Cta action",
+     "href": "#cta-143"
+    }
+   },
+   {
+    "title": "Title sample 2",
+    "text": "Text sample 2",
+    "metric": "Metric sample 2",
+    "metric_label": "Metric label sample 2",
+    "image": {
+     "alt": "image image 2",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    },
+    "cta": {
+     "label": "Cta action",
+     "href": "#cta-144"
+    }
+   },
+   {
+    "title": "Title sample 3",
+    "text": "Text sample 3",
+    "metric": "Metric sample 3",
+    "metric_label": "Metric label sample 3",
+    "image": {
+     "alt": "image image 3",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    },
+    "cta": {
+     "label": "Cta action",
+     "href": "#cta-145"
+    }
+   }
+  ]
+ },
+ "WORK-04": {
+  "eyebrow": "Eyebrow sample 1",
+  "headline": "Growth built for *real* teams 1",
+  "lead": "Lead sample 1",
+  "cta": {
+   "label": "Cta action",
+   "href": "#cta-146"
+  },
+  "cards": [
+   {
+    "client": "Client sample 1",
+    "metric": "Metric sample 1",
+    "label": "Label sample 1",
+    "image": {
+     "alt": "image image 1",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    }
+   },
+   {
+    "client": "Client sample 2",
+    "metric": "Metric sample 2",
+    "label": "Label sample 2",
+    "image": {
+     "alt": "image image 2",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    }
+   },
+   {
+    "client": "Client sample 3",
+    "metric": "Metric sample 3",
+    "label": "Label sample 3",
+    "image": {
+     "alt": "image image 3",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    }
+   },
+   {
+    "client": "Client sample 4",
+    "metric": "Metric sample 4",
+    "label": "Label sample 4",
+    "image": {
+     "alt": "image image 4",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    }
+   },
+   {
+    "client": "Client sample 5",
+    "metric": "Metric sample 5",
+    "label": "Label sample 5",
+    "image": {
+     "alt": "image image 5",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    }
+   }
+  ]
+ },
+ "PROCESS-01": {
+  "eyebrow": "Eyebrow sample 1",
+  "headline": "Growth built for *real* teams 1",
+  "lead": "Lead sample 1",
+  "cta": {
+   "label": "Cta action",
+   "href": "#cta-147"
+  },
+  "steps": [
+   {
+    "title": "Title sample 1",
+    "text": "Text sample 1",
+    "duration": "Duration sample 1"
+   },
+   {
+    "title": "Title sample 2",
+    "text": "Text sample 2",
+    "duration": "Duration sample 2"
+   },
+   {
+    "title": "Title sample 3",
+    "text": "Text sample 3",
+    "duration": "Duration sample 3"
+   }
+  ]
+ },
+ "PROCESS-02": {
+  "eyebrow": "Eyebrow sample 1",
+  "headline": "Growth built for *real* teams 1",
+  "lead": "Lead sample 1",
+  "steps": [
+   {
+    "title": "Title sample 1",
+    "text": "Text sample 1",
+    "duration": "Duration sample 1"
+   },
+   {
+    "title": "Title sample 2",
+    "text": "Text sample 2",
+    "duration": "Duration sample 2"
+   },
+   {
+    "title": "Title sample 3",
+    "text": "Text sample 3",
+    "duration": "Duration sample 3"
+   }
+  ]
+ },
+ "TESTI-01": {
+  "eyebrow": "Eyebrow sample 1",
+  "items": [
+   {
+    "quote": "Quote sample 1",
+    "name": "Name sample 1",
+    "role": "Role sample 1",
+    "avatar": {
+     "alt": "avatar image 1",
+     "image_prompt": "abstract avatar visual",
+     "sample": true
+    },
+    "sample": false
+   },
+   {
+    "quote": "Quote sample 2",
+    "name": "Name sample 2",
+    "role": "Role sample 2",
+    "avatar": {
+     "alt": "avatar image 2",
+     "image_prompt": "abstract avatar visual",
+     "sample": true
+    },
+    "sample": false
+   },
+   {
+    "quote": "Quote sample 3",
+    "name": "Name sample 3",
+    "role": "Role sample 3",
+    "avatar": {
+     "alt": "avatar image 3",
+     "image_prompt": "abstract avatar visual",
+     "sample": true
+    },
+    "sample": false
+   }
+  ]
+ },
+ "TESTI-02": {
+  "eyebrow": "Eyebrow sample 1",
+  "headline": "Growth built for *real* teams 1",
+  "items": [
+   {
+    "quote": "Quote sample 1",
+    "name": "Name sample 1",
+    "role": "Role sample 1",
+    "avatar": "Avatar sample 1",
+    "sample": false
+   },
+   {
+    "quote": "Quote sample 2",
+    "name": "Name sample 2",
+    "role": "Role sample 2",
+    "avatar": "Avatar sample 2",
+    "sample": false
+   },
+   {
+    "quote": "Quote sample 3",
+    "name": "Name sample 3",
+    "role": "Role sample 3",
+    "avatar": "Avatar sample 3",
+    "sample": false
+   },
+   {
+    "quote": "Quote sample 4",
+    "name": "Name sample 4",
+    "role": "Role sample 4",
+    "avatar": "Avatar sample 4",
+    "sample": false
+   },
+   {
+    "quote": "Quote sample 5",
+    "name": "Name sample 5",
+    "role": "Role sample 5",
+    "avatar": "Avatar sample 5",
+    "sample": false
+   },
+   {
+    "quote": "Quote sample 6",
+    "name": "Name sample 6",
+    "role": "Role sample 6",
+    "avatar": "Avatar sample 6",
+    "sample": false
+   }
+  ]
+ },
+ "PRICING-01": {
+  "eyebrow": "Eyebrow sample 1",
+  "headline": "Growth built for *real* teams 1",
+  "lead": "Lead sample 1",
+  "currency": "Currency sample 1",
+  "yearly_discount_label": "Yearly discount label sample 1",
+  "plans": [
+   {
+    "name": "Name sample 1",
+    "price_monthly": "Price monthly sample 1",
+    "price_yearly": "Price yearly sample 1",
+    "period": "Period sample 1",
+    "description": "Description sample 1",
+    "features": [
+     "Features sample 1",
+     "Features sample 2",
+     "Features sample 3",
+     "Features sample 4"
+    ],
+    "cta": {
+     "label": "Cta action",
+     "href": "#cta-148"
+    },
+    "featured": false
+   },
+   {
+    "name": "Name sample 2",
+    "price_monthly": "Price monthly sample 2",
+    "price_yearly": "Price yearly sample 2",
+    "period": "Period sample 2",
+    "description": "Description sample 2",
+    "features": [
+     "Features sample 1",
+     "Features sample 2",
+     "Features sample 3",
+     "Features sample 4"
+    ],
+    "cta": {
+     "label": "Cta action",
+     "href": "#cta-149"
+    },
+    "featured": false
+   },
+   {
+    "name": "Name sample 3",
+    "price_monthly": "Price monthly sample 3",
+    "price_yearly": "Price yearly sample 3",
+    "period": "Period sample 3",
+    "description": "Description sample 3",
+    "features": [
+     "Features sample 1",
+     "Features sample 2",
+     "Features sample 3",
+     "Features sample 4"
+    ],
+    "cta": {
+     "label": "Cta action",
+     "href": "#cta-150"
+    },
+    "featured": false
+   }
+  ]
+ },
+ "PRICELIST-01": {
+  "eyebrow": "Eyebrow sample 1",
+  "headline": "Growth built for *real* teams 1",
+  "note": "Note sample 1",
+  "categories": [
+   {
+    "name": "Name sample 1",
+    "items": [
+     {
+      "name": "Name sample 1",
+      "description": "Description sample 1",
+      "price": "49"
+     },
+     {
+      "name": "Name sample 2",
+      "description": "Description sample 2",
+      "price": "98"
+     },
+     {
+      "name": "Name sample 3",
+      "description": "Description sample 3",
+      "price": "147"
+     }
+    ]
+   },
+   {
+    "name": "Name sample 2",
+    "items": [
+     {
+      "name": "Name sample 1",
+      "description": "Description sample 1",
+      "price": "49"
+     },
+     {
+      "name": "Name sample 2",
+      "description": "Description sample 2",
+      "price": "98"
+     },
+     {
+      "name": "Name sample 3",
+      "description": "Description sample 3",
+      "price": "147"
+     }
+    ]
+   },
+   {
+    "name": "Name sample 3",
+    "items": [
+     {
+      "name": "Name sample 1",
+      "description": "Description sample 1",
+      "price": "49"
+     },
+     {
+      "name": "Name sample 2",
+      "description": "Description sample 2",
+      "price": "98"
+     },
+     {
+      "name": "Name sample 3",
+      "description": "Description sample 3",
+      "price": "147"
+     }
+    ]
+   }
+  ]
+ },
+ "TEAM-01": {
+  "eyebrow": "Eyebrow sample 1",
+  "headline": "Growth built for *real* teams 1",
+  "members": [
+   {
+    "name": "Name sample 1",
+    "role": "Role sample 1",
+    "image": {
+     "alt": "image image 1",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    }
+   },
+   {
+    "name": "Name sample 2",
+    "role": "Role sample 2",
+    "image": {
+     "alt": "image image 2",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    }
+   },
+   {
+    "name": "Name sample 3",
+    "role": "Role sample 3",
+    "image": {
+     "alt": "image image 3",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    }
+   }
+  ]
+ },
+ "GALLERY-01": {
+  "eyebrow": "Eyebrow sample 1",
+  "headline": "Growth built for *real* teams 1",
+  "images": [
+   {
+    "alt": "images image 1",
+    "image_prompt": "abstract images visual",
+    "sample": true
+   },
+   {
+    "alt": "images image 2",
+    "image_prompt": "abstract images visual",
+    "sample": true
+   },
+   {
+    "alt": "images image 3",
+    "image_prompt": "abstract images visual",
+    "sample": true
+   },
+   {
+    "alt": "images image 4",
+    "image_prompt": "abstract images visual",
+    "sample": true
+   },
+   {
+    "alt": "images image 5",
+    "image_prompt": "abstract images visual",
+    "sample": true
+   },
+   {
+    "alt": "images image 6",
+    "image_prompt": "abstract images visual",
+    "sample": true
+   }
+  ]
+ },
+ "BLOG-01": {
+  "eyebrow": "Eyebrow sample 1",
+  "headline": "Growth built for *real* teams 1",
+  "cta": {
+   "label": "Cta action",
+   "href": "#cta-151"
+  },
+  "posts": [
+   {
+    "title": "Title sample 1",
+    "category": "Category sample 1",
+    "date": "Date sample 1",
+    "image": {
+     "alt": "image image 1",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    },
+    "href": "#section-152"
+   },
+   {
+    "title": "Title sample 2",
+    "category": "Category sample 2",
+    "date": "Date sample 2",
+    "image": {
+     "alt": "image image 2",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    },
+    "href": "#section-153"
+   },
+   {
+    "title": "Title sample 3",
+    "category": "Category sample 3",
+    "date": "Date sample 3",
+    "image": {
+     "alt": "image image 3",
+     "image_prompt": "abstract image visual",
+     "sample": true
+    },
+    "href": "#section-154"
+   }
+  ]
+ },
+ "FAQ-01": {
+  "eyebrow": "Eyebrow sample 1",
+  "headline": "Growth built for *real* teams 1",
+  "lead": "Lead sample 1",
+  "cta": {
+   "label": "Cta action",
+   "href": "#cta-155"
+  },
+  "items": [
+   {
+    "q": "Q sample 1",
+    "a": "A sample 1"
+   },
+   {
+    "q": "Q sample 2",
+    "a": "A sample 2"
+   },
+   {
+    "q": "Q sample 3",
+    "a": "A sample 3"
+   },
+   {
+    "q": "Q sample 4",
+    "a": "A sample 4"
+   },
+   {
+    "q": "Q sample 5",
+    "a": "A sample 5"
+   }
+  ]
+ },
+ "CTA-01": {
+  "eyebrow": "Eyebrow sample 1",
+  "headline": "Growth built for *real* teams 1",
+  "cta": {
+   "label": "Cta action",
+   "href": "#cta-156"
+  },
+  "email": "hello@northwind.example"
+ },
+ "CTA-02": {
+  "headline": "Growth built for *real* teams 1",
+  "text": "Text sample 1",
+  "cta": {
+   "label": "Cta action",
+   "href": "#cta-157"
+  },
+  "secondary": {
+   "label": "Secondary action",
+   "href": "#secondary-158"
+  }
+ },
+ "CTA-03": {
+  "marquee_text": "Marquee text sample 1",
+  "cta": {
+   "label": "Cta action",
+   "href": "#cta-159"
+  }
+ },
+ "CONTACT-01": {
+  "eyebrow": "Eyebrow sample 1",
+  "headline": "Growth built for *real* teams 1",
+  "lead": "Lead sample 1",
+  "budget_options": [
+   "Budget options sample 1",
+   "Budget options sample 2",
+   "Budget options sample 3"
+  ],
+  "details": {
+   "email": "hello@northwind.example",
+   "phone": "+1 555 0100",
+   "address": "Address sample 1"
+  },
+  "submit_label": "Submit label sample 1",
+  "success_message": "Success message sample 1"
+ },
+ "CONTACT-02": {
+  "eyebrow": "Eyebrow sample 1",
+  "headline": "Growth built for *real* teams 1",
+  "address": "Address sample 1",
+  "map_query": "Map query sample 1",
+  "hours": [
+   {
+    "day": "Day sample 1",
+    "time": "Time sample 1"
+   },
+   {
+    "day": "Day sample 2",
+    "time": "Time sample 2"
+   },
+   {
+    "day": "Day sample 3",
+    "time": "Time sample 3"
+   }
+  ],
+  "phone": "+1 555 0100",
+  "cta": {
+   "label": "Cta action",
+   "href": "#cta-160"
+  }
+ },
+ "FOOTER-01": {
+  "brand": "Brand sample 1",
+  "tagline": "Tagline sample 1",
+  "cta": {
+   "label": "Label sample 1",
+   "href": "#section-161"
+  },
+  "email": "hello@northwind.example",
+  "phone": "+1 555 0100",
+  "address": "Address sample 1",
+  "columns": [
+   {
+    "title": "Title sample 1",
+    "links": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-162"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-163"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-164"
+     }
+    ]
+   },
+   {
+    "title": "Title sample 2",
+    "links": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-165"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-166"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-167"
+     }
+    ]
+   },
+   {
+    "title": "Title sample 3",
+    "links": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-168"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-169"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-170"
+     }
+    ]
+   }
+  ],
+  "socials": [
+   {
+    "label": "Label sample 1",
+    "href": "#section-171"
+   },
+   {
+    "label": "Label sample 2",
+    "href": "#section-172"
+   },
+   {
+    "label": "Label sample 3",
+    "href": "#section-173"
+   }
+  ],
+  "legal": "Legal sample 1",
+  "legal_links": [
+   {
+    "label": "Label sample 1",
+    "href": "#section-174"
+   },
+   {
+    "label": "Label sample 2",
+    "href": "#section-175"
+   },
+   {
+    "label": "Label sample 3",
+    "href": "#section-176"
+   }
+  ],
+  "status": "Status sample 1",
+  "location": "Location sample 1"
+ },
+ "FOOTER-02": {
+  "brand": "Brand sample 1",
+  "tagline": "Tagline sample 1",
+  "cta": {
+   "label": "Label sample 1",
+   "href": "#section-177"
+  },
+  "email": "hello@northwind.example",
+  "phone": "+1 555 0100",
+  "address": "Address sample 1",
+  "columns": [
+   {
+    "title": "Title sample 1",
+    "links": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-178"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-179"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-180"
+     }
+    ]
+   },
+   {
+    "title": "Title sample 2",
+    "links": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-181"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-182"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-183"
+     }
+    ]
+   },
+   {
+    "title": "Title sample 3",
+    "links": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-184"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-185"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-186"
+     }
+    ]
+   }
+  ],
+  "socials": [
+   {
+    "label": "Label sample 1",
+    "href": "#section-187"
+   },
+   {
+    "label": "Label sample 2",
+    "href": "#section-188"
+   },
+   {
+    "label": "Label sample 3",
+    "href": "#section-189"
+   }
+  ],
+  "legal": "Legal sample 1",
+  "legal_links": [
+   {
+    "label": "Label sample 1",
+    "href": "#section-190"
+   },
+   {
+    "label": "Label sample 2",
+    "href": "#section-191"
+   },
+   {
+    "label": "Label sample 3",
+    "href": "#section-192"
+   }
+  ],
+  "status": "Status sample 1",
+  "location": "Location sample 1"
+ },
+ "FOOTER-03": {
+  "brand": "Brand sample 1",
+  "tagline": "Tagline sample 1",
+  "cta": {
+   "label": "Label sample 1",
+   "href": "#section-193"
+  },
+  "email": "hello@northwind.example",
+  "phone": "+1 555 0100",
+  "address": "Address sample 1",
+  "columns": [
+   {
+    "title": "Title sample 1",
+    "links": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-194"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-195"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-196"
+     }
+    ]
+   },
+   {
+    "title": "Title sample 2",
+    "links": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-197"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-198"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-199"
+     }
+    ]
+   },
+   {
+    "title": "Title sample 3",
+    "links": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-200"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-201"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-202"
+     }
+    ]
+   }
+  ],
+  "socials": [
+   {
+    "label": "Label sample 1",
+    "href": "#section-203"
+   },
+   {
+    "label": "Label sample 2",
+    "href": "#section-204"
+   },
+   {
+    "label": "Label sample 3",
+    "href": "#section-205"
+   }
+  ],
+  "legal": "Legal sample 1",
+  "legal_links": [
+   {
+    "label": "Label sample 1",
+    "href": "#section-206"
+   },
+   {
+    "label": "Label sample 2",
+    "href": "#section-207"
+   },
+   {
+    "label": "Label sample 3",
+    "href": "#section-208"
+   }
+  ],
+  "status": "Status sample 1",
+  "location": "Location sample 1"
+ },
+ "FOOTER-04": {
+  "brand": "Brand sample 1",
+  "tagline": "Tagline sample 1",
+  "cta": {
+   "label": "Label sample 1",
+   "href": "#section-209"
+  },
+  "email": "hello@northwind.example",
+  "phone": "+1 555 0100",
+  "address": "Address sample 1",
+  "columns": [
+   {
+    "title": "Title sample 1",
+    "links": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-210"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-211"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-212"
+     }
+    ]
+   },
+   {
+    "title": "Title sample 2",
+    "links": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-213"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-214"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-215"
+     }
+    ]
+   },
+   {
+    "title": "Title sample 3",
+    "links": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-216"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-217"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-218"
+     }
+    ]
+   }
+  ],
+  "socials": [
+   {
+    "label": "Label sample 1",
+    "href": "#section-219"
+   },
+   {
+    "label": "Label sample 2",
+    "href": "#section-220"
+   },
+   {
+    "label": "Label sample 3",
+    "href": "#section-221"
+   }
+  ],
+  "legal": "Legal sample 1",
+  "legal_links": [
+   {
+    "label": "Label sample 1",
+    "href": "#section-222"
+   },
+   {
+    "label": "Label sample 2",
+    "href": "#section-223"
+   },
+   {
+    "label": "Label sample 3",
+    "href": "#section-224"
+   }
+  ],
+  "status": "Status sample 1",
+  "location": "Location sample 1"
+ },
+ "FOOTER-05": {
+  "brand": "Brand sample 1",
+  "tagline": "Tagline sample 1",
+  "cta": {
+   "label": "Label sample 1",
+   "href": "#section-225"
+  },
+  "email": "hello@northwind.example",
+  "phone": "+1 555 0100",
+  "address": "Address sample 1",
+  "columns": [
+   {
+    "title": "Title sample 1",
+    "links": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-226"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-227"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-228"
+     }
+    ]
+   },
+   {
+    "title": "Title sample 2",
+    "links": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-229"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-230"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-231"
+     }
+    ]
+   },
+   {
+    "title": "Title sample 3",
+    "links": [
+     {
+      "label": "Label sample 1",
+      "href": "#section-232"
+     },
+     {
+      "label": "Label sample 2",
+      "href": "#section-233"
+     },
+     {
+      "label": "Label sample 3",
+      "href": "#section-234"
+     }
+    ]
+   }
+  ],
+  "socials": [
+   {
+    "label": "Label sample 1",
+    "href": "#section-235"
+   },
+   {
+    "label": "Label sample 2",
+    "href": "#section-236"
+   },
+   {
+    "label": "Label sample 3",
+    "href": "#section-237"
+   }
+  ],
+  "legal": "Legal sample 1",
+  "legal_links": [
+   {
+    "label": "Label sample 1",
+    "href": "#section-238"
+   },
+   {
+    "label": "Label sample 2",
+    "href": "#section-239"
+   },
+   {
+    "label": "Label sample 3",
+    "href": "#section-240"
+   }
+  ],
+  "status": "Status sample 1",
+  "location": "Location sample 1"
+ }
+}

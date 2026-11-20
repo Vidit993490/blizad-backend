@@ -1,0 +1,161 @@
+{
+ "A_NEON_NOIR": [
+  {
+   "display": "Space_Grotesk",
+   "displayWeights": [
+    "500",
+    "700"
+   ],
+   "body": "Inter",
+   "mono": "JetBrains_Mono"
+  },
+  {
+   "display": "Inter_Tight",
+   "displayWeights": [
+    "600",
+    "700"
+   ],
+   "body": "Inter",
+   "mono": "JetBrains_Mono"
+  }
+ ],
+ "B_CINEMATIC": [
+  {
+   "display": "Archivo",
+   "displayWeights": [
+    "700",
+    "800"
+   ],
+   "body": "Inter",
+   "mono": "JetBrains_Mono"
+  },
+  {
+   "display": "Inter_Tight",
+   "displayWeights": [
+    "700",
+    "800"
+   ],
+   "body": "Inter",
+   "mono": "JetBrains_Mono"
+  }
+ ],
+ "C_RAW_WIRE": [
+  {
+   "display": "Space_Grotesk",
+   "displayWeights": [
+    "700"
+   ],
+   "body": "Inter",
+   "mono": "JetBrains_Mono"
+  },
+  {
+   "display": "Unbounded",
+   "displayWeights": [
+    "700"
+   ],
+   "body": "JetBrains_Mono",
+   "mono": "JetBrains_Mono"
+  }
+ ],
+ "D_MEGA_TYPE": [
+  {
+   "display": "Anton",
+   "displayWeights": [
+    "400"
+   ],
+   "body": "Inter",
+   "mono": "JetBrains_Mono"
+  },
+  {
+   "display": "Archivo_Black",
+   "displayWeights": [
+    "400"
+   ],
+   "body": "Inter",
+   "mono": "JetBrains_Mono"
+  }
+ ],
+ "E_LUXE_SERIF": [
+  {
+   "display": "Cormorant_Garamond",
+   "displayWeights": [
+    "400",
+    "500"
+   ],
+   "body": "Manrope",
+   "mono": "Manrope",
+   "serif": "Cormorant_Garamond"
+  },
+  {
+   "display": "Instrument_Serif",
+   "displayWeights": [
+    "400"
+   ],
+   "body": "Inter",
+   "mono": "Inter",
+   "serif": "Instrument_Serif"
+  }
+ ],
+ "F_SPATIAL_GLOW": [
+  {
+   "display": "Sora",
+   "displayWeights": [
+    "500",
+    "600"
+   ],
+   "body": "Inter",
+   "mono": "Geist_Mono"
+  },
+  {
+   "display": "Manrope",
+   "displayWeights": [
+    "600",
+    "700"
+   ],
+   "body": "Manrope",
+   "mono": "Geist_Mono"
+  }
+ ],
+ "G_EDITORIAL_LIGHT": [
+  {
+   "display": "Inter_Tight",
+   "displayWeights": [
+    "400",
+    "500"
+   ],
+   "body": "Inter",
+   "mono": "JetBrains_Mono",
+   "serif": "Instrument_Serif"
+  },
+  {
+   "display": "Syne",
+   "displayWeights": [
+    "600",
+    "700"
+   ],
+   "body": "DM_Sans",
+   "mono": "JetBrains_Mono",
+   "serif": "Instrument_Serif"
+  }
+ ],
+ "H_SWISS_PREMIUM": [
+  {
+   "display": "Geist",
+   "displayWeights": [
+    "500",
+    "600"
+   ],
+   "body": "Geist",
+   "mono": "Geist_Mono"
+  },
+  {
+   "display": "Inter_Tight",
+   "displayWeights": [
+    "500",
+    "600"
+   ],
+   "body": "Inter",
+   "mono": "JetBrains_Mono"
+  }
+ ]
+}

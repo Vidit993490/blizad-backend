@@ -1,0 +1,14 @@
+# Secrets: only the .example files are committed.
+.env
+.env.*
+!.env.example
+
+# Dependencies, caches, build output
+node_modules/
+__pycache__/
+*.pyc
+renderer/.builds-local/
+
+# Local screenshots and logs from manual checks
+.shots/
+*.log

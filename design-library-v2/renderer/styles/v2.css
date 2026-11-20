@@ -1,0 +1,96 @@
+/* design-library-v2 — style layer. Append to the globals.css block in 04-foundation.md (after the v1 rules).
+   Every value below is a DEFAULT. api/style_dna.py writes the real values into tokens.css per site, so the same
+   components look completely different per Style DNA. All token values pass renderer/render/tokens.js VALUE regex
+   (no ":" "<" ";" or url()), which is why textures are switched by opacity tokens instead of url tokens. */
+
+:root {
+  /* ---- shape axis ---- */
+  --border-w: 1px;                 /* 0px | 1px | 2px | 3px */
+  --shadow-card: none;             /* none | 0 20px 60px -30px rgb(0 0 0 / .35) | 6px 6px 0 0 var(--fg) */
+  --shadow-btn: none;
+  --img-radius: var(--r-lg);       /* 0px | 24px | 999px 999px 24px 24px (arch) | 0 0 0 28px (corner) */
+  --img-border: 0px;               /* framed prints / brutal: 1px-3px */
+  --img-pad: 0px;                  /* passe-partout padding for framed treatments */
+
+  /* ---- texture axis (opacity 0 = off) ---- */
+  --tex-grain: 0;  --tex-grid: 0;  --tex-dots: 0;  --tex-scan: 0;  --tex-paper: 0;
+  --grid-size: 72px;
+
+  /* ---- imagery axis ---- */
+  --img-filter: none;              /* grayscale(1) contrast(1.05) | sepia(.22) saturate(1.1) | saturate(.75) brightness(1.04) */
+  --img-tint: var(--accent);
+  --img-tint-o: 0;                 /* 0 .. .45, multiply overlay for duotone looks */
+
+  /* ---- emphasis axis (*word*) ---- */
+  --em-bg: transparent;            /* marker highlight colour */
+  --em-deco: none;                 /* underline 0.08em | underline wavy 0.06em */
+  --em-pad: 0;                     /* 0 .08em for highlight */
+
+  /* ---- type extras ---- */
+  --eyebrow-case: uppercase;
+  --eyebrow-track: .14em;
+  --body-size: 16px;
+  --h-weight: var(--display-weight);
+}
+
+/* body size from tokens (v1 hard-coded 16px) */
+body { font-size: var(--body-size); }
+
+/* ---------- emphasis styles ---------- */
+.em {
+  background: linear-gradient(transparent 58%, var(--em-bg) 58%);
+  text-decoration: var(--em-deco);
+  text-decoration-color: var(--accent);
+  text-underline-offset: .12em;
+  padding-inline: var(--em-pad);
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+
+/* ---------- page textures (one fixed layer, all axes stacked, each gated by its opacity token) ---------- */
+body::before {
+  content: ""; position: fixed; inset: 0; z-index: 0; pointer-events: none;
+  background-image:
+    linear-gradient(color-mix(in oklab, var(--fg) calc(var(--tex-grid) * 100%), transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in oklab, var(--fg) calc(var(--tex-grid) * 100%), transparent) 1px, transparent 1px),
+    radial-gradient(color-mix(in oklab, var(--fg) calc(var(--tex-dots) * 100%), transparent) 1px, transparent 1.5px),
+    repeating-linear-gradient(0deg, color-mix(in oklab, var(--fg) calc(var(--tex-scan) * 100%), transparent) 0 1px, transparent 1px 3px);
+  background-size: var(--grid-size) var(--grid-size), var(--grid-size) var(--grid-size), 22px 22px, auto;
+}
+body::after {
+  content: ""; position: fixed; inset: 0; z-index: 70; pointer-events: none; mix-blend-mode: multiply;
+  opacity: max(var(--tex-grain), var(--tex-paper));
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .45  0 0 0 0 .38  0 0 0 0 .3  0 0 0 .9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+#root { position: relative; z-index: 1; }
+
+/* ---------- imagery treatment: applies to every <Media> (data-media) and v2 frames ---------- */
+/* only media that is rounded by design (Media rounded=true → .rounded-card) takes the shape; full-bleed / framed media stays square */
+[data-media].rounded-card, .v2-img { border-radius: var(--img-radius) !important; border: var(--img-border) solid var(--fg); padding: var(--img-pad); background-clip: content-box; }
+[data-media] img, .v2-img img { filter: var(--img-filter); }
+[data-media]::after, .v2-img::after {
+  content: ""; position: absolute; inset: var(--img-pad); pointer-events: none; border-radius: inherit;
+  background: var(--img-tint); mix-blend-mode: multiply; opacity: var(--img-tint-o);
+}
+
+/* ---------- v2 shape utilities used by v2 components (inside @layer components so Tailwind utilities like `hidden` win) ---------- */
+@layer components {
+.v2-card   { border: var(--border-w) solid var(--line-strong); border-radius: var(--r-lg); box-shadow: var(--shadow-card); background: var(--bg-elev); }
+.v2-box    { border: var(--border-w) solid var(--fg); }
+.v2-rule   { border-top: var(--border-w) solid var(--line-strong); }
+.v2-btn    { box-shadow: var(--shadow-btn); }
+.v2-press  { transition: transform .15s var(--ease-out), box-shadow .15s var(--ease-out); }
+.v2-press:hover { transform: translate(3px, 3px); box-shadow: none; }
+.v2-tilt-l { rotate: -2.5deg; } .v2-tilt-r { rotate: 2deg; }
+.v2-outline { color: transparent; -webkit-text-stroke: max(1px, .02em) currentColor; }
+.v2-vertical { writing-mode: vertical-rl; transform: rotate(180deg); }
+.v2-leaders { flex: 1; min-width: 1.5rem; border-bottom: 1px dotted var(--line-strong); translate: 0 -.3em; }
+.v2-dropcap::first-letter { float: left; font-family: var(--font-display); font-size: 4.6em; line-height: .82; padding: .06em .12em 0 0; color: var(--accent); }
+.v2-kbd { display: inline-flex; align-items: center; border: 1px solid var(--line-strong); border-radius: 6px; padding: .1em .5em; font-family: var(--font-mono); font-size: .8em; box-shadow: 0 2px 0 var(--line-strong); }
+.v2-sticker { display: inline-flex; align-items: center; gap: .4em; border-radius: 999px; padding: .45em .9em; font-weight: 600; background: var(--accent-2); color: var(--bg); box-shadow: var(--shadow-btn); }
+.v2-window { border: var(--border-w) solid var(--line-strong); border-radius: max(6px, var(--r-md)); overflow: hidden; background: var(--bg-elev); box-shadow: var(--shadow-card); }
+.v2-window > .bar { display: flex; gap: 6px; align-items: center; padding: 10px 12px; border-bottom: var(--border-w) solid var(--line-strong); }
+.v2-window > .bar i { width: 10px; height: 10px; border-radius: 99px; background: var(--line-strong); }
+
+}
+
+@media (prefers-reduced-motion: reduce) { .v2-press:hover { transform: none; } }
