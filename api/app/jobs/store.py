@@ -33,6 +33,10 @@ class IpLimitExceeded(Exception):
     """A guest IP bucket is used up for today (the global guest cap raises QuotaExceeded)."""
 
 
+class RestyleLimitExceeded(Exception):
+    """A restyle bucket is used up for today. args[0] is the bucket key, so the caller can tell per-visitor from global."""
+
+
 def _j(value: Any) -> str:
     return json.dumps(value, ensure_ascii=False)
 
@@ -91,6 +95,51 @@ class JobStore:
         if out["status"] != "succeeded":
             out["preview_url"] = None
         return out
+
+    async def get_restyle_source(self, owner: str, job_id: str, *, guest: bool) -> dict[str, Any] | None:
+        """The latest version of a SUCCEEDED job the caller owns (guest jobs only on the guest door), or None. One answer
+        for missing / someone else's / not finished, so nothing leaks about other people's jobs."""
+        row = await self.pool.fetchrow(
+            "select j.project_id::text, j.request_text, v.brief, v.plan, v.content, v.score "
+            "from wb_jobs j join wb_projects p on p.id = j.project_id "
+            "join lateral (select * from wb_versions where job_id = j.id order by created_at desc limit 1) v on true "
+            "where j.id = $1::uuid and p.owner = $2::uuid and j.status = 'succeeded' "
+            "and (p.guest_ip_hash is not null) = $3",
+            job_id, owner, guest,
+        )
+        if row is None:
+            return None
+        out = dict(row)
+        for col in ("brief", "plan", "content"):  # jsonb arrives as text: no codec on a pgbouncer pool
+            if isinstance(out[col], str):
+                out[col] = json.loads(out[col])
+        return out
+
+    async def create_restyle(
+        self, source: dict[str, Any], plan: dict[str, Any], tokens: dict[str, Any], *, limits: list[tuple[str, int]],
+    ) -> str:
+        """Queue a render-only job for a restyled version: same project, brief and content, new plan + tokens.
+
+        Restyles have their OWN daily buckets in wb_guest_usage (keys like 'restyle:<ip hash>'), so they never spend the
+        build quota; wb_take_guest_quota is keyed by free text, so no migration was needed. One transaction: if any bucket
+        is full, no slot is kept. Known, accepted gap: the 0003 refund trigger gives a BUILD slot back when any job fails,
+        so a restyle whose render fails refunds a build slot it never took (rare: the same content already rendered once)."""
+        async with self.pool.acquire() as conn, conn.transaction():
+            for key, limit in limits:
+                if not await conn.fetchval("select wb_take_guest_quota($1, $2)", key, limit):
+                    raise RestyleLimitExceeded(key)
+            job_id = await conn.fetchval(
+                "insert into wb_jobs (project_id, request_text, status, stage) values ($1::uuid, $2, 'queued', 'render') "
+                "returning id::text",
+                source["project_id"], source["request_text"],
+            )
+            await conn.execute(
+                "insert into wb_versions (project_id, job_id, brief, plan, content, review, tokens, score) "
+                "values ($1::uuid, $2::uuid, $3::jsonb, $4::jsonb, $5::jsonb, $6::jsonb, $7::jsonb, $8)",
+                source["project_id"], job_id, _j(source["brief"]), _j(plan), _j(source["content"]),
+                _j({"status": "restyled", "regenerations": 0, "remaining": [], "dropped_patches": []}), _j(tokens), source["score"],
+            )
+        return str(job_id)
 
     async def prune_guest(self, older_than_hours: int) -> list[str]:
         """Delete guest projects (and, by cascade, their jobs and versions) older than the cutoff. Returns project ids

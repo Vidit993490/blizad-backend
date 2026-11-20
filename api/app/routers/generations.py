@@ -11,7 +11,9 @@ from pydantic import BaseModel, Field, field_validator
 from app.core.auth import User, current_user
 from app.core.config import Settings, get_settings
 from app.core.db import get_pool, with_db_retry
-from app.jobs.store import JobStore, QuotaExceeded
+from app.jobs.restyle import queue_restyle
+from app.jobs.store import JobStore, QuotaExceeded, RestyleLimitExceeded
+from app.pipeline.restyle import NotRestylable, RestyleInvalid
 
 router = APIRouter(prefix="/v1")
 
@@ -65,6 +67,28 @@ async def create_generation(
     except QuotaExceeded:
         raise HTTPException(status.HTTP_429_TOO_MANY_REQUESTS, "daily generation limit reached") from None
     return GenerationCreated(project_id=project_id, job_id=job_id)
+
+
+class RestyleQueued(BaseModel):
+    job_id: str
+
+
+@router.post("/generations/{job_id}/restyle", status_code=status.HTTP_202_ACCEPTED)
+async def restyle_generation(
+    job_id: str, user: Me, store: Store, settings: Annotated[Settings, Depends(get_settings)]
+) -> RestyleQueued:
+    """'Try another look' for one of the caller's finished jobs: same content, new Style DNA, zero LLM calls.
+    Its own daily bucket per user (settings.user_restyle_daily), never the build quota."""
+    source = _found(await with_db_retry(lambda: store.get_restyle_source(user.id, _uuid(job_id), guest=False)))
+    try:
+        new_job = await queue_restyle(store, source, limits=[(f"restyle-user:{user.id}", settings.user_restyle_daily)])
+    except NotRestylable:
+        raise HTTPException(status.HTTP_409_CONFLICT, "this site was made before restyling existed") from None
+    except RestyleInvalid:
+        raise HTTPException(status.HTTP_409_CONFLICT, "no other look fits this site") from None
+    except RestyleLimitExceeded:
+        raise HTTPException(status.HTTP_429_TOO_MANY_REQUESTS, "daily restyle limit reached") from None
+    return RestyleQueued(job_id=new_job)
 
 
 @router.get("/jobs/{job_id}")

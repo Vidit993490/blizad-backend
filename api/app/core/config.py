@@ -30,6 +30,10 @@ class Settings(BaseSettings):
     guest_daily_per_ip: int = 3
     guest_daily_global: int = 100
     guest_max_chars: int = 800  # much tighter than the signed-in 4000: this is the public, unauthenticated door
+    # "Try another look" (zero LLM calls, one render each): its own daily buckets, separate from the build quota above.
+    guest_restyle_daily_per_ip: int = 10
+    guest_restyle_daily_global: int = 500
+    user_restyle_daily: int = 20
     trusted_proxy_hops: int = 0  # proxies in front of the API (Render = 1). 0 = ignore X-Forwarded-For
 
     @property

@@ -1,6 +1,7 @@
 """Public, unauthenticated 'try the builder' endpoints. Everything a visitor can reach is capped and narrow:
-Turnstile on create, a short brief, a per-IP and a global daily limit, reads only of guest jobs by unguessable id,
-and no error text in the response. Disabled (503) until the guest settings are configured."""
+Turnstile on create and restyle, a short brief, per-IP and global daily limits (restyles have their own buckets),
+reads only of guest jobs by unguessable id, and no error text in the response. Disabled (503) until the guest settings
+are configured. Known gap: a restyle whose render fails refunds a BUILD slot via the 0003 trigger (see JobStore.create_restyle)."""
 from __future__ import annotations
 
 import hashlib
@@ -15,7 +16,9 @@ from pydantic import BaseModel, Field
 from app.core.config import Settings, get_settings
 from app.core.db import get_pool, with_db_retry
 from app.core.turnstile import Verifier, verify_turnstile
-from app.jobs.store import IpLimitExceeded, JobStore, QuotaExceeded
+from app.jobs.restyle import queue_restyle
+from app.jobs.store import IpLimitExceeded, JobStore, QuotaExceeded, RestyleLimitExceeded
+from app.pipeline.restyle import NotRestylable, RestyleInvalid
 
 router = APIRouter(prefix="/v1/guest")
 
@@ -88,6 +91,49 @@ async def create_guest_generation(
     except QuotaExceeded:
         raise HTTPException(status.HTTP_429_TOO_MANY_REQUESTS, {"code": "global_limit", "message": "busy today"}) from None
     return GuestCreated(project_id=project_id, job_id=job_id)
+
+
+class GuestRestyle(BaseModel):
+    turnstile_token: str = Field(min_length=1, max_length=4096)
+
+
+class RestyleQueued(BaseModel):
+    job_id: str
+
+
+@router.post("/generations/{job_id}/restyle", status_code=status.HTTP_202_ACCEPTED)
+async def restyle_guest_generation(
+    job_id: str, body: GuestRestyle, request: Request, store: Store, settings: Config, verify: Check
+) -> RestyleQueued:
+    """'Try another look': same content, a new Style DNA, zero LLM calls, one render. Restyles have their own per-IP
+    and global daily buckets (never the build quota). Same Turnstile check and same 404 for anything not a finished guest job."""
+    _require_enabled(settings)
+    key = _uuid_or_404(job_id)
+    ip = client_ip(request, settings.trusted_proxy_hops)
+    if not await verify(body.turnstile_token, ip, settings.turnstile_secret.get_secret_value()):
+        raise HTTPException(status.HTTP_403_FORBIDDEN, {"code": "verification_failed", "message": "verification failed"})
+    source = await with_db_retry(lambda: store.get_restyle_source(settings.guest_owner_id, key, guest=True))
+    if source is None:
+        raise HTTPException(status.HTTP_404_NOT_FOUND, "not found")
+    ip_hash = hash_ip(ip, settings.guest_ip_salt.get_secret_value())
+    limits = [(f"restyle:{ip_hash}", settings.guest_restyle_daily_per_ip), ("restyle:global", settings.guest_restyle_daily_global)]
+    try:
+        new_job = await queue_restyle(store, source, limits=limits)
+    except NotRestylable:
+        raise HTTPException(status.HTTP_409_CONFLICT, {"code": "not_restylable", "message": "this site cannot be restyled"}) from None
+    except RestyleInvalid:
+        raise HTTPException(status.HTTP_409_CONFLICT, {"code": "restyle_failed", "message": "no other look fits this site"}) from None
+    except RestyleLimitExceeded as e:
+        code = "global_limit" if e.args and e.args[0] == "restyle:global" else "restyle_limit"
+        raise HTTPException(status.HTTP_429_TOO_MANY_REQUESTS, {"code": code, "message": "daily limit reached"}) from None
+    return RestyleQueued(job_id=new_job)
+
+
+def _uuid_or_404(value: str) -> str:
+    try:
+        return str(UUID(value))
+    except ValueError:
+        raise HTTPException(status.HTTP_404_NOT_FOUND, "not found") from None
 
 
 @router.get("/jobs/{job_id}")
