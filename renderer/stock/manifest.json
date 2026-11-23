@@ -249,6 +249,7 @@
         "boutique",
         "clothes",
         "clothing",
+        "collection",
         "colorful",
         "decor",
         "fashion",
@@ -257,6 +258,7 @@
         "rack",
         "showroom",
         "store",
+        "studio",
         "stylist",
         "wardrobe"
       ],
@@ -1387,6 +1389,374 @@
       "mode": "any",
       "orientation": "landscape",
       "source": "https://www.pexels.com/photo/4177628/",
+      "licence": "Pexels License"
+    },
+    {
+      "file": "fashion-5490970-f58e93dc.webp",
+      "tags": [
+        "fashion",
+        "boutique",
+        "store",
+        "clothing",
+        "apparel",
+        "womenswear",
+        "retail",
+        "shop",
+        "mannequin"
+      ],
+      "mode": "light",
+      "orientation": "landscape",
+      "source": "https://www.pexels.com/photo/5490970/",
+      "licence": "Pexels License"
+    },
+    {
+      "file": "fashion-3927390-c22ee401.webp",
+      "tags": [
+        "fashion",
+        "flatlay",
+        "outfit",
+        "clothing",
+        "accessories",
+        "jeans",
+        "shoes",
+        "bag",
+        "style"
+      ],
+      "mode": "light",
+      "orientation": "landscape",
+      "source": "https://www.pexels.com/photo/3927390/",
+      "licence": "Pexels License"
+    },
+    {
+      "file": "fashion-7679444-188653c1.webp",
+      "tags": [
+        "fashion",
+        "clothing",
+        "rack",
+        "apparel",
+        "shirts",
+        "garments",
+        "wardrobe",
+        "vintage",
+        "thrift"
+      ],
+      "mode": "any",
+      "orientation": "landscape",
+      "source": "https://www.pexels.com/photo/7679444/",
+      "licence": "Pexels License"
+    },
+    {
+      "file": "fashion-9594677-a8e689fe.webp",
+      "tags": [
+        "fashion",
+        "clothing",
+        "rack",
+        "hangers",
+        "knitwear",
+        "sweaters",
+        "minimal",
+        "neutral",
+        "apparel"
+      ],
+      "mode": "any",
+      "orientation": "landscape",
+      "source": "https://www.pexels.com/photo/9594677/",
+      "licence": "Pexels License"
+    },
+    {
+      "file": "fashion-20433641-d2757fe5.webp",
+      "tags": [
+        "fashion",
+        "clothing",
+        "rack",
+        "hangers",
+        "store",
+        "monochrome",
+        "garments",
+        "retail"
+      ],
+      "mode": "dark",
+      "orientation": "landscape",
+      "source": "https://www.pexels.com/photo/20433641/",
+      "licence": "Pexels License"
+    },
+    {
+      "file": "jewellery-1616096-7cc96992.webp",
+      "tags": [
+        "jewelry",
+        "jewellery",
+        "jeweller",
+        "bangles",
+        "rings",
+        "gold",
+        "market",
+        "accessories",
+        "handmade"
+      ],
+      "mode": "dark",
+      "orientation": "landscape",
+      "source": "https://www.pexels.com/photo/1616096/",
+      "licence": "Pexels License"
+    },
+    {
+      "file": "jewellery-2986445-03953ace.webp",
+      "tags": [
+        "jewelry",
+        "jewellery",
+        "earrings",
+        "hoops",
+        "accessories",
+        "sunglasses",
+        "fashion",
+        "flatlay"
+      ],
+      "mode": "light",
+      "orientation": "landscape",
+      "source": "https://www.pexels.com/photo/2986445/",
+      "licence": "Pexels License"
+    },
+    {
+      "file": "jewellery-7679654-4db28ceb.webp",
+      "tags": [
+        "jewelry",
+        "jewellery",
+        "necklaces",
+        "chains",
+        "gold",
+        "pendant",
+        "stand",
+        "display",
+        "boutique"
+      ],
+      "mode": "any",
+      "orientation": "landscape",
+      "source": "https://www.pexels.com/photo/7679654/",
+      "licence": "Pexels License"
+    },
+    {
+      "file": "jewellery-12320902-e3712e19.webp",
+      "tags": [
+        "jewelry",
+        "jewellery",
+        "rings",
+        "gold",
+        "ring",
+        "luxury",
+        "wedding",
+        "engagement"
+      ],
+      "mode": "dark",
+      "orientation": "landscape",
+      "source": "https://www.pexels.com/photo/12320902/",
+      "licence": "Pexels License"
+    },
+    {
+      "file": "jewellery-20858959-38f3f6fa.webp",
+      "tags": [
+        "jewelry",
+        "jewellery",
+        "jeweller",
+        "earrings",
+        "rings",
+        "bracelet",
+        "gold",
+        "showroom",
+        "luxury",
+        "display"
+      ],
+      "mode": "any",
+      "orientation": "landscape",
+      "source": "https://www.pexels.com/photo/20858959/",
+      "licence": "Pexels License"
+    },
+    {
+      "file": "fitness-2836961-17507c4b.webp",
+      "tags": [
+        "fitness",
+        "kettlebell",
+        "yoga",
+        "mat",
+        "workout",
+        "exercise",
+        "training",
+        "home"
+      ],
+      "mode": "light",
+      "orientation": "landscape",
+      "source": "https://www.pexels.com/photo/2836961/",
+      "licence": "Pexels License"
+    },
+    {
+      "file": "fitness-3917659-95faec1b.webp",
+      "tags": [
+        "fitness",
+        "gym",
+        "dumbbells",
+        "workout",
+        "strength",
+        "training",
+        "weights",
+        "trainer",
+        "bodybuilding"
+      ],
+      "mode": "any",
+      "orientation": "landscape",
+      "source": "https://www.pexels.com/photo/3917659/",
+      "licence": "Pexels License"
+    },
+    {
+      "file": "fitness-9545907-c04d92da.webp",
+      "tags": [
+        "fitness",
+        "gym",
+        "crossfit",
+        "rings",
+        "rig",
+        "bikes",
+        "functional",
+        "training",
+        "studio"
+      ],
+      "mode": "dark",
+      "orientation": "landscape",
+      "source": "https://www.pexels.com/photo/9545907/",
+      "licence": "Pexels License"
+    },
+    {
+      "file": "fitness-17211446-f80c443a.webp",
+      "tags": [
+        "fitness",
+        "gym",
+        "studio",
+        "equipment",
+        "weights",
+        "training",
+        "club",
+        "boutique",
+        "interior"
+      ],
+      "mode": "dark",
+      "orientation": "landscape",
+      "source": "https://www.pexels.com/photo/17211446/",
+      "licence": "Pexels License"
+    },
+    {
+      "file": "fitness-17227607-a4857247.webp",
+      "tags": [
+        "fitness",
+        "gym",
+        "equipment",
+        "treadmill",
+        "machines",
+        "cardio",
+        "interior",
+        "club"
+      ],
+      "mode": "any",
+      "orientation": "landscape",
+      "source": "https://www.pexels.com/photo/17227607/",
+      "licence": "Pexels License"
+    },
+    {
+      "file": "salon-705255-8761b626.webp",
+      "tags": [
+        "salon",
+        "hair",
+        "hairdresser",
+        "chairs",
+        "mirrors",
+        "interior",
+        "beauty",
+        "styling"
+      ],
+      "mode": "any",
+      "orientation": "landscape",
+      "source": "https://www.pexels.com/photo/705255/",
+      "licence": "Pexels License"
+    },
+    {
+      "file": "salon-7750099-7e6252ea.webp",
+      "tags": [
+        "salon",
+        "beauty",
+        "interior",
+        "hair",
+        "mirrors",
+        "modern",
+        "studio",
+        "white"
+      ],
+      "mode": "light",
+      "orientation": "landscape",
+      "source": "https://www.pexels.com/photo/7750099/",
+      "licence": "Pexels License"
+    },
+    {
+      "file": "salon-3992875-76612786.webp",
+      "tags": [
+        "salon",
+        "hair",
+        "hairdresser",
+        "stylist",
+        "client",
+        "haircut",
+        "beauty",
+        "mirrors"
+      ],
+      "mode": "dark",
+      "orientation": "landscape",
+      "source": "https://www.pexels.com/photo/3992875/",
+      "licence": "Pexels License"
+    },
+    {
+      "file": "salon-7755223-5e78190b.webp",
+      "tags": [
+        "salon",
+        "hair",
+        "hairstylist",
+        "stylist",
+        "styling",
+        "client",
+        "curls",
+        "beauty"
+      ],
+      "mode": "light",
+      "orientation": "landscape",
+      "source": "https://www.pexels.com/photo/7755223/",
+      "licence": "Pexels License"
+    },
+    {
+      "file": "salon-7755461-60c63512.webp",
+      "tags": [
+        "salon",
+        "hair",
+        "wash",
+        "shampoo",
+        "spa",
+        "beauty",
+        "client",
+        "care"
+      ],
+      "mode": "light",
+      "orientation": "landscape",
+      "source": "https://www.pexels.com/photo/7755461/",
+      "licence": "Pexels License"
+    },
+    {
+      "file": "salon-13138476-e3bd9bcb.webp",
+      "tags": [
+        "barber",
+        "barbershop",
+        "salon",
+        "chairs",
+        "grooming",
+        "haircut",
+        "men",
+        "interior"
+      ],
+      "mode": "any",
+      "orientation": "landscape",
+      "source": "https://www.pexels.com/photo/13138476/",
       "licence": "Pexels License"
     }
   ]
