@@ -72,3 +72,53 @@ def test_token_ceiling_stops_further_calls():
     call(llm)
     with pytest.raises(LLMUnavailable, match="ceiling"):
         call(llm)
+
+
+def test_stage_models_route_per_call_and_usage_records_the_real_model():
+    sent = []
+    llm = OpenRouterLLM("k", model="big", stage_models={"intake": "small"}, sleep=lambda _: None)
+
+    def create(**kw):
+        sent.append(kw["model"])
+        return reply()
+
+    llm._client = SimpleNamespace(chat=SimpleNamespace(completions=SimpleNamespace(create=create)))
+    for stage in ("intake", "plan"):
+        llm.complete_json(stage=stage, system="s", user="u", temperature=0.4)
+    assert sent == ["small", "big"]
+    assert [(u.stage, u.model) for u in llm.usage] == [("intake", "small"), ("plan", "big")]
+
+
+def test_blank_overrides_fall_back_to_default_model():
+    from app.core.config import Settings
+    from app.core.llm import stage_models_from
+
+    assert stage_models_from({"intake": " ", "plan": None, "copy": "m "}) == {"copy": "m"}
+    s = Settings(_env_file=None, openrouter_model_plan="openai/gpt-4.1-mini", openrouter_model_review="")
+    assert s.stage_models == {"plan": "openai/gpt-4.1-mini"}
+    assert Settings(_env_file=None).stage_models == {}
+
+
+def test_record_usage_writes_each_calls_own_model():
+    import asyncio
+
+    from app.core.llm import Usage
+    from app.core.llm_log import record_usage
+
+    rows: list = []
+
+    class Conn:
+        async def executemany(self, _sql, r):
+            rows.extend(r)
+
+    class Acq:
+        async def __aenter__(self):
+            return Conn()
+
+        async def __aexit__(self, *_):
+            return False
+
+    pool = SimpleNamespace(acquire=lambda: Acq())
+    llm = SimpleNamespace(model="big", usage=[Usage("intake", 1, 2, 0.1, "small"), Usage("plan", 1, 2, 0.1)])
+    assert asyncio.run(record_usage(pool, "j", llm)) == 2
+    assert [r[2] for r in rows] == ["small", "big"]

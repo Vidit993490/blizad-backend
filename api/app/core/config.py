@@ -17,6 +17,11 @@ class Settings(BaseSettings):
     database_url: SecretStr = SecretStr("")
     openrouter_api_key: SecretStr = SecretStr("")
     openrouter_model: str = "openai/gpt-4.1"
+    # Optional per-stage models. Unset = use openrouter_model, so the default behaviour is unchanged.
+    openrouter_model_intake: str | None = None
+    openrouter_model_plan: str | None = None
+    openrouter_model_copy: str | None = None
+    openrouter_model_review: str | None = None
     # "v2": Style DNA (code picks the look, the LLM plans the story). "v1": the archetype director, kept as a fallback.
     style_engine: Literal["v1", "v2"] = "v2"
     allowed_origins: str = ""  # comma-separated browser origins for CORS; empty = none
@@ -35,6 +40,15 @@ class Settings(BaseSettings):
     guest_restyle_daily_global: int = 500
     user_restyle_daily: int = 20
     trusted_proxy_hops: int = 0  # proxies in front of the API (Render = 1). 0 = ignore X-Forwarded-For
+
+    @property
+    def stage_models(self) -> dict[str, str]:
+        from app.core.llm import stage_models_from
+
+        return stage_models_from({
+            "intake": self.openrouter_model_intake, "plan": self.openrouter_model_plan,
+            "copy": self.openrouter_model_copy, "review": self.openrouter_model_review,
+        })
 
     @property
     def guest_enabled(self) -> bool:

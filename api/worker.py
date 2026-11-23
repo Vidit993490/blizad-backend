@@ -84,7 +84,8 @@ async def main() -> None:
             pass
 
     def make_llm() -> OpenRouterLLM:
-        return OpenRouterLLM(settings.openrouter_api_key.get_secret_value(), settings.openrouter_model)
+        return OpenRouterLLM(settings.openrouter_api_key.get_secret_value(), settings.openrouter_model,
+                         stage_models=settings.stage_models)
 
     log.info("worker started: concurrency=%d", settings.worker_concurrency)
     try:

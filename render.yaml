@@ -15,6 +15,11 @@ services:
       - { key: DATABASE_URL, sync: false }
       - { key: OPENROUTER_API_KEY, sync: false }
       - { key: OPENROUTER_MODEL, value: openai/gpt-4.1 }
+      # Per-stage overrides; leave unset to use OPENROUTER_MODEL. e.g. openai/gpt-4.1-mini for intake/plan.
+      - { key: OPENROUTER_MODEL_INTAKE, sync: false }
+      - { key: OPENROUTER_MODEL_PLAN, sync: false }
+      - { key: OPENROUTER_MODEL_COPY, sync: false }
+      - { key: OPENROUTER_MODEL_REVIEW, sync: false }
       - { key: ALLOWED_ORIGINS, sync: false }
 
   - type: worker
@@ -30,5 +35,10 @@ services:
       - { key: DATABASE_URL, sync: false }
       - { key: OPENROUTER_API_KEY, sync: false }
       - { key: OPENROUTER_MODEL, value: openai/gpt-4.1 }
+      # Per-stage overrides; leave unset to use OPENROUTER_MODEL. e.g. openai/gpt-4.1-mini for intake/plan.
+      - { key: OPENROUTER_MODEL_INTAKE, sync: false }
+      - { key: OPENROUTER_MODEL_PLAN, sync: false }
+      - { key: OPENROUTER_MODEL_COPY, sync: false }
+      - { key: OPENROUTER_MODEL_REVIEW, sync: false }
 
   # The renderer service is added in Step C, when renderer/ exists. Declaring it now would deploy a missing Dockerfile.

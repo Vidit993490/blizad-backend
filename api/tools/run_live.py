@@ -1,4 +1,4 @@
-"""Manual live run: python tools/run_live.py [brief_index]. Spends real tokens; prints a report, never the key."""
+"""Manual live run: python tools/run_live.py [brief_index] [tag]. Spends real tokens; prints a report, never the key."""
 from __future__ import annotations
 
 import json
@@ -48,6 +48,7 @@ def recent_from_disk() -> list[dict]:
 
 def main() -> int:
     idx = int(sys.argv[1]) if len(sys.argv) > 1 else 0
+    tag = sys.argv[2] if len(sys.argv) > 2 else ""  # output file suffix, so an A/B run keeps the earlier outputs
     llm = from_env()
     log: list[dict] = []
     inner = llm.complete_json
@@ -66,7 +67,7 @@ def main() -> int:
         site = generate_site(llm, BRIEFS[idx], on_stage=stages.append, single_page=True,
                              v2=v2, salt=str(uuid.uuid4()), recent=recent_from_disk())
     except (StageError, LLMUnavailable) as e:
-        (OUT / f"brief{idx}_failed.json").write_text(json.dumps(log, indent=2))
+        (OUT / f"brief{idx}{tag}_failed.json").write_text(json.dumps(log, indent=2))
         print("FAILED:", type(e).__name__, getattr(e, "code", ""), getattr(e, "stage", ""))
         for p in getattr(e, "problems", [str(e)])[:15]:
             print("  -", p)
@@ -83,9 +84,10 @@ def main() -> int:
     print("remaining issues:", [(i.severity, i.path, i.problem) for i in site.remaining_issues])
     print("dropped patches:", list(site.dropped_patches))
     print("tokens used:", llm.total_tokens, "|", [(u.stage, round(u.seconds, 1)) for u in llm.usage])
+    print("usage:", json.dumps([[u.stage, u.model, u.prompt_tokens, u.completion_tokens] for u in llm.usage]))
     # The exact wb_versions payload, so renderer/tools/serve_demo.mjs can render it through the production build path.
-    (OUT / f"brief{idx}.json").write_text(json.dumps(version_payload(site), indent=2))
-    print("saved .live_out/brief%d.json" % idx)
+    (OUT / f"brief{idx}{tag}.json").write_text(json.dumps(version_payload(site), indent=2))
+    print(f"saved .live_out/brief{idx}{tag}.json")
     return 0
 
 

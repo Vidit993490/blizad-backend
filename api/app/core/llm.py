@@ -22,12 +22,15 @@ class Usage:
     prompt_tokens: int
     completion_tokens: int
     seconds: float
+    model: str = ""  # the model this call actually went to (stage overrides make it differ per call)
 
 
 @dataclass
 class OpenRouterLLM:
     api_key: str
     model: str = "openai/gpt-4.1"
+    # Per-stage overrides, e.g. {"intake": "openai/gpt-4.1-mini"}. A stage not listed uses `model`.
+    stage_models: dict[str, str] = field(default_factory=dict)
     max_total_tokens: int = 400_000  # per-instance ceiling: a runaway loop cannot spend without bound
     sleep: Callable[[float], None] = time.sleep
     usage: list[Usage] = field(default_factory=list)
@@ -42,16 +45,20 @@ class OpenRouterLLM:
     def total_tokens(self) -> int:
         return sum(u.prompt_tokens + u.completion_tokens for u in self.usage)
 
+    def model_for(self, stage: str) -> str:
+        return self.stage_models.get(stage) or self.model
+
     def complete_json(self, *, stage: str, system: str, user: str, temperature: float) -> str:
         if self.total_tokens >= self.max_total_tokens:
             raise LLMUnavailable(f"token ceiling reached ({self.total_tokens}/{self.max_total_tokens})")
         assert self._client is not None
+        model = self.model_for(stage)
         last: Exception | None = None
         for attempt in range(MAX_ATTEMPTS):
             started = time.monotonic()
             try:
                 r = self._client.chat.completions.create(
-                    model=self.model,
+                    model=model,
                     temperature=temperature,
                     max_tokens=MAX_OUTPUT_TOKENS,
                     response_format={"type": "json_object"},
@@ -67,7 +74,7 @@ class OpenRouterLLM:
                 text = r.choices[0].message.content or ""
                 u = r.usage
                 self.usage.append(Usage(stage, u.prompt_tokens if u else 0, u.completion_tokens if u else 0,
-                                        time.monotonic() - started))
+                                        time.monotonic() - started, model))
                 return text
             if attempt < MAX_ATTEMPTS - 1:
                 self.sleep(2.0 * 2**attempt)
@@ -78,4 +85,16 @@ def from_env() -> OpenRouterLLM:
     from dotenv import load_dotenv
 
     load_dotenv()
-    return OpenRouterLLM(os.environ.get("OPENROUTER_API_KEY", ""), os.environ.get("OPENROUTER_MODEL", "openai/gpt-4.1"))
+    return OpenRouterLLM(
+        os.environ.get("OPENROUTER_API_KEY", ""),
+        os.environ.get("OPENROUTER_MODEL", "openai/gpt-4.1"),
+        stage_models=stage_models_from({s: os.environ.get(f"OPENROUTER_MODEL_{s.upper()}") for s in STAGES}),
+    )
+
+
+STAGES = ("intake", "plan", "copy", "review")
+
+
+def stage_models_from(raw: dict[str, str | None]) -> dict[str, str]:
+    """Drop unset/blank overrides so those stages fall back to the default model."""
+    return {k: v.strip() for k, v in raw.items() if v and v.strip()}

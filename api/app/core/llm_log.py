@@ -12,7 +12,7 @@ PROMPT_VERSION = "1"
 async def record_usage(pool: asyncpg.Pool, job_id: str, llm: OpenRouterLLM) -> int:
     """Write every call the client has made so far. Returns the number of rows written."""
     rows = [
-        (job_id, u.stage, llm.model, PROMPT_VERSION, u.prompt_tokens, u.completion_tokens, round(u.seconds * 1000))
+        (job_id, u.stage, u.model or llm.model, PROMPT_VERSION, u.prompt_tokens, u.completion_tokens, round(u.seconds * 1000))
         for u in llm.usage
     ]
     if not rows:
