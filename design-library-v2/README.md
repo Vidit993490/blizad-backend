@@ -103,3 +103,21 @@ api/.venv/Scripts/python.exe -m pytest -q design-library-v2/api/test_v2.py -p no
 ```bash
 api/.venv/Scripts/python.exe design-library-v2/api/demo_diversity.py
 ```
+
+## 6. After changing the library: what to re-copy
+
+This folder is the source of truth for the data and the components. The app runs on copies of them, so after any rebuild (`make_styles.py`, `build_library_v2.py`) or component fix, re-copy these:
+
+| Source (here) | Copy (app) | Guard |
+|---|---|---|
+| `library/{catalog-v2,palettes,presets,styles,typepairs,voices}.json` | `api/app/library/` | `api/tests/test_style_dna.py` fails if they differ |
+| `api/prompts/p2v2.txt` | `api/app/library/prompts/p2v2.txt` | `#version:` header checked at load |
+| `library/typepairs.json`, `library/catalog-v2.json` | `renderer/src/lib/` | none, so diff by hand |
+| `renderer/render/fonts-v2.js` | `renderer/render/` | none |
+| `renderer/components/v2/*.tsx` | `renderer/src/components/sections/v2/` | `node tools/smoke_all.mjs` (mount + 390px overflow) |
+| `renderer/styles/v2.css` | appended to `globals.css` by `npm run extract` | nothing to copy |
+| `library/font-packages.txt` | `npm i` in `renderer/` for any new package | `npm run typecheck` |
+
+`api/style_dna.py` and `api/director_v2.py` are **not** copied verbatim any more. The app versions in `api/app/pipeline/` have app imports, `DNA.from_json`, strict typing and the restyle/voice changes. Port logic changes into them by hand, then run `pytest -q`, `ruff check app tests` and `mypy app` in `api/`.
+
+After re-copying, run `npm run extract && npm run typecheck` in `renderer/` and the smoke page at 1440 and 390, so a new layout is never shipped unmounted.
