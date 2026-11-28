@@ -58,6 +58,9 @@ import { createRoot } from "react-dom/client";
 import { MotionConfig } from "framer-motion";
 import { registry } from "@/components/sections/registry";
 import content from "./content.json";
+import { startSmoothScroll } from "@/runtime/smoothScroll";
+
+startSmoothScroll();
 
 const sections = ${JSON.stringify(sections)};
 const nav = sections[0];

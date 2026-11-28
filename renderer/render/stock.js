@@ -120,14 +120,42 @@ export function explainMatch({ alt, image_prompt }, file, manifest) {
   return i < 0 ? [] : evaluate(slotWords, i, ix, manifest.images[i], "any").matched;
 }
 
+/** Loose relevance for the fill-everything pass: any matching word counts, mode is a mild nudge. Never 0 for a usable image. */
+function looseScore(slotWords, i, ix, img, mode) {
+  let evidence = 0;
+  const seen = new Set();
+  for (const w of slotWords) {
+    const f = forms(w);
+    if (!meets(f, ix.tagForms[i])) continue;
+    const root = rootOf(w);
+    if (seen.has(root)) continue;
+    seen.add(root);
+    evidence += Math.log(ix.n / ix.tagForms.filter((t) => meets(f, t)).length);
+  }
+  const m = img.mode ?? "any";
+  return evidence + (m === mode ? 1 : m === "any" ? 0.4 : -0.6);
+}
+/** Each earlier use of an image on the page costs this much, so repeats happen only when nothing fresher is close. */
+const REPEAT_PENALTY = 1.5;
+
 /**
  * Returns { content, used } without mutating `content`. `order` is the section keys in page order, so earlier sections
- * get first pick. An image is never used twice on one page.
+ * get first pick. Pass 1 gives each slot a confident, never-repeated match. Pass 2 (`fillAll`, default on) fills every
+ * slot still empty with the closest image, repeating the least-used ones when it has to: the visitor asked to see no
+ * empty boxes. Avatars and slots that already have a src are never touched.
  */
-export function injectImages({ content, order, mode, manifest }) {
+export function injectImages({ content, order, mode, manifest, fillAll = true }) {
   const out = structuredClone(content);
   const used = new Set();
+  const counts = new Map();
   const ix = indexOf(manifest);
+  const pending = [];
+  const assign = (value, img) => {
+    counts.set(img.file, (counts.get(img.file) ?? 0) + 1);
+    used.add(img.file);
+    value.src = `${STOCK_URL_BASE}/${img.file}`;
+    value.sample = true;
+  };
   const visit = (value, path, inAvatars) => {
     if (Array.isArray(value)) return value.forEach((v, i) => visit(v, `${path}.${i}`, inAvatars));
     if (!value || typeof value !== "object") return;
@@ -138,15 +166,20 @@ export function injectImages({ content, order, mode, manifest }) {
         .map((img, i) => ({ img, s: used.has(img.file) ? 0 : score(slotWords, i, ix, img, mode) }))
         .filter((c) => c.s > 0)
         .sort((a, b) => b.s - a.s || tieBreak(path, a.img.file).localeCompare(tieBreak(path, b.img.file)))[0];
-      if (pick) {
-        used.add(pick.img.file);
-        value.src = `${STOCK_URL_BASE}/${pick.img.file}`;
-        value.sample = true;
-      }
+      if (pick) assign(value, pick.img);
+      else pending.push({ value, path, slotWords });
       return;
     }
     for (const [k, v] of Object.entries(value)) visit(v, `${path}.${k}`, inAvatars || /^avatars?$/.test(k));
   };
   for (const key of order) if (out[key]) visit(out[key], key, false);
+  if (fillAll && manifest.images.length) {
+    for (const { value, path, slotWords } of pending) {
+      const best = manifest.images
+        .map((img, i) => ({ img, s: looseScore(slotWords, i, ix, img, mode) - REPEAT_PENALTY * (counts.get(img.file) ?? 0) }))
+        .sort((a, b) => b.s - a.s || tieBreak(path, a.img.file).localeCompare(tieBreak(path, b.img.file)))[0];
+      assign(value, best.img);
+    }
+  }
   return { content: out, used: [...used] };
 }

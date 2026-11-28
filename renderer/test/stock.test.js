@@ -5,6 +5,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { injectImages, loadManifest } from "../render/stock.js";
 import { buildVersion } from "../render/build.js";
+import { buildEntry } from "../render/page.js";
 import { makeVersion } from "./fixtures.js";
 
 const img = (file, tags, mode = "any") => ({ file, tags, mode });
@@ -17,7 +18,7 @@ const manifest = {
   ],
 };
 const slot = (alt, image_prompt = "") => ({ alt, image_prompt });
-const run = (content, mode = "dark", m = manifest) => injectImages({ content, order: Object.keys(content), mode, manifest: m });
+const run = (content, mode = "dark", m = manifest) => injectImages({ content, order: Object.keys(content), mode, manifest: m, fillAll: false });
 
 test("picks the image whose tags match the slot, preferring the page's mode", () => {
   const dark = run({ hero: { image: slot("Bride and groom at dusk", "wedding couple portrait") } }, "dark");
@@ -123,4 +124,27 @@ test("em markup is stripped from eyebrows and nested items, but kept where a com
   assert.equal(out.eyebrow, "Our cosy story");
   assert.equal(out.headline, "Fresh *bread* daily");
   assert.equal(out.items[0].text, "keeps their shape");
+});
+
+test("fillAll: no empty slot is left, repeats are allowed, relevant images still go first", () => {
+  const content = { a: { image: slot("wedding couple") }, b: { image: slot("completely unrelated words") }, c: { image: slot("another unrelated thing") }, d: { image: slot("yet more unrelated") } };
+  const out = injectImages({ content, order: Object.keys(content), mode: "dark", manifest });
+  for (const k of Object.keys(content)) { assert.ok(out.content[k].image.src.startsWith("./assets/stock/"), k); assert.equal(out.content[k].image.sample, true); }
+  assert.match(out.content.a.image.src, /wedding-/);
+  assert.equal(out.used.length <= manifest.images.length, true);
+});
+
+test("fillAll still skips avatars and existing src, and leaves slots alone with an empty library", () => {
+  const content = { a: { avatars: [slot("face")], image: { alt: "x", src: "keep.png" } }, b: { image: slot("nothing") } };
+  const out = injectImages({ content, order: ["a", "b"], mode: "dark", manifest });
+  assert.equal(out.content.a.avatars[0].src, undefined);
+  assert.equal(out.content.a.image.src, "keep.png");
+  const none = injectImages({ content, order: ["a", "b"], mode: "dark", manifest: { images: [] } });
+  assert.equal(none.content.b.image.src, undefined);
+});
+
+test("every generated entry starts smooth scrolling (compulsory)", () => {
+  const { source } = buildEntry({ plan: makeVersion().plan, content: makeVersion().content, fontImports: "", stockDir: join(tmpdir(), "no-stock") });
+  assert.match(source, /import \{ startSmoothScroll \} from "@\/runtime\/smoothScroll"/);
+  assert.match(source, /^startSmoothScroll\(\);$/m);
 });

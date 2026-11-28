@@ -20,6 +20,13 @@ services:
       - { key: OPENROUTER_MODEL_PLAN, sync: false }
       - { key: OPENROUTER_MODEL_COPY, sync: false }
       - { key: OPENROUTER_MODEL_REVIEW, sync: false }
+      - { key: GUEST_OWNER_ID, sync: false }
+      - { key: GUEST_IP_SALT, generateValue: true }
+      - { key: TURNSTILE_SECRET, sync: false }
+      - { key: GUEST_DAILY_PER_IP, value: "3" }
+      - { key: GUEST_DAILY_GLOBAL, value: "100" }
+      - { key: GUEST_MAX_CHARS, value: "800" }
+      - { key: TRUSTED_PROXY_HOPS, value: "1" }
       - { key: ALLOWED_ORIGINS, sync: false }
 
   - type: worker
@@ -41,4 +48,20 @@ services:
       - { key: OPENROUTER_MODEL_COPY, sync: false }
       - { key: OPENROUTER_MODEL_REVIEW, sync: false }
 
-  # The renderer service is added in Step C, when renderer/ exists. Declaring it now would deploy a missing Dockerfile.
+  # Renderer: preview server + render worker in ONE container (they share the builds folder, and a Render disk
+  # attaches to a single service). Needs a paid plan because of the disk.
+  - type: web
+    name: wb-renderer
+    runtime: docker
+    rootDir: renderer
+    dockerfilePath: ./Dockerfile
+    plan: starter
+    healthCheckPath: /health
+    disk:
+      name: wb-builds
+      mountPath: /data
+      sizeGB: 5
+    envVars:
+      - { key: RENDERER_DATABASE_URL, sync: false }   # postgresql://wb_renderer.<ref>:<password>@<pooler-host>:5432/postgres
+      - { key: APP_ORIGIN, sync: false }              # the Blizad site origin, e.g. https://blizad.in (frame-ancestors)
+      - { key: PREVIEW_BASE_URL, sync: false }        # this service's public URL, e.g. https://wb-renderer.onrender.com
