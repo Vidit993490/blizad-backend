@@ -2,7 +2,7 @@
 
 Three Render services come from `render.yaml` (New > Blueprint): `wb-api`, `wb-worker`, `wb-renderer`.
 
-1. **Supabase**: create a project (staging first). Run `supabase/migrations/0001` to `0003` in order. Create a user in
+1. **Supabase**: create a project (staging first). Run `supabase/migrations/0000_preflight` (read-only check), then `0001`, `0002`, `0003` in order. Never run the `.down.sql` files. After 0001, set the `wb_renderer` password: `alter role wb_renderer password '...';`. Create a user in
    Authentication > Users; its id is `GUEST_OWNER_ID`. Create the `wb_renderer` DB role as described in the migrations.
 2. **Cloudflare Turnstile**: create a widget for the Blizad domain. Secret key goes to `TURNSTILE_SECRET`, site key to the frontend.
 3. **Render**: apply the blueprint and fill every `sync: false` value (see `api/.env.example`).
