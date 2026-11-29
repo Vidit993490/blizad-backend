@@ -1,0 +1,11 @@
+.git
+api
+supabase
+design-library-v2
+design-skills
+.shots
+**/node_modules
+**/.env*
+renderer/dist
+renderer/.work
+renderer/builds
