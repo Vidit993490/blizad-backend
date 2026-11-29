@@ -6,6 +6,7 @@ import * as jobs from "./render/jobs.js";
 
 const HEARTBEAT_MS = 30_000;
 const IDLE_MS = 2_000;
+const ERROR_BACKOFF_MS = 30_000;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 /** Handle one claimed job. Returns "succeeded" | "failed" | "requeued" | "lost". */
@@ -40,7 +41,11 @@ export async function loop({ db, buildsDir, previewBaseUrl, concurrency = 2, sig
   const lane = async () => {
     while (!signal?.aborted) {
       let job = null;
-      try { job = await jobs.claim(db); } catch (e) { log.error(`claim failed: ${e.message}`); }
+      try { job = await jobs.claim(db); } catch (e) {
+        // Back off after a DB error (bad password, lockout): hammering the pooler only prolongs a circuit-breaker block.
+        log.error(`claim failed: ${e.message} (retrying in ${ERROR_BACKOFF_MS / 1000}s)`);
+        await sleep(ERROR_BACKOFF_MS);
+      }
       if (!job) { await sleep(IDLE_MS); continue; }
       log.log(`job ${job.id}: ${await runJob({ db, job, buildsDir, previewBaseUrl, log })}`);
     }
